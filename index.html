@@ -1,0 +1,2004 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>6ನೇ ತರಗತಿ ವಿಜ್ಞಾನ (ಕುತೂಹಲ) – LBA ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಜನರೇಟರ್ (DSERT Karnataka)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['"Noto Sans Kannada"', 'Inter', 'sans-serif'],
+        }
+      }
+    }
+  }
+</script>
+<style>
+  /* Custom Print & A4 Layout Styles */
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  body {
+    font-family: 'Noto Sans Kannada', 'Inter', sans-serif;
+    background-color: #f0fdf4;
+    color: #0f172a;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Emerald inline edit hover & focus indicators */
+  [contenteditable="true"]:hover {
+    outline: 1.5px dashed #10b981;
+    background-color: rgba(236, 253, 245, 0.75);
+    border-radius: 3px;
+  }
+  [contenteditable="true"]:focus {
+    outline: 2px solid #047857;
+    background-color: #ffffff;
+    border-radius: 3px;
+  }
+
+  /* A4 Paper Sheet Styling */
+  .a4-sheet {
+    background: #ffffff;
+    max-width: 210mm;
+    margin: 0 auto 24px auto;
+    padding: 16mm 16mm;
+    box-shadow: 0 10px 25px -5px rgba(4, 120, 87, 0.12), 0 8px 10px -6px rgba(15, 23, 42, 0.08);
+    border-radius: 8px;
+    border: 1.5px solid #cbd5e1;
+    position: relative;
+  }
+
+  .question-item {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* Two-column compact MCQ layout */
+  .mcq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 16px;
+    margin-top: 4px;
+    padding-left: 20px;
+  }
+
+  @media (max-width: 640px) {
+    .a4-sheet {
+      padding: 16px;
+    }
+    .mcq-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Print Rules */
+  @media print {
+    body {
+      background: #ffffff !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    .no-print, #bankModal, #toastBox {
+      display: none !important;
+    }
+    .a4-sheet {
+      box-shadow: none !important;
+      border: 1.5px solid #047857 !important;
+      border-radius: 0 !important;
+      margin: 0 !important;
+      padding: 10mm !important;
+      max-width: 100% !important;
+      width: 100% !important;
+      page-break-after: always;
+      break-after: page;
+    }
+    .a4-sheet:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+    .hide-on-print {
+      display: none !important;
+    }
+    [contenteditable="true"]:hover,
+    [contenteditable="true"]:focus {
+      outline: none !important;
+      background-color: transparent !important;
+    }
+    .mcq-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+  }
+</style>
+</head>
+<body class="min-h-screen pb-12">
+
+<!-- Top Navigation Header (Forest Green #047857 / #10b981 & Royal Blue #1e3a8a Accents) -->
+<header class="bg-gradient-to-r from-[#047857] via-[#059669] to-[#10b981] text-white shadow-lg no-print">
+  <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <div>
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="bg-white/15 border border-white/30 text-emerald-50 text-xs font-semibold px-2.5 py-0.5 rounded-full">DSERT Karnataka 2026-27 • ಕುತೂಹಲ</span>
+        <span class="bg-[#1e3a8a] border border-blue-300/40 text-white text-xs font-semibold px-2.5 py-0.5 rounded-full">Class 6 Science • ಕನ್ನಡ ಮಾಧ್ಯಮ</span>
+      </div>
+      <h1 class="text-xl sm:text-2xl font-bold mt-1.5 tracking-tight">🔬 6ನೇ ತರಗತಿ ವಿಜ್ಞಾನ (ಕುತೂಹಲ) – LBA ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಜನರೇಟರ್</h1>
+      <p class="text-emerald-100 text-xs sm:text-sm mt-0.5">ಎಲ್ಲಾ 12 ಅಧ್ಯಾಯಗಳ ಪ್ರಶ್ನೆಕೋಠಿ, ಉತ್ತರ ಕೀಲಿ, ನೀಲನಕ್ಷೆ (Blueprint) &amp; A4 ಮುದ್ರಣ ಸಿದ್ಧ ವ್ಯವಸ್ಥೆ</p>
+    </div>
+    <div class="flex flex-wrap gap-2.5">
+      <button onclick="openBankModal()" class="bg-white/15 hover:bg-white/25 border border-white/30 text-white px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center gap-2 transition shadow-sm">
+        <span>🗂️</span>
+        <span>ಪ್ರಶ್ನೆಕೋಠಿ / ಪ್ರಶ್ನೆ ಸೇರಿಸಿ</span>
+        <span id="customCountBadge" class="bg-amber-400 text-slate-950 text-xs font-bold px-1.5 py-0.5 rounded-full hidden">0</span>
+      </button>
+      <button onclick="window.print()" class="bg-[#1e3a8a] hover:bg-[#1e40af] text-white px-4 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2 transition shadow-md">
+        <span>🖨️</span>
+        <span>Print / Save PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Main Control Panel -->
+<main class="max-w-7xl mx-auto px-4 mt-6">
+  <div class="bg-white rounded-xl shadow-md border border-emerald-200 p-5 sm:p-6 mb-6 no-print">
+    <!-- Row 1: School, Teacher, Exam Title, Year & Date -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-5">
+      <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">🏫 ಶಾಲೆಯ ಹೆಸರು (School Name)</label>
+        <input type="text" id="schoolName" value="ಸರಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ, ಬುಗಡಿತಾಂಡಾ"
+          class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-medium focus:ring-2 focus:ring-[#10b981] focus:border-[#047857] outline-none">
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">👨‍🏫 ಶಿಕ್ಷಕರ ಹೆಸರು (Teacher Name)</label>
+        <input type="text" id="teacherName" value="ವಿಜಯಕುಮಾರ ವಿ. ಉಡಬಾಳ"
+          class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-medium focus:ring-2 focus:ring-[#10b981] focus:border-[#047857] outline-none">
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">📝 ಪರೀಕ್ಷೆಯ ಶೀರ್ಷಿಕೆ (Exam Title)</label>
+        <input type="text" id="examTitle" value="ಕಲಿಕಾಫಲ ಆಧಾರಿತ ಮೌಲ್ಯಾಂಕನ (LBA) – ಕುತೂಹಲ"
+          class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-medium focus:ring-2 focus:ring-[#10b981] focus:border-[#047857] outline-none">
+      </div>
+      <div class="grid grid-cols-2 gap-2">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">📆 ಶೈಕ್ಷಣಿಕ ವರ್ಷ</label>
+          <input type="text" id="academicYear" value="2026-27"
+            class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-medium focus:ring-2 focus:ring-[#10b981] focus:border-[#047857] outline-none">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">📅 ದಿನಾಂಕ (Date)</label>
+          <input type="date" id="examDate"
+            class="w-full px-2.5 py-2 border border-slate-300 rounded-lg text-sm font-medium focus:ring-2 focus:ring-[#10b981] focus:border-[#047857] outline-none">
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: Quick Chapter Dropdown, Marks, Seed + Shuffle, Display Toggles -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pb-5 border-b border-slate-200">
+      <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">📖 ತ್ವರಿತ ಅಧ್ಯಾಯ ಆಯ್ಕೆ (Chapter Dropdown)</label>
+        <select id="chapterDropdown" onchange="onDropdownChapterChange(this.value)"
+          class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-semibold bg-emerald-50/40 focus:ring-2 focus:ring-[#10b981] outline-none">
+          <!-- Populated dynamically -->
+        </select>
+        <p class="text-[11px] text-slate-500 mt-1">ಕೆಳಗೆ ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಅಧ್ಯಾಯಗಳನ್ನೂ ಟಿಕ್ ಮಾಡಬಹುದು</p>
+      </div>
+
+      <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">🎯 ಒಟ್ಟು ಅಂಕಗಳು &amp; ಸಮಯ (Marks)</label>
+        <select id="marksSelect" onchange="updateBlueprintPreview(); generatePaper();"
+          class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-semibold bg-emerald-50/40 focus:ring-2 focus:ring-[#10b981] outline-none">
+          <option value="10">10 Marks (30 min)</option>
+          <option value="20">20 Marks (45 min)</option>
+          <option value="30">30 Marks (60 min)</option>
+          <option value="40">40 Marks (75 min)</option>
+          <option value="50" selected>50 Marks (90 min)</option>
+        </select>
+        <div id="bpSummaryText" class="text-[11px] text-[#047857] font-semibold mt-1">
+          MCQ:10(10) + FILL:6(6) + SHORT:4(8) + SOLVE:3(9) + APPLY:3(12) + HOTS:1(5) = 50M
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">🎲 ಪ್ರಶ್ನೆ ಸೆಟ್ ಸಂಖ್ಯೆ (Random Seed)</label>
+        <div class="flex gap-2">
+          <input type="number" id="seedInput" value="42" min="1" onchange="generatePaper()"
+            class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-semibold focus:ring-2 focus:ring-[#10b981] outline-none">
+          <button type="button" onclick="shuffleSeed()" title="ಹೊಸ ಯಾದೃಚ್ಛಿಕ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ರಚಿಸಿ"
+            class="bg-[#10b981] hover:bg-[#059669] text-white px-3.5 py-2 rounded-lg text-sm font-semibold flex items-center gap-1.5 shrink-0 transition shadow-sm">
+            <span>🔀</span>
+            <span>Shuffle</span>
+          </button>
+        </div>
+        <div class="flex items-center gap-2 mt-1">
+          <span id="liveMarksIndicator" class="inline-block bg-emerald-100 text-[#047857] border border-emerald-300 text-[11px] font-bold px-2 py-0.5 rounded-full">
+            Generated: 50 / Target: 50 Marks
+          </span>
+        </div>
+      </div>
+
+      <!-- Display Toggles -->
+      <div class="flex flex-col justify-center bg-emerald-50/50 p-3 rounded-lg border border-emerald-200">
+        <span class="text-xs font-bold text-[#047857] uppercase tracking-wider mb-2">👁️ ಪ್ರದರ್ಶನ ಆಯ್ಕೆಗಳು</span>
+        <div class="space-y-1.5">
+          <label class="inline-flex items-center gap-2 cursor-pointer select-none w-full">
+            <input type="checkbox" id="toggleAnswerKey" checked onchange="applyVisibilityToggles()" class="w-4 h-4 text-[#047857] rounded border-slate-300 focus:ring-[#047857]">
+            <span class="text-xs sm:text-sm font-medium text-slate-800">ಉತ್ತರ ಕೀಲಿ (Answer Key)</span>
+          </label>
+          <label class="inline-flex items-center gap-2 cursor-pointer select-none w-full">
+            <input type="checkbox" id="toggleBlueprint" checked onchange="applyVisibilityToggles()" class="w-4 h-4 text-[#1e3a8a] rounded border-slate-300 focus:ring-[#1e3a8a]">
+            <span class="text-xs sm:text-sm font-medium text-slate-800">ನೀಲನಕ್ಷೆ (Blueprint)</span>
+          </label>
+          <label class="inline-flex items-center gap-2 cursor-pointer select-none w-full">
+            <input type="checkbox" id="toggleLOBadge" onchange="generatePaper()" class="w-4 h-4 text-[#047857] rounded border-slate-300 focus:ring-[#047857]">
+            <span class="text-xs sm:text-sm font-medium text-slate-800">ಕಲಿಕಾಫಲ (LO Badges)</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 3: Multi-Chapter Checkboxes & Quick Presets -->
+    <div class="mt-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+        <label class="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center gap-2">
+          <span>📚 ಬಹು-ಅಧ್ಯಾಯ ಆಯ್ಕೆ (Multi-Chapter Selection):</span>
+          <span id="selectedChaptersCount" class="bg-emerald-100 text-[#047857] text-xs font-bold px-2.5 py-0.5 rounded-full">1 ಅಧ್ಯಾಯ ಆಯ್ಕೆಯಾಗಿದೆ</span>
+        </label>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="selectChapterPreset('single')" class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold px-2.5 py-1 rounded border border-slate-300 transition">Single Chapter</button>
+          <button type="button" onclick="selectChapterPreset('first6')" class="text-xs bg-emerald-50 hover:bg-emerald-100 text-[#047857] font-semibold px-2.5 py-1 rounded border border-emerald-200 transition">First 6 Chapters</button>
+          <button type="button" onclick="selectChapterPreset('last6')" class="text-xs bg-blue-50 hover:bg-blue-100 text-[#1e3a8a] font-semibold px-2.5 py-1 rounded border border-blue-200 transition">Last 6 Chapters</button>
+          <button type="button" onclick="selectChapterPreset('all')" class="text-xs bg-indigo-50 hover:bg-indigo-100 text-indigo-900 font-semibold px-2.5 py-1 rounded border border-indigo-200 transition">All 12 Chapters</button>
+        </div>
+      </div>
+
+      <div id="chapterCheckboxes" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2 max-h-56 overflow-y-auto p-2.5 bg-slate-50 rounded-lg border border-slate-200">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+
+    <!-- Row 4: Primary Action Buttons -->
+    <div class="mt-5 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200">
+      <div class="flex flex-wrap gap-3">
+        <button type="button" onclick="generatePaper()"
+          class="bg-[#047857] hover:bg-[#065f46] text-white px-5 py-2.5 rounded-lg text-sm sm:text-base font-bold flex items-center gap-2 shadow-md transition">
+          <span>⚡</span>
+          <span>Generate Paper</span>
+        </button>
+        <button type="button" onclick="generateAllChaptersBatch()"
+          class="bg-[#1e3a8a] hover:bg-[#1e40af] text-white px-5 py-2.5 rounded-lg text-sm sm:text-base font-bold flex items-center gap-2 shadow-md transition">
+          <span>📚</span>
+          <span>Generate All Chapters</span>
+        </button>
+        <button type="button" onclick="window.print()"
+          class="bg-[#10b981] hover:bg-[#059669] text-white px-4 py-2.5 rounded-lg text-sm sm:text-base font-bold flex items-center gap-2 shadow-md transition">
+          <span>🖨️</span>
+          <span>Print / Save PDF</span>
+        </button>
+      </div>
+      <div class="text-xs text-emerald-950 flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 px-3 py-2 rounded-lg">
+        <span>✏️</span>
+        <span><b>ಸಲಹೆ:</b> ಪ್ರಶ್ನೆಪತ್ರಿಕೆ, ಉತ್ತರ ಕೀಲಿ ಮತ್ತು ನೀಲನಕ್ಷೆಯ ಯಾವುದೇ ಪಠ್ಯದ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ ನೇರವಾಗಿ Edit ಮಾಡಬಹುದು.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Status Toast Message Box -->
+  <div id="toastBox" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 no-print">
+    <div id="toastContent" class="bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl text-sm font-medium flex items-center gap-2.5 border border-slate-700">
+      <span id="toastIcon">✅</span>
+      <span id="toastMsg">ಸಂದೇಶ</span>
+    </div>
+  </div>
+
+  <!-- Generated Paper Output Container -->
+  <div id="paperView"></div>
+</main>
+
+<!-- Question Bank Manager Modal -->
+<div id="bankModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 no-print">
+  <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 w-full max-w-5xl max-h-[90vh] flex flex-col overflow-hidden">
+    <!-- Modal Header -->
+    <div class="bg-gradient-to-r from-[#047857] to-[#1e3a8a] text-white px-6 py-4 flex items-center justify-between">
+      <div>
+        <h2 class="text-lg font-bold flex items-center gap-2">🗂️ 6ನೇ ತರಗತಿ ವಿಜ್ಞಾನ (ಕುತೂಹಲ) – ಪ್ರಶ್ನೆಕೋಠಿ ನಿರ್ವಹಣೆ</h2>
+        <p class="text-xs text-emerald-100">ಎಲ್ಲಾ 12 ಅಧ್ಯಾಯಗಳ ಪ್ರಶ್ನೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ, ಹುಡುಕಿ, ಕಸ್ಟಮ್ ಪ್ರಶ್ನೆ ಸೇರಿಸಿ ಹಾಗೂ JSON ರಫ್ತು/ಆಮದು ಮಾಡಿ</p>
+      </div>
+      <button onclick="closeBankModal()" class="text-white hover:text-slate-200 bg-white/15 hover:bg-white/25 rounded-lg p-2 transition">✕</button>
+    </div>
+
+    <!-- Modal Tabs & JSON Actions -->
+    <div class="flex flex-wrap items-center justify-between border-b border-slate-200 bg-slate-50 px-6 pt-3 gap-2">
+      <div class="flex gap-2">
+        <button id="tabViewBank" onclick="switchBankTab('view')" class="px-4 py-2 text-sm font-bold rounded-t-lg bg-white text-[#047857] border-t border-x border-slate-200 -mb-px">
+          📖 ಪ್ರಶ್ನೆಕೋಠಿ ವೀಕ್ಷಿಸಿ (Browse &amp; Search)
+        </button>
+        <button id="tabAddQuestion" onclick="switchBankTab('add')" class="px-4 py-2 text-sm font-semibold rounded-t-lg text-slate-600 hover:text-slate-900">
+          ➕ ಹೊಸ ಪ್ರಶ್ನೆ ಸೇರಿಸಿ (Add Custom Question)
+        </button>
+      </div>
+      <div class="flex gap-2 pb-2">
+        <button type="button" onclick="exportCustomJSON()" class="text-xs bg-emerald-50 hover:bg-emerald-100 text-[#047857] font-semibold px-3 py-1.5 rounded-lg border border-emerald-200 transition">
+          ⬇️ Export JSON
+        </button>
+        <label class="text-xs bg-blue-50 hover:bg-blue-100 text-[#1e3a8a] font-semibold px-3 py-1.5 rounded-lg border border-blue-200 cursor-pointer transition">
+          ⬆️ Import JSON
+          <input type="file" id="importJsonInput" accept=".json" onchange="importCustomJSON(event)" class="hidden">
+        </label>
+      </div>
+    </div>
+
+    <!-- Modal Body -->
+    <div class="p-6 overflow-y-auto flex-1">
+      <!-- Tab 1: Browse & Filter -->
+      <div id="paneViewBank">
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 mb-4">
+          <div class="sm:col-span-5">
+            <label class="block text-xs font-bold text-slate-600 mb-1">ಅಧ್ಯಾಯ ಆಯ್ಕೆಮಾಡಿ:</label>
+            <select id="bankChapterSelect" onchange="renderBankList()" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-semibold"></select>
+          </div>
+          <div class="sm:col-span-3">
+            <label class="block text-xs font-bold text-slate-600 mb-1">ವಿಭಾಗ (Section):</label>
+            <select id="bankTypeSelect" onchange="renderBankList()" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-semibold">
+              <option value="ALL">ಎಲ್ಲಾ ವಿಭಾಗಗಳು (All)</option>
+              <option value="MCQ">MCQ (1 ಅಂಕ)</option>
+              <option value="FILL">FILL (1 ಅಂಕ)</option>
+              <option value="SHORT">SHORT (2 ಅಂಕ)</option>
+              <option value="SOLVE">SOLVE (3 ಅಂಕ)</option>
+              <option value="APPLY">APPLY (4 ಅಂಕ)</option>
+              <option value="HOTS">HOTS (5 ಅಂಕ)</option>
+            </select>
+          </div>
+          <div class="sm:col-span-4">
+            <label class="block text-xs font-bold text-slate-600 mb-1">ಪದ ಹುಡುಕಾಟ (Search):</label>
+            <input type="text" id="bankSearchInput" oninput="renderBankList()" placeholder="ಪ್ರಶ್ನೆ ಅಥವಾ ಉತ್ತರ ಹುಡುಕಿ..."
+              class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm outline-none focus:ring-2 focus:ring-[#10b981]">
+          </div>
+        </div>
+        <div class="flex items-center justify-between mb-3">
+          <span id="bankStatsPill" class="bg-emerald-100 text-[#047857] text-xs font-bold px-3 py-1.5 rounded-lg inline-block">ಒಟ್ಟು ಪ್ರಶ್ನೆಗಳು: 0</span>
+          <span class="text-xs text-slate-500">50 ಅಂಕಗಳ ಪತ್ರಿಕೆಗೆ ಪ್ರತಿ ವಿಭಾಗಕ್ಕೂ ಸಾಕಷ್ಟು ಪ್ರಶ್ನೆಗಳಿವೆ</span>
+        </div>
+        <div id="bankQuestionsList" class="space-y-3"></div>
+      </div>
+
+      <!-- Tab 2: Add Custom Question -->
+      <div id="paneAddQuestion" class="hidden">
+        <form id="customQuestionForm" onsubmit="saveCustomQuestion(event)" class="space-y-4 max-w-3xl">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">ಅಧ್ಯಾಯ (Chapter) *</label>
+              <select id="addChapSelect" required class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-semibold"></select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">ಪ್ರಶ್ನೆ ವಿಧ (Type &amp; Marks) *</label>
+              <select id="addTypeSelect" onchange="toggleMcqInputs()" required class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-semibold">
+                <option value="MCQ">MCQ (ಬಹು ಆಯ್ಕೆ – 1 ಅಂಕ)</option>
+                <option value="FILL">FILL (ಖಾಲಿ ತುಂಬಿರಿ – 1 ಅಂಕ)</option>
+                <option value="SHORT">SHORT (ಸಣ್ಣ ಉತ್ತರ – 2 ಅಂಕ)</option>
+                <option value="SOLVE">SOLVE (ಮಧ್ಯಮ ಉತ್ತರ / ಬಿಡಿಸಿ – 3 ಅಂಕ)</option>
+                <option value="APPLY">APPLY (ಅನ್ವಯ – 4 ಅಂಕ)</option>
+                <option value="HOTS">HOTS (ಉನ್ನತ ಚಿಂತನಾ – 5 ಅಂಕ)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">ಕಲಿಕಾಫಲ ಸಂಖ್ಯೆ (LO No.)</label>
+              <input type="number" id="addLoInput" value="1" min="1" max="50" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">ಪ್ರಶ್ನೆ ಪಠ್ಯ (Question Text) *</label>
+            <textarea id="addQText" rows="2" required placeholder="ಉದಾ: ದಂಡಕಾಂತದ ಉತ್ತರ ಧ್ರುವವನ್ನು ಸ್ವತಂತ್ರವಾಗಿ ತೂಗುಬಿಟ್ಟಾಗ ಅದು ಯಾವ ದಿಕ್ಕಿಗೆ ಮುಖ ಮಾಡುತ್ತದೆ?"
+              class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-[#10b981] outline-none"></textarea>
+          </div>
+
+          <div id="mcqOptionsBox" class="bg-emerald-50/70 p-4 rounded-xl border border-emerald-200 space-y-3">
+            <p class="text-xs font-bold text-[#047857]">ಬಹು ಆಯ್ಕೆ ಉತ್ತರಗಳು (MCQ Options a, b, c, d):</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input type="text" id="optA" placeholder="ಆಯ್ಕೆ a)" class="px-3 py-1.5 border border-slate-300 rounded-lg text-sm bg-white">
+              <input type="text" id="optB" placeholder="ಆಯ್ಕೆ b)" class="px-3 py-1.5 border border-slate-300 rounded-lg text-sm bg-white">
+              <input type="text" id="optC" placeholder="ಆಯ್ಕೆ c)" class="px-3 py-1.5 border border-slate-300 rounded-lg text-sm bg-white">
+              <input type="text" id="optD" placeholder="ಆಯ್ಕೆ d)" class="px-3 py-1.5 border border-slate-300 rounded-lg text-sm bg-white">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">ಸರಿಯಾದ ಉತ್ತರ (Answer Key Text) *</label>
+            <input type="text" id="addAnsText" required placeholder="ಉದಾ: ಉತ್ತರ ದಿಕ್ಕು"
+              class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-[#1e3a8a] outline-none">
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <button type="submit" class="bg-[#047857] hover:bg-[#065f46] text-white px-5 py-2.5 rounded-lg text-sm font-bold shadow transition">
+              💾 ಪ್ರಶ್ನೆ ಉಳಿಸಿ (Save to Question Bank)
+            </button>
+            <button type="button" onclick="clearAllCustomQuestions()" class="bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 px-4 py-2.5 rounded-lg text-xs font-semibold transition">
+              🗑️ ಎಲ್ಲಾ ಕಸ್ಟಮ್ ಪ್ರಶ್ನೆಗಳನ್ನು ಅಳಿಸಿ
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   1. COMPLETE QUESTION BANK — 6th Science LBA (ಕುತೂಹಲ)
+   DSERT Karnataka 2026-27 (All 12 Chapters)
+   Each chapter has >=12 MCQ, >=10 FILL, >=6 SHORT (2M),
+   >=4 SOLVE (3M), >=4 APPLY (4M), >=2 HOTS (5M) so all
+   mark tiers (10, 20, 30, 40, 50) hit exact totals.
+   ============================================================ */
+const BASE_CHAPTERS = {
+
+/* ---------- CHAPTER 1 ---------- */
+ch1: {
+  code:"ಅಧ್ಯಾಯ 1",
+  name:"ವಿಜ್ಞಾನದ ಅದ್ಭುತ ಪ್ರಪಂಚ (Exploring the Wonderful World of Science)",
+  los:[9,10,11],
+  MCQ:[
+    {q:"ಕುತೂಹಲ ನಮಗೆ ಏನನ್ನು ಕೇಳಲು ಪ್ರೇರಣೆ ನೀಡುತ್ತದೆ?",options:["ಉತ್ತರ","ಕಥೆ","ಪ್ರಶ್ನೆ","ಅನಿಸಿಕೆ"],a:"ಪ್ರಶ್ನೆ",lo:10},
+    {q:"ವಿಜ್ಞಾನವು ನಮಗೆ ಏನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ?",options:["ಕಲೆ","ಪರಿಸರ","ಸಂಗೀತ","ನೃತ್ಯ"],a:"ಪರಿಸರ",lo:9},
+    {q:"ಜಗತ್ತನ್ನು ಅನ್ವೇಷಿಸಲು ಮತ್ತು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಈ ಕೆಳಗಿನ ಯಾವ ವಿಷಯ ಸಹಾಯ ಮಾಡುತ್ತದೆ?",options:["ಸಮಾಜ","ವಿಜ್ಞಾನ","ಕನ್ನಡ","ಗಣಿತ"],a:"ವಿಜ್ಞಾನ",lo:9},
+    {q:"ವಿಜ್ಞಾನವು ಮುಖ್ಯವಾಗಿ ಯಾವುದರ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿದೆ?",options:["ಅಭಿಪ್ರಾಯಗಳು","ಮೂಢನಂಬಿಕೆಗಳು","ಪ್ರಯೋಗಗಳು ಮತ್ತು ವೀಕ್ಷಣೆ","ಕಥೆಗಳು"],a:"ಪ್ರಯೋಗಗಳು ಮತ್ತು ವೀಕ್ಷಣೆ",lo:11},
+    {q:"ಜೀವಿಗಳಿರುವ ಏಕೈಕ ಗ್ರಹ ಯಾವುದು?",options:["ಮಂಗಳ","ಗುರು","ಬುಧ","ಭೂಮಿ"],a:"ಭೂಮಿ",lo:9},
+    {q:"ಭೂಮಿಯು ಬೆಳಕು ಮತ್ತು ಶಾಖವನ್ನು ಇದರಿಂದ ಪಡೆಯುತ್ತದೆ:",options:["ಸೂರ್ಯ","ಚಂದ್ರ","ಕೃತಕ ಉಪಗ್ರಹ","ನಕ್ಷತ್ರಪುಂಜ"],a:"ಸೂರ್ಯ",lo:9},
+    {q:"ಬೀಜವು ಗಿಡವಾಗಿ ಬೆಳೆಯಲು ಬೇಕಾದ ಅಂಶಗಳು:",options:["ಮಣ್ಣು","ನೀರು ಮತ್ತು ಗಾಳಿ","ಪೋಷಕಾಂಶಗಳು","ಮೇಲಿನ ಎಲ್ಲವೂ"],a:"ಮೇಲಿನ ಎಲ್ಲವೂ",lo:10},
+    {q:"ನೀರು ಮಂಜುಗಡ್ಡೆಯಾಗುವುದು ಯಾವಾಗ?",options:["ಬಿಸಿ ಮಾಡಿದಾಗ","ಕುದಿಸಿದಾಗ","ತಂಪು ಮಾಡಿದಾಗ","ಆವಿಯಾದಾಗ"],a:"ತಂಪು ಮಾಡಿದಾಗ",lo:10},
+    {q:"ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಬಹಳಷ್ಟು ಸಂದರ್ಭಗಳಲ್ಲಿ ನೈಸರ್ಗಿಕ ಘಟನೆ ಅಲ್ಲ?",options:["ಕಾಮನಬಿಲ್ಲು","ಮಿಂಚು","ಮಾಲಿನ್ಯ","ಮಳೆ"],a:"ಮಾಲಿನ್ಯ",lo:9},
+    {q:"ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ವೈಜ್ಞಾನಿಕ ವಿಧಾನದ ಹಂತವಲ್ಲ?",options:["ಊಹೆ","ತೀರ್ಮಾನ","ಕನಸು","ಪ್ರಶ್ನೆ"],a:"ಕನಸು",lo:11},
+    {q:"ವೈಜ್ಞಾನಿಕ ವಿಧಾನವು ಏನನ್ನು ಒಳಗೊಂಡಿದೆ?",options:["ಕೇವಲ ಊಹೆ","ಮೂಢನಂಬಿಕೆ","ಕ್ರಮಬದ್ಧವಾದ ತನಿಖೆ","ಯಾದೃಚ್ಛಿಕ ಊಹೆ"],a:"ಕ್ರಮಬದ್ಧವಾದ ತನಿಖೆ",lo:11},
+    {q:"ಆಕಾಶಕಾಯಗಳ ಬಗ್ಗೆ ಅಧ್ಯಯನ ಮಾಡುವ ವಿಜ್ಞಾನದ ಕ್ಷೇತ್ರ:",options:["ಖಗೋಳಶಾಸ್ತ್ರ","ರಸಾಯನಶಾಸ್ತ್ರ","ಜೀವಶಾಸ್ತ್ರ","ಭೂಗೋಳಶಾಸ್ತ್ರ"],a:"ಖಗೋಳಶಾಸ್ತ್ರ",lo:9}
+  ],
+  FILL:[
+    {q:"ಅನ್ವೇಷಣೆ ಮತ್ತು ಪ್ರಶ್ನಿಸುವಿಕೆ ______ ಹಂತದಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",a:"ಬಾಲ್ಯದ / ಕುತೂಹಲದ",lo:10},
+    {q:"ವಿಜ್ಞಾನವು ಬೃಹತ್ ಮತ್ತು ಕೊನೆಯಾಗದ ______ ನಂತಿದೆ.",a:"ಒಗಟಿನ",lo:9},
+    {q:"ನೂತನ ಆವಿಷ್ಕಾರಗಳು ಪ್ರಪಂಚದ ಬಗೆಗಿನ ನಮ್ಮ ಸಾಮಾನ್ಯ ತಿಳುವಳಿಕೆಯನ್ನು ______ ಮಾಡುತ್ತವೆ.",a:"ಬದಲಾವಣೆ (ವಿಸ್ತರಣೆ)",lo:9},
+    {q:"ಪ್ರಯೋಗಗಳ ಮೂಲಕ ಉತ್ತರಗಳನ್ನು ಕಂಡುಹಿಡಿಯುವ ಕ್ರಮಬದ್ಧ ಪ್ರಕ್ರಿಯೆಯನ್ನು ______ ಎನ್ನುತ್ತಾರೆ.",a:"ವೈಜ್ಞಾನಿಕ ವಿಧಾನ",lo:11},
+    {q:"______ ಎಂಬುದು ವಸ್ತುಗಳನ್ನು ಸೂಕ್ಷ್ಮವಾಗಿ ಗಮನಿಸುವ ಕ್ರಿಯೆ.",a:"ವೀಕ್ಷಣೆ / ಅವಲೋಕನ",lo:11},
+    {q:"ಪರೀಕ್ಷಿಸಬಹುದಾದ ವಿವರಣೆಯನ್ನು ______ ಎನ್ನುತ್ತಾರೆ.",a:"ಊಹೆ (Hypothesis)",lo:11},
+    {q:"ನಾವು ಸುರಕ್ಷಿತವಾಗಿ ಪ್ರಯೋಗಗಳನ್ನು ಮಾಡುವ ಸ್ಥಳ ______.",a:"ವಿಜ್ಞಾನ ಪ್ರಯೋಗಾಲಯ",lo:11},
+    {q:"ವಿಜ್ಞಾನವು ನಮಗೆ ದೈನಂದಿನ ______ ಬಗೆಹರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",a:"ಸಮಸ್ಯೆಗಳನ್ನು",lo:11},
+    {q:"ವಿಜ್ಞಾನಿಗಳು ಪರಿಸರವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ______ ವಿಧಾನ ಬಳಸುತ್ತಾರೆ.",a:"ವೈಜ್ಞಾನಿಕ",lo:11},
+    {q:"ದೊಡ್ಡ ಸಮಸ್ಯೆಗಳನ್ನು ಪರಿಹರಿಸಲು ವಿಜ್ಞಾನಿಗಳು ಬಹುಪಾಲು ______ ಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.",a:"ತಂಡ",lo:11}
+  ],
+  SHORT:[
+    {q:"ವಿಜ್ಞಾನ ಎಂದರೇನು?",a:"ನಾವು ವಾಸಿಸುತ್ತಿರುವ ಜಗತ್ತನ್ನು ಮತ್ತು ಪ್ರಕೃತಿಯ ಘಟನೆಗಳನ್ನು ವೀಕ್ಷಣೆ, ಪ್ರಶ್ನೆ, ಪ್ರಯೋಗ ಮತ್ತು ತಾರ್ಕಿಕತೆಯ ಮೂಲಕ ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ ವಿಧಾನವೇ ವಿಜ್ಞಾನ.",lo:9,marks:2},
+    {q:"ವಿಜ್ಞಾನ ಅಧ್ಯಯನದಲ್ಲಿ ಕುತೂಹಲ ಹೇಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ?",a:"ಕುತೂಹಲವು ಪ್ರಶ್ನೆ ಕೇಳಲು ಮತ್ತು ಅನ್ವೇಷಣೆ ಮಾಡಲು ಪ್ರೇರಣೆ ನೀಡಿ, ವೀಕ್ಷಣೆ ಹಾಗೂ ಪ್ರಯೋಗಗಳ ಮೂಲಕ ಆಳವಾದ ತಿಳುವಳಿಕೆ ಮೂಡಿಸುತ್ತದೆ.",lo:10,marks:2},
+    {q:"ವೈಜ್ಞಾನಿಕ ವಿಧಾನ ಎಂದರೇನು?",a:"ಸಮಸ್ಯೆಗಳನ್ನು ಅನ್ವೇಷಿಸಲು ಅನುಸರಿಸುವ ಕ್ರಮಬದ್ಧ ವಿಧಾನ; ಇದು ವೀಕ್ಷಣೆ, ಪ್ರಶ್ನೆ, ಊಹೆ, ಪ್ರಯೋಗ ಮತ್ತು ತೀರ್ಮಾನವನ್ನು ಒಳಗೊಂಡಿದೆ.",lo:11,marks:2},
+    {q:"ವೀಕ್ಷಣೆ (ಅವಲೋಕನ) ಮತ್ತು ತೀರ್ಮಾನದ ನಡುವಿನ ವ್ಯತ್ಯಾಸ ತಿಳಿಸಿ.",a:"ವೀಕ್ಷಣೆ: ಇಂದ್ರಿಯಗಳ ಮೂಲಕ ಮಾಹಿತಿ ಸಂಗ್ರಹಿಸುವುದು (ಉದಾ: ನೀರು ಕುದಿಯುವುದನ್ನು ನೋಡುವುದು). ತೀರ್ಮಾನ: ಅವಲೋಕನದ ಆಧಾರದ ಮೇಲೆ ಅಂತಿಮ ನಿರ್ಣಯಕ್ಕೆ ಬರುವುದು.",lo:11,marks:2},
+    {q:"ದೈನಂದಿನ ಜೀವನದಲ್ಲಿ ವೈಜ್ಞಾನಿಕ ವಿಧಾನವನ್ನು ಬಳಸುವ ಎರಡು ಉದಾಹರಣೆಗಳನ್ನು ಬರೆಯಿರಿ.",a:"1. ಬಲ್ಬ್ ಏಕೆ ಬೆಳಗುತ್ತಿಲ್ಲ ಎಂದು ಪರಿಶೀಲಿಸುವುದು; 2. ಹಾಲು ಏಕೆ ಉಕ್ಕಿ ಬರುತ್ತಿಲ್ಲ ಎಂಬ ಕಾರಣ ಹುಡುಕುವುದು.",lo:11,marks:2},
+    {q:"ವೈಜ್ಞಾನಿಕ ಸಂಶೋಧನೆಯಲ್ಲಿ ತಂಡ ಕಾರ್ಯ ಹೇಗೆ ಉಪಯುಕ್ತವಾಗಿದೆ?",a:"ಜ್ಞಾನ ಮತ್ತು ಆಲೋಚನೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಲು, ಫಲಿತಾಂಶಗಳನ್ನು ಪರೀಕ್ಷಿಸಲು ಹಾಗೂ ಸಮಸ್ಯೆಗಳನ್ನು ವೇಗವಾಗಿ ಪರಿಹರಿಸಲು ತಂಡ ಕಾರ್ಯ ಸಹಾಯಕ.",lo:11,marks:2}
+  ],
+  SOLVE:[
+    {q:"ವಿಜ್ಞಾನವು ನಮ್ಮ ದೈನಂದಿನ ಜೀವನಕ್ಕೆ ಹೇಗೆ ಸಂಬಂಧ ಹೊಂದಿದೆ? ಮೂರು ಉದಾಹರಣೆಗಳೊಂದಿಗೆ ವಿವರಿಸಿ.",a:"ಹಾಲು ಕುದಿಸುವುದು, ಮಳೆ ಬರುವುದು, ಮೊಬೈಲ್/ವಿದ್ಯುತ್ ಸಾಧನ ಬಳಸುವುದು ಮುಂತಾದ ದೈನಂದಿನ ಕ್ರಿಯೆಗಳಲ್ಲಿ ವಿಜ್ಞಾನದ ತತ್ವಗಳಿವೆ.",lo:9,marks:3},
+    {q:"ಭೂಮಿಯನ್ನು ವಿಶೇಷ ಗ್ರಹ ಎಂದು ಏಕೆ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ?",a:"ಇಲ್ಲಿಯವರೆಗೆ ಜೀವಿಗಳು ಕಂಡುಬಂದ ಏಕೈಕ ಗ್ರಹ ಭೂಮಿ; ಇಲ್ಲಿ ಉಸಿರಾಟಕ್ಕೆ ಗಾಳಿ, ಕುಡಿಯಲು ನೀರು ಮತ್ತು ಜೀವಿಗಳಿಗೆ ಸೂಕ್ತ ತಾಪಮಾನವಿದೆ.",lo:9,marks:3},
+    {q:"ವೈಜ್ಞಾನಿಕ ವಿಧಾನದಲ್ಲಿ ಇರುವ ಮುಖ್ಯ ಹಂತಗಳನ್ನು ಕ್ರಮವಾಗಿ ಬರೆಯಿರಿ (ಫ್ಲೋ ಚಾರ್ಟ್ ರೂಪದಲ್ಲಿ).",a:"ವೀಕ್ಷಣೆ → ಪ್ರಶ್ನೆ ಕೇಳುವುದು → ಊಹೆ ರೂಪಿಸುವುದು → ಪ್ರಯೋಗ ನಡೆಸುವುದು → ವಿಶ್ಲೇಷಣೆ → ತೀರ್ಮಾನ.",lo:11,marks:3},
+    {q:"ಬುದ್ಧಿವಂತರಾಗಬೇಕಾದರೆ 'ಏಕೆ' ಮತ್ತು 'ಹೇಗೆ' ಎಂದು ಪ್ರಶ್ನಿಸುವ ಗುಣವನ್ನು ಏಕೆ ಮೈಗೂಡಿಸಿಕೊಳ್ಳಬೇಕು? ವಿವರಿಸಿ.",a:"ಪ್ರಶ್ನಿಸುವುದರಿಂದ ಕುತೂಹಲ ಮತ್ತು ವಿಶ್ಲೇಷಣಾತ್ಮಕ ಚಿಂತನೆ ಬೆಳೆದು, ಸತ್ಯಾಸತ್ಯತೆಯನ್ನು ಪರೀಕ್ಷಿಸಿ ಸಮಸ್ಯೆಗಳಿಗೆ ಸರಿಯಾದ ಪರಿಹಾರ ಕಂಡುಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ.",lo:10,marks:3}
+  ],
+  APPLY:[
+    {q:"ಆಕಸ್ಮಿಕವಾಗಿ ನಿಮ್ಮ ಟಿವಿ ಕಾರ್ಯ ನಿರ್ವಹಿಸುತ್ತಿಲ್ಲ; ನೀವು ವೈಜ್ಞಾನಿಕ ವಿಧಾನವನ್ನು ಉಪಯೋಗಿಸಿ ಕಾರಣ ಮತ್ತು ಪರಿಹಾರವನ್ನು ಹೇಗೆ ಕಂಡುಹಿಡಿಯುವಿರಿ?",a:"ವೀಕ್ಷಣೆ: ಟಿವಿ ಆನ್ ಆಗುತ್ತಿಲ್ಲ. ಪ್ರಶ್ನೆ: ಏಕೆ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ? ಊಹೆ: ಪವರ್ ಕಾರ್ಡ್/ಪ್ಲಗ್/ರಿಮೋಟ್ ಬ್ಯಾಟರಿ ಸಮಸ್ಯೆ. ಪ್ರಯೋಗ: ಪ್ಲಗ್ ಬದಲಾಯಿಸಿ, ಬ್ಯಾಟರಿ ಪರೀಕ್ಷಿಸಿ. ತೀರ್ಮಾನ: ದೋಷ ಸರಿಪಡಿಸಿ ಟಿವಿ ಚಾಲನೆ.",lo:11,marks:4},
+    {q:"ವಿಜ್ಞಾನದಲ್ಲಿ ಕುತೂಹಲ ಮತ್ತು ಅನ್ವೇಷಣೆಯ ಮಹತ್ವವನ್ನು ಒಂದು ಉದಾಹರಣೆಯೊಂದಿಗೆ ವಿವರಿಸಿ.",a:"ಕುತೂಹಲವು 'ಏಕೆ?' ಎಂಬ ಪ್ರಶ್ನೆ ಹುಟ್ಟಿಸುತ್ತದೆ; ಅನ್ವೇಷಣೆಯು ಉತ್ತರ ಹುಡುಕುತ್ತದೆ. ಉದಾ: ಆಕಾಶ ಏಕೆ ನೀಲಿಯಾಗಿದೆ ಎಂದು ಪ್ರಶ್ನಿಸಿ ಓದುವಿಕೆ ಮತ್ತು ಪ್ರಯೋಗದಿಂದ ತಿಳಿಯುವುದು.",lo:10,marks:4},
+    {q:"ವಿಜ್ಞಾನವು ಪರಿಸರ ಮತ್ತು ಅದರಲ್ಲಿ ನಮ್ಮ ಸ್ಥಾನವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಯಾವ ಮಾರ್ಗಗಳನ್ನು ತೋರಿಸುತ್ತದೆ?",a:"ಜೀವಿಗಳ ಪರಸ್ಪರ ಅವಲಂಬನೆ, ಆಹಾರ ಸರಪಳಿ, ಮಾಲಿನ್ಯದ ಪರಿಣಾಮ ಮತ್ತು ಸಂಪನ್ಮೂಲ ಸಂರಕ್ಷಣೆಯ ಅರಿವು ನೀಡಿ ಪರಿಸರವನ್ನು ರಕ್ಷಿಸುವ ಜವಾಬ್ದಾರಿ ಕಲಿಸುತ್ತದೆ.",lo:9,marks:4},
+    {q:"ಪ್ರಕೃತಿಯ ವೈವಿಧ್ಯತೆಯು ಮಕ್ಕಳಲ್ಲಿ ಹೇಗೆ ವೈಜ್ಞಾನಿಕ ಮನೋಭಾವವನ್ನು (Scientific Temper) ರೂಪಿಸುತ್ತದೆ?",a:"ಸಸ್ಯಗಳು, ಪ್ರಾಣಿಗಳು, ಮಳೆ, ಹಗಲು-ರಾತ್ರಿಯ ವೈವಿಧ್ಯತೆಯನ್ನು ಗಮನಿಸಿ ಪ್ರಶ್ನೆ ಕೇಳುವ, ವೀಕ್ಷಿಸುವ ಮತ್ತು ಸಾಕ್ಷ್ಯ ಆಧರಿಸಿ ತೀರ್ಮಾನಿಸುವ ಅಭ್ಯಾಸವನ್ನು ಬೆಳೆಸುತ್ತದೆ.",lo:10,marks:4}
+  ],
+  HOTS:[
+    {q:"'ವಿಜ್ಞಾನವು ಕೇವಲ ಮಾಹಿತಿಯ ಸಂಗ್ರಹವಲ್ಲ, ಅದು ನಿರಂತರ ಪ್ರಶ್ನಿಸುವಿಕೆ ಮತ್ತು ಸಹಕಾರದ ಪ್ರಕ್ರಿಯೆ' — ಈ ಹೇಳಿಕೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ.",a:"ವಿಜ್ಞಾನವು ಹಳೆಯ ಸತ್ಯಗಳ ಮೇಲೆ ಹೊಸ ಸಾಕ್ಷ್ಯಗಳ ಆಧಾರದ ಮೇಲೆ ಜ್ಞಾನವನ್ನು ನಿರ್ಮಿಸುತ್ತದೆ. ವಿಜ್ಞಾನಿಗಳು ತಂಡವಾಗಿ ಕೆಲಸ ಮಾಡಿ, ತಪ್ಪುಗಳನ್ನು ಸರಿಪಡಿಸಿಕೊಂಡು, ಇನ್ನೂ ಉತ್ತರ ಸಿಗದ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರ ಹುಡುಕುತ್ತಾರೆ.",lo:11,marks:5},
+    {q:"ನೀರು ಆವಿಯಾಗುವುದು, ಮೋಡವಾಗುವುದು ಮತ್ತು ಮಳೆಯಾಗುವ ಜಲಚಕ್ರದ ಪ್ರಕ್ರಿಯೆಯನ್ನು ವೈಜ್ಞಾನಿಕ ವೀಕ್ಷಣೆ ಮತ್ತು ಕಾರಣಗಳೊಂದಿಗೆ ವಿವರಿಸಿ.",a:"ಸೂರ್ಯನ ಶಾಖದಿಂದ ನೀರು ಆವಿಯಾಗಿ ಮೇಲೇರಿ ತಂಪಾದಾಗ ಸಾಂದ್ರೀಕರಣಗೊಂಡು ಮೋಡಗಳಾಗುತ್ತವೆ; ಹನಿಗಳು ಭಾರವಾದಾಗ ಮಳೆಯಾಗಿ ಭೂಮಿಗೆ ಬಿದ್ದು ಜಲಮೂಲಗಳನ್ನು ಸೇರುತ್ತವೆ.",lo:9,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 2 ---------- */
+ch2: {
+  code:"ಅಧ್ಯಾಯ 2",
+  name:"ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ (Diversity in the Living World)",
+  los:[7,8],
+  MCQ:[
+    {q:"ಇರುವೆಯ ಕಾಲುಗಳ ಸಂಖ್ಯೆ ಎಷ್ಟು?",options:["2","4","6","8"],a:"6",lo:7},
+    {q:"ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಗುಂಪಿಗೆ ಸೇರದ್ದು ಯಾವುದು?",options:["ಸಸ್ಯಗಳು","ಕೀಟಗಳು","ಪಕ್ಷಿಗಳು","ಪರ್ವತಗಳು"],a:"ಪರ್ವತಗಳು",lo:7},
+    {q:"ಸಸ್ಯಗಳ ವೈವಿಧ್ಯತೆಯನ್ನು ಗುರುತಿಸಲು ಸಹಾಯಕವಾಗದ ಲಕ್ಷಣ ಯಾವುದು?",options:["ಎತ್ತರ / ಗಿಡ್ಡ","ಅನುಕೂಲ / ಅನಾನುಕೂಲ","ಕಾಂಡದ ಆಕಾರ","ಎಲೆಗಳ ರಚನೆ"],a:"ಅನುಕೂಲ / ಅನಾನುಕೂಲ",lo:7},
+    {q:"ವೆನ್ ಚಿತ್ರದಲ್ಲಿ A ಭಾಗವು ಜಲವಾಸಿಗಳನ್ನೂ, B ಭಾಗವು ನೆಲವಾಸಿಗಳನ್ನೂ ಪ್ರತಿನಿಧಿಸಿದರೆ C (ಮಧ್ಯದ) ಭಾಗವನ್ನು ಪ್ರತಿನಿಧಿಸುವ ಜೀವಿಗಳು:",options:["ನೆಲವಾಸಿಗಳು","ಜಲವಾಸಿಗಳು","ಆಕಾಶವಾಸಿಗಳು","ಉಭಯವಾಸಿಗಳು"],a:"ಉಭಯವಾಸಿಗಳು",lo:8},
+    {q:"ಕಾಂಡ ತೆಳುವಾಗಿದ್ದು, ಎಳಸಾಗಿ, ಹಸಿರಿನಿಂದ ಕೂಡಿರುವ ಸಸ್ಯದ ವಿಧ ಯಾವುದು?",options:["ಮೂಲಿಕೆ","ಮರ","ಬಳ್ಳಿಗಳು","ನೆಲಬಳ್ಳಿಗಳು"],a:"ಮೂಲಿಕೆ",lo:7},
+    {q:"ದುರ್ಬಲ ಕಾಂಡವಿದ್ದು ಆಧಾರವನ್ನು ಪಡೆದು ಮೇಲೆ ಹತ್ತುವ ಸಸ್ಯಗಳು:",options:["ನೆಲಬಳ್ಳಿ","ಅಡರುಬಳ್ಳಿ","A ಮತ್ತು B ಎರಡೂ","ಯಾವುದೂ ಅಲ್ಲ"],a:"ಅಡರುಬಳ್ಳಿ",lo:7},
+    {q:"ಕೆಳಗಿನವುಗಳಲ್ಲಿ ತಪ್ಪಾದ ಹೇಳಿಕೆ ಯಾವುದು?",options:["ಕಡಲೆ – ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ","ಗೋಧಿ – ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ","ಮೆಕ್ಕೆಜೋಳ – ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ","ರಾಗಿ – ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ"],a:"ಕಡಲೆ – ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ",lo:7},
+    {q:"ಪಾರ್ಶ್ವ ಬೇರುಗಳು ಇಲ್ಲಿ ಕಂಡುಬರುತ್ತವೆ:",options:["ತಾಯಿಬೇರು","ತಂತುಬೇರು","ಎರಡೂ","ಯಾವುದೂ ಅಲ್ಲ"],a:"ತಾಯಿಬೇರು",lo:7},
+    {q:"ಸರಿಯಾದ ಹೇಳಿಕೆಯನ್ನು ಗುರುತಿಸಿ: P: ಮೆಕ್ಕೆಜೋಳವು ಒಂದು ಏಕದಳ ಸಸ್ಯ; Q: ಮೆಕ್ಕೆಜೋಳವು ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸವನ್ನು ಹೊಂದಿದೆ.",options:["P ಮತ್ತು Q ಎರಡೂ ಸರಿ","P ಸರಿ, Q ತಪ್ಪು","P ತಪ್ಪು, Q ಸರಿ","P ಮತ್ತು Q ಎರಡೂ ತಪ್ಪು"],a:"P ಮತ್ತು Q ಎರಡೂ ಸರಿ",lo:7},
+    {q:"ಒಂಟೆಯು ಮರುಭೂಮಿ ಪರಿಸರದಲ್ಲಿ ಬದುಕಲು ಸಹಾಯಕವಾದ ಅಂಶ:",options:["ಉದ್ದನೆಯ ಕಾಲುಗಳು","ಸ್ವಲ್ಪ ಮೂತ್ರ ಮತ್ತು ಒಣ ಸಗಣಿ","ಅಗಲವಾದ ಪಾದಗಳು","ಮೇಲಿನ ಎಲ್ಲವೂ"],a:"ಮೇಲಿನ ಎಲ್ಲವೂ",lo:8},
+    {q:"ಯಾವುದೇ ಜೀವಿಯು ತನ್ನ ಪರಿಸರದಲ್ಲಿ ಸಹಜವಾಗಿ ಬದುಕಲು ಸಹಾಯಕವಾಗುವ ನಿರ್ದಿಷ್ಟ ಲಕ್ಷಣಗಳನ್ನು ಹೀಗೆನ್ನುವರು:",options:["ಬದುಕುವುದು","ಹೊಂದಾಣಿಕೆ (Adaptation)","ಜೀವಿಸುವುದು","ಬೆಳವಣಿಗೆ"],a:"ಹೊಂದಾಣಿಕೆ (Adaptation)",lo:8},
+    {q:"ಪಾಪಾಸುಕಳ್ಳಿಯ ಮುಳ್ಳುಗಳು ಸಸ್ಯದ ಯಾವ ಭಾಗದ ಮಾರ್ಪಾಡಾದ ರಚನೆ?",options:["ಎಲೆ","ಹೂ","ಬೇರು","ಕಾಂಡ"],a:"ಎಲೆ",lo:8}
+  ],
+  FILL:[
+    {q:"ಟೊಮೆಟೊ : ಮೂಲಿಕೆ :: ಗುಲಾಬಿ : ______",a:"ಪೊದೆ",lo:7},
+    {q:"ಪಾರಿವಾಳ : ರೆಕ್ಕೆಗಳು :: ಮೀನು : ______",a:"ಈಜುರೆಕ್ಕೆಗಳು",lo:8},
+    {q:"ಬೆಳೆಯಲು ಆಧಾರ ಅಗತ್ಯವಿರುವ, ದುರ್ಬಲ ಕಾಂಡವಿರುವ ಸಸ್ಯಗಳೇ ______",a:"ಬಳ್ಳಿಗಳು (ಅಡರುಬಳ್ಳಿ)",lo:7},
+    {q:"ಎಲೆಯ ಮೇಲಿನ ನಾಳಗಳ ಜೋಡಣೆಯನ್ನು ______ ಎಂದು ಕರೆಯುತ್ತಾರೆ.",a:"ನಾಳವಿನ್ಯಾಸ",lo:7},
+    {q:"ದ್ವಿದಳ ಧಾನ್ಯಗಳ ಸಸ್ಯಗಳು ______ ನಾಳವಿನ್ಯಾಸ ಮತ್ತು ______ ಬೇರು ವ್ಯವಸ್ಥೆಯನ್ನು ಹೊಂದಿರುತ್ತವೆ.",a:"ಜಾಲಬಂಧ ಮತ್ತು ತಾಯಿಬೇರು",lo:7},
+    {q:"ಏಕದಳ ಧಾನ್ಯಗಳ ಸಸ್ಯಗಳು ______ ನಾಳವಿನ್ಯಾಸ ಮತ್ತು ______ ಬೇರು ವ್ಯವಸ್ಥೆಯನ್ನು ಹೊಂದಿರುತ್ತವೆ.",a:"ಸಮಾಂತರ ಮತ್ತು ತಂತುಬೇರು",lo:7},
+    {q:"ಜೀವಿಗಳನ್ನು ಅವುಗಳ ಸಾಮಾನ್ಯ ಗುಣಲಕ್ಷಣಗಳ ಆಧಾರದ ಮೇಲೆ ಗುಂಪುಗಳಾಗಿಸುವ ವಿಧಾನವನ್ನು ______ ಎನ್ನುವರು.",a:"ಗುಂಪುಗೂಡಿಸುವಿಕೆ (ವರ್ಗೀಕರಣ)",lo:7},
+    {q:"ಸಸ್ಯಗಳು ಮತ್ತು ಪ್ರಾಣಿಗಳು ವಾಸಿಸುವ ಸ್ಥಳವನ್ನು ಅವುಗಳ ______ ಎನ್ನುವರು.",a:"ಆವಾಸ (Habitat)",lo:8},
+    {q:"ನೆಲದ ಮೇಲೆ ವಾಸಿಸುವ ಸಸ್ಯಗಳು ಮತ್ತು ಪ್ರಾಣಿಗಳನ್ನು ______ ಎನ್ನುತ್ತಾರೆ.",a:"ನೆಲವಾಸಿಗಳು",lo:8},
+    {q:"ನೀರಿನಲ್ಲಿ ಮತ್ತು ನೆಲದ ಮೇಲೆ ಎರಡೂ ಕಡೆ ವಾಸಿಸುವ ಜೀವಿಗಳನ್ನು ______ ಎನ್ನುವರು.",a:"ಉಭಯವಾಸಿಗಳು",lo:8}
+  ],
+  SHORT:[
+    {q:"ಸಸ್ಯಗಳಲ್ಲಿ ಗಮನಿಸಿರುವ ಯಾವುದಾದರೂ ಎರಡು ವೈವಿಧ್ಯಮಯ ಗುಣಗಳನ್ನು ತಿಳಿಸಿ.",a:"1. ಎತ್ತರ/ಗಿಡ್ಡ, ಗಡಸು/ಮೃದು ಕಾಂಡ; 2. ಕಾಂಡ ಮತ್ತು ರೆಂಬೆಗಳ ಮೇಲೆ ವಿವಿಧ ಆಕಾರದ ಎಲೆಗಳ ಜೋಡಣೆ.",lo:7,marks:2},
+    {q:"ನಾವು ಸಸ್ಯ ಮತ್ತು ಪ್ರಾಣಿಗಳನ್ನು ಏಕೆ ಗುಂಪುಗೊಳಿಸಬೇಕು? ಕಾರಣ ಕೊಡಿ.",a:"ಜೀವಿಗಳನ್ನು ಗುಂಪುಗೂಡಿಸುವುದರಿಂದ ಅವುಗಳ ವೈವಿಧ್ಯತೆ ಮತ್ತು ಸಾಮ್ಯತೆಗಳ ಅಧ್ಯಯನವನ್ನು ಸುಲಭವಾಗಿ ಮಾಡಬಹುದು.",lo:7,marks:2},
+    {q:"ಸಸ್ಯಗಳನ್ನು ಕಾಂಡದ ಗುಣಲಕ್ಷಣದ ಆಧಾರದ ಮೇಲೆ ಎಷ್ಟು ವಿಧಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಗಿದೆ? ಅವು ಯಾವುವು?",a:"ಮೂರು ವಿಧಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಗಿದೆ: ಮರಗಳು, ಪೊದೆಗಳು ಮತ್ತು ಮೂಲಿಕೆಗಳು.",lo:7,marks:2},
+    {q:"ತಾಯಿಬೇರು ಮತ್ತು ತಂತುಬೇರುಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸಗಳನ್ನು ಬರೆಯಿರಿ.",a:"ತಾಯಿಬೇರು ಒಂದು ಪ್ರಧಾನ ಬೇರು ಮತ್ತು ಪಾರ್ಶ್ವ ಬೇರುಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ (ದ್ವಿದಳ ಸಸ್ಯ); ತಂತುಬೇರು ಪ್ರಧಾನ ಬೇರು ಹೊಂದಿರುವುದಿಲ್ಲ, ಸಮಾನ ಬೇರುಗಳ ಗುಂಪಾಗಿರುತ್ತದೆ (ಏಕದಳ ಸಸ್ಯ).",lo:7,marks:2},
+    {q:"ಸಸ್ಯವನ್ನು ಬೇರು ಸಮೇತ ಕೀಳದೆ ಅದು ಯಾವ ಬಗೆಯ ಬೇರನ್ನು ಹೊಂದಿದೆ ಎಂದು ಹೇಗೆ ತಿಳಿಯುವೆ? ವಿವರಿಸಿ.",a:"ಎಲೆಯ ನಾಳವಿನ್ಯಾಸ ಸಮಾಂತರವಾಗಿದ್ದರೆ ತಂತುಬೇರು; ಎಲೆಯ ನಾಳವಿನ್ಯಾಸ ಜಾಲಬಂಧವಾಗಿದ್ದರೆ ತಾಯಿಬೇರು ಇರುತ್ತದೆ.",lo:7,marks:2},
+    {q:"ಉಷ್ಣ ಮರುಭೂಮಿಯ ವಾತಾವರಣದ ಎರಡು ಲಕ್ಷಣಗಳನ್ನು ಬರೆಯಿರಿ.",a:"1. ನೀರಿನ ಲಭ್ಯತೆ ಕಡಿಮೆ; 2. ಹಗಲಿನಲ್ಲಿ ತುಂಬಾ ಬಿಸಿಲು, ರಾತ್ರಿ ತುಂಬಾ ಚಳಿ.",lo:8,marks:2}
+  ],
+  SOLVE:[
+    {q:"ನಿಮಗೆ ಗೋಧಿ ಕಾಳು ಮತ್ತು ಹುರುಳಿ ಕಾಳುಗಳನ್ನು ನೀಡಿದರೆ ಅವುಗಳ ಸಸ್ಯಗಳ ಬೇರು ವ್ಯವಸ್ಥೆ ಮತ್ತು ಎಲೆಯ ನಾಳವಿನ್ಯಾಸವನ್ನು ತಿಳಿಸಿ.",a:"ಗೋಧಿ: ಏಕದಳ — ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ ಮತ್ತು ತಂತುಬೇರು ವ್ಯವಸ್ಥೆ. ಹುರುಳಿ: ದ್ವಿದಳ — ಜಾಲಬಂಧ ನಾಳವಿನ್ಯಾಸ ಮತ್ತು ತಾಯಿಬೇರು ವ್ಯವಸ್ಥೆ.",lo:7,marks:3},
+    {q:"ಕಾಂಡದ ಗುಣಲಕ್ಷಣದ ಆಧಾರದ ಮೇಲೆ ಪೊದೆ ಮತ್ತು ಮರದ ನಡುವಿನ ವ್ಯತ್ಯಾಸಗಳೇನು?",a:"ಪೊದೆ: ಕಾಂಡದ ಬುಡದ ಹತ್ತಿರ ಕವಲುಗಳಿದ್ದು ಕಾಂಡ ಅತಿ ಗಟ್ಟಿಯಾಗಿರುವುದಿಲ್ಲ. ಮರ: ಕಾಂಡ ಎತ್ತರ, ದಪ್ಪ ಮತ್ತು ಗಟ್ಟಿಯಾಗಿದ್ದು ನೆಲದಿಂದ ಎತ್ತರದಲ್ಲಿ ಕವಲೊಡೆಯುತ್ತದೆ.",lo:7,marks:3},
+    {q:"ಉಷ್ಣ ಮರುಭೂಮಿಯಲ್ಲಿರುವ ಒಂಟೆ ಹಾಗೂ ಚಳಿಯ ಮರುಭೂಮಿಯಲ್ಲಿರುವ ಒಂಟೆಗಳ ದೇಹದ ರಚನೆಯಲ್ಲಿನ ವ್ಯತ್ಯಾಸಗಳೇನು?",a:"ಉಷ್ಣ ಮರುಭೂಮಿಯ ಒಂಟೆ: ಉದ್ದನೆಯ ಕಾಲುಗಳು, ಅಗಲವಾದ ಪಾದ ಮತ್ತು ಒಂದು ಡುಬ್ಬ. ಚಳಿಯ ಮರುಭೂಮಿಯ ಒಂಟೆ: ಚಿಕ್ಕ ಕಾಲುಗಳು ಮತ್ತು ಎರಡು ಡುಬ್ಬಗಳು.",lo:8,marks:3},
+    {q:"ಈ ಕೆಳಗಿನ ಅಂಗಗಳ ಕಾರ್ಯವೇನು? i) ಬಾತುಕೋಳಿಯ ಜಾಲಪಾದ ii) ಮೀನಿನ ಕಿವಿರು iii) ಪಾಪಾಸುಕಳ್ಳಿಯ ಮಾಂಸಲ ಕಾಂಡ",a:"i) ಈಜಲು ಸಹಾಯಕ; ii) ನೀರಿನಲ್ಲಿ ಕರಗಿದ ಆಮ್ಲಜನಕದಿಂದ ಉಸಿರಾಡಲು; iii) ನೀರು ಸಂಗ್ರಹಿಸಿ ಆಹಾರ ತಯಾರಿಸಲು.",lo:8,marks:3}
+  ],
+  APPLY:[
+    {q:"ಒಂಟೆಯ ದೇಹದ ರಚನೆಯು ಮರುಭೂಮಿಯ ಪರಿಸರದಲ್ಲಿ ಬದುಕಲು ಹೇಗೆ ಸಹಾಯಕವಾಗಿದೆ? ವಿವರಿಸಿ.",a:"ಉದ್ದ ಕಾಲುಗಳು ಬಿಸಿ ಮರಳಿನಿಂದ ದೇಹವನ್ನು ದೂರವಿಡುತ್ತವೆ; ಅಗಲ ಪಾದಗಳು ಮರಳಲ್ಲಿ ಹೂಳದಂತೆ ನಡೆಯಲು ನೆರವಾಗುತ್ತವೆ; ಬೆವರದಿರುವುದರಿಂದ ನೀರು ಉಳಿಯುತ್ತದೆ ಮತ್ತು ಡುಬ್ಬದಲ್ಲಿ ಕೊಬ್ಬು/ಶಕ್ತಿ ಸಂಗ್ರಹವಾಗುತ್ತದೆ.",lo:8,marks:4},
+    {q:"ಪರ್ವತ ಪ್ರದೇಶದಲ್ಲಿರುವ ದೇವದಾರು ಮರಗಳಿಗೆ ಅವುಗಳ ಶಂಕುವಿನಾಕಾರ ಮತ್ತು ಇಳಿಜಾರು ರೆಂಬೆಗಳಿಂದಾಗುವ ಅನುಕೂಲಗಳೇನು?",a:"ಶಂಕುವಿನಾಕಾರ ಮತ್ತು ಇಳಿಜಾರು ರೆಂಬೆಗಳಿಂದಾಗಿ ಅವುಗಳ ಮೇಲೆ ಬೀಳುವ ಹಿಮವು ಸುಲಭವಾಗಿ ಕೆಳಗೆ ಜಾರಿಹೋಗಿ ರೆಂಬೆಗಳು ಮುರಿಯದಂತೆ ರಕ್ಷಿಸುತ್ತದೆ.",lo:8,marks:4},
+    {q:"'ಕಪ್ಪೆಯನ್ನು ಉಭಯವಾಸಿ (Amphibian) ಎನ್ನುವರು' — ಕಾರಣವೇನು ಮತ್ತು ನೀರಿನಲ್ಲಿ ಹಾಗೂ ನೆಲದಲ್ಲಿ ಹೊಂದಾಣಿಕೆ ಹೇಗೆ?",a:"ಕಪ್ಪೆಯು ನೀರಿನಲ್ಲಿ ಮತ್ತು ನೆಲದ ಮೇಲೆ ಎರಡೂ ಕಡೆ ಬದುಕಬಲ್ಲದು; ಗೊದಮೊಟ್ಟೆ ನೀರಿನಲ್ಲಿ ಬದುಕಿ ಈಜಲು ಬಾಲ ಹೊಂದಿದ್ದು, ವಯಸ್ಕ ಕಪ್ಪೆ ನೆಲ-ನೀರು ಎರಡರಲ್ಲೂ ಉಸಿರಾಡಬಲ್ಲದು.",lo:8,marks:4},
+    {q:"'ಒಂದು ನಿರ್ದಿಷ್ಟ ಪ್ರದೇಶದಲ್ಲಿ ಕಂಡುಬರುವ ಸಸ್ಯಗಳು ಮತ್ತು ಪ್ರಾಣಿಗಳು ಆ ಪ್ರದೇಶದ ವೈವಿಧ್ಯತೆಗೆ ಕೊಡುಗೆ ನೀಡುತ್ತವೆ' — ಉದಾಹರಣೆಯೊಂದಿಗೆ ವಿವರಿಸಿ.",a:"ಸಸ್ಯಗಳು ಪ್ರಾಣಿಗಳಿಗೆ ಆಹಾರ ಮತ್ತು ಆಶ್ರಯ ನೀಡುತ್ತವೆ; ಪ್ರಾಣಿಗಳು ಹಣ್ಣು ತಿಂದು ಬೀಜ ಪ್ರಸಾರ ಮತ್ತು ಪರಾಗಸ್ಪರ್ಶಕ್ಕೆ ನೆರವಾಗಿ ಪರಿಸರ ಸಮತೋಲನ ಕಾಪಾಡುತ್ತವೆ.",lo:8,marks:4}
+  ],
+  HOTS:[
+    {q:"ಮರುಭೂಮಿಯ ಸಸ್ಯಗಳಾದ ಪಾಪಾಸುಕಳ್ಳಿಯಲ್ಲಿ ಎಲೆಗಳು ಮುಳ್ಳುಗಳಾಗಿ ಏಕೆ ಮಾರ್ಪಟ್ಟಿವೆ ಮತ್ತು ಅದರ ಕಾಂಡ ಹಸಿರಾಗಿ ದಪ್ಪವಾಗಿರಲು ಕಾರಣವೇನು?",a:"ಎಲೆಗಳು ಮುಳ್ಳುಗಳಾಗಿ ಮಾರ್ಪಡುವುದರಿಂದ ಸಾರವಿಸರ್ಜನೆ ಮೂಲಕ ನೀರು ನಷ್ಟವಾಗುವುದನ್ನು ತಡೆಯುತ್ತದೆ ಮತ್ತು ಪ್ರಾಣಿಗಳಿಂದ ರಕ್ಷಣೆ ಸಿಗುತ್ತದೆ; ಹಸಿರು ಮಾಂಸಲ ಕಾಂಡವು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ನಡೆಸಿ ನೀರು ಶೇಖರಿಸುತ್ತದೆ.",lo:8,marks:5},
+    {q:"ಭೂಆವಾಸ (ಅರಣ್ಯ, ಹುಲ್ಲುಗಾವಲು, ಮರುಭೂಮಿ, ಪರ್ವತ) ಮತ್ತು ಜಲಆವಾಸಗಳ (ಕೊಳ, ಸರೋವರ, ನದಿ, ಸಾಗರ) ನಡುವಿನ ಹೊಂದಾಣಿಕೆಯ ವ್ಯತ್ಯಾಸಗಳನ್ನು ತುಲನೆ ಮಾಡಿ.",a:"ಭೂಆವಾಸ ಜೀವಿಗಳು ನೀರಿನ ಕೊರತೆ, ತಾಪಮಾನ ಮತ್ತು ಆಧಾರಕ್ಕೆ ತಕ್ಕಂತೆ ಹೊಂದಿಕೊಂಡಿರುತ್ತವೆ; ಜಲಆವಾಸ ಜೀವಿಗಳು ಈಜಲು (ಈಜುರೆಕ್ಕೆ/ಜಾಲಪಾದ) ಮತ್ತು ನೀರಿನಲ್ಲಿ ಉಸಿರಾಡಲು (ಕಿವಿರು/ಚರ್ಮ) ವಿಶೇಷ ರಚನೆ ಹೊಂದಿರುತ್ತವೆ.",lo:8,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 3 ---------- */
+ch3: {
+  code:"ಅಧ್ಯಾಯ 3",
+  name:"ಮನದುಂಬಿದ ಊಟ : ಸ್ವಸ್ಥ ಶರೀರಕ್ಕೆ ಸೋಪಾನ (Mindful Eating: A Path to a Healthy Body)",
+  los:[12],
+  MCQ:[
+    {q:"ರಾಜು-ಉಪ್ಪಿಟ್ಟು, ರವಿ-ಇಡ್ಲಿ, ನಮಿತಾ-ಚಪಾತಿ, ನವ್ಯ-ತರಕಾರಿ ಪಲಾವ್ ಸೇವಿಸಿದ್ದಾರೆ; ಇದರಿಂದ ತಿಳಿಯುವುದೇನು?",options:["ಆಹಾರದಲ್ಲಿ ಏಕತೆ ಇದೆ","ಆಹಾರದಲ್ಲಿ ಸಾಮ್ಯತೆ ಇದೆ","ಆಹಾರದಲ್ಲಿ ವೈವಿಧ್ಯತೆ ಇದೆ","ಎಲ್ಲವೂ ತಪ್ಪು"],a:"ಆಹಾರದಲ್ಲಿ ವೈವಿಧ್ಯತೆ ಇದೆ",lo:12},
+    {q:"ದೇಹದ ಬೆಳವಣಿಗೆ ಮತ್ತು ದುರಸ್ತಿಗೆ ಅವಶ್ಯಕವಾದ ಪ್ರೋಟೀನ್ ಇವುಗಳಲ್ಲಿ ಸಮೃದ್ಧವಾಗಿದೆ:",options:["ಬಟಾಣಿ ಮತ್ತು ಮೀನು","ಅಕ್ಕಿ ಮತ್ತು ತುಪ್ಪ","ಮೆಕ್ಕೆಜೋಳ ಮತ್ತು ಮೊಟ್ಟೆ","ಸಜ್ಜೆ ಮತ್ತು ಗೆಣಸು"],a:"ಬಟಾಣಿ ಮತ್ತು ಮೀನು",lo:12},
+    {q:"ಕುತ್ತಿಗೆಯಲ್ಲಿನ ಗ್ರಂಥಿಗಳು (ಗಳಗಂಡ) ಊದಿದಂತೆ ಕಾಣುವ ವ್ಯಕ್ತಿಗೆ ಸರಿಯಾದ ಸಲಹೆ:",options:["ಕಬ್ಬಿಣ ಹೆಚ್ಚಾಗಿರುವ ಸೊಪ್ಪು ಸೇವಿಸಿ","ಸಿಟ್ರಸ್ ಹಣ್ಣು ಮಾತ್ರ ಸೇವಿಸಿ","ಅಯೋಡಿನ್ ಯುಕ್ತ ಉಪ್ಪು, ಸಮುದ್ರದ ಮೀನು, ಪಾಲಕ್ ಸೊಪ್ಪು ಸೇವಿಸಿ","ತುಪ್ಪ ಮಾತ್ರ ಸೇವಿಸಿ"],a:"ಅಯೋಡಿನ್ ಯುಕ್ತ ಉಪ್ಪು, ಸಮುದ್ರದ ಮೀನು, ಪಾಲಕ್ ಸೊಪ್ಪು ಸೇವಿಸಿ",lo:12},
+    {q:"ಮೊಳಕೆ ಕಟ್ಟಿದ ಹುರುಳಿಕಾಳು, ಹೆಸರುಕಾಳುಗಳಲ್ಲಿ ಸಮೃದ್ಧವಾಗಿರುವ ಪೋಷಕಾಂಶ:",options:["ಪ್ರೋಟೀನ್ ಮತ್ತು ಜೀವಸತ್ವಗಳು","ಕೇವಲ ಕೊಬ್ಬು","ಕೇವಲ ಪಿಷ್ಟ","ಲವಣ ಮಾತ್ರ"],a:"ಪ್ರೋಟೀನ್ ಮತ್ತು ಜೀವಸತ್ವಗಳು",lo:12},
+    {q:"ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ನಾರಿನಂಶವಿರುವ ಪದಾರ್ಥ ಯಾವುದು?",options:["ತುಪ್ಪ","ಮಾಂಸ","ಅಕ್ಕಿ","ನುಗ್ಗೆಕಾಯಿ"],a:"ನುಗ್ಗೆಕಾಯಿ",lo:12},
+    {q:"ಮಾವಿನಕಾಯಿ ಚೂರೊಂದರ ಮೇಲೆ ದುರ್ಬಲ ಅಯೋಡಿನ್ ದ್ರಾವಣ ಹಾಕಿದಾಗ ನೇರಳೆ ಬಣ್ಣ ಕಾಣಿಸಿದರೆ ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ?",options:["ಪಿಷ್ಟ ಇದೆ","ಪಿಷ್ಟವಿಲ್ಲ","ಕೆಂಪು ಬಣ್ಣವಿದೆ","ಸಕ್ಕರೆ ಇದೆ"],a:"ಪಿಷ್ಟ ಇದೆ",lo:12},
+    {q:"ದ್ರಾವಣಕ್ಕೆ 2 ಹನಿ ಕಾಪರ್ ಸಲ್ಫೇಟ್ ಮತ್ತು 10 ಹನಿ ಕಾಸ್ಟಿಕ್ ಸೋಡಾ ಸೇರಿಸಿದಾಗ ನೇರಳೆ ಬಣ್ಣ ಬಂದರೆ ಅದರಲ್ಲಿರುವುದು:",options:["ಪ್ರೋಟೀನ್","ಗ್ಲುಕೋಸ್","ಕೊಬ್ಬು","ಪಿಷ್ಟ"],a:"ಪ್ರೋಟೀನ್",lo:12},
+    {q:"ಕಾಗದದ ಹಾಳೆಯಲ್ಲಿ ಶೇಂಗಾ ಬೀಜ ಜಜ್ಜಿದಾಗ ಎಣ್ಣೆ ಕಲೆ ಮೂಡಿದರೆ ಅದು ಯಾವ ಪೋಷಕದ ಇರುವಿಕೆ ಸೂಚಿಸುತ್ತದೆ?",options:["ಪ್ರೋಟೀನ್","ಪಿಷ್ಟ","ಕೊಬ್ಬು (ಲಿಪಿಡ್)","ವಿಟಮಿನ್ D"],a:"ಕೊಬ್ಬು (ಲಿಪಿಡ್)",lo:12},
+    {q:"ಪಾನಿ ಪುರಿ, ಚಿಪ್ಸ್, ಕ್ಯಾಂಡಿಬಾರ್‌ಗಳನ್ನು ಹೆಚ್ಚಾಗಿ ಸೇವಿಸಬಾರದು; ಏಕೆಂದರೆ ಇವು:",options:["ಪ್ರೋಟೀನ್ ಮಾತ್ರ ಇವೆ","ರಕ್ಷಣಾತ್ಮಕ ಪೋಷಕ ಮಾತ್ರ","ತುಂಬಾ ದುಬಾರಿ","ಹೆಚ್ಚು ಸಕ್ಕರೆ/ಕೊಬ್ಬು ಮತ್ತು ಕಡಿಮೆ ಪೋಷಕಾಂಶವುಳ್ಳ ಜಂಕ್ ಫುಡ್"],a:"ಹೆಚ್ಚು ಸಕ್ಕರೆ/ಕೊಬ್ಬು ಮತ್ತು ಕಡಿಮೆ ಪೋಷಕಾಂಶವುಳ್ಳ ಜಂಕ್ ಫುಡ್",lo:12},
+    {q:"ಬೇಯಿಸುವಿಕೆಗೆ ಸಂಬಂಧಿಸಿದ ಸರಿಯಲ್ಲದ ಹೇಳಿಕೆ ಯಾವುದು?",options:["ಬೇಯಿಸುವುದರಿಂದ ಆಹಾರ ಸುಲಭವಾಗಿ ಜೀರ್ಣವಾಗುತ್ತದೆ","ಅತಿಯಾಗಿ ಬೇಯಿಸುವುದು ಪೋಷಕ ನಾಶಕ್ಕೆ ಕಾರಣ","ಹೆಚ್ಚು ನೀರು ಬಸಿದರೆ ಖನಿಜ ನಷ್ಟವಾಗುತ್ತದೆ","ಬೇಯಿಸುವಾಗ ಶಾಖದಿಂದ ವಿಟಮಿನ್ಗಳು ಎಂದಿಗೂ ನಾಶವಾಗುವುದಿಲ್ಲ"],a:"ಬೇಯಿಸುವಾಗ ಶಾಖದಿಂದ ವಿಟಮಿನ್ಗಳು ಎಂದಿಗೂ ನಾಶವಾಗುವುದಿಲ್ಲ",lo:12},
+    {q:"ಸೂರ್ಯನ ಬೆಳಕಿಗೆ ಒಡ್ಡಿಕೊಂಡಾಗ ದೇಹದಲ್ಲಿ ಸ್ವಾಭಾವಿಕವಾಗಿ ಉತ್ಪತ್ತಿಯಾಗುವ ವಿಟಮಿನ್:",options:["ವಿಟಮಿನ್ A","ವಿಟಮಿನ್ B1","ವಿಟಮಿನ್ C","ವಿಟಮಿನ್ D"],a:"ವಿಟಮಿನ್ D",lo:12},
+    {q:"ಭಾರತದಲ್ಲಿ ಆಹಾರದ ಗುಣಮಟ್ಟವನ್ನು ನಿಯಂತ್ರಿಸುವ ಸರ್ಕಾರಿ ಸಂಸ್ಥೆ:",options:["FSSAI","ISRO","DRDO","WHO"],a:"FSSAI",lo:12}
+  ],
+  FILL:[
+    {q:"ಅನ್ನ, ಹಳದಿ ಬಟಾಣಿ, ಆಟೀ, ಸಿಂಗ್ ಜು, ಕೆಂಗೋಯ್ ಈ ಆಹಾರ ಪದಾರ್ಥಗಳನ್ನು ಸೇವಿಸುವ ಜನರಿರುವ ರಾಜ್ಯ ______.",a:"ಮಣಿಪುರ",lo:12},
+    {q:"ನಮ್ಮ ದೇಶದ ಎಲ್ಲಾ ಭಾಗಗಳಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಸೇವಿಸುವ ಮುಖ್ಯ ಆಹಾರ ಧಾನ್ಯ ______.",a:"ಅನ್ನ / ಗೋಧಿ",lo:12},
+    {q:"ಮ್ಯಾರಥಾನ್ ಓಟಗಾರನಿಗೆ ಗ್ಲೋಕೋಸ್ ದ್ರಾವಣ ಕುಡಿಸುವುದರಿಂದ ತಕ್ಷಣಕ್ಕೆ ______ ಒದಗುತ್ತದೆ.",a:"ಶಕ್ತಿ",lo:12},
+    {q:"ಅತ್ಯಂತ ಸರಳ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ______ ಆಗಿದೆ.",a:"ಗ್ಲುಕೋಸ್",lo:12},
+    {q:"ಸಂಕೀರ್ಣ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗೆ ಒಂದು ಉದಾಹರಣೆ ______.",a:"ಪಿಷ್ಟ (Starch)",lo:12},
+    {q:"ಬಳಕೆಯಾಗದ ಹೆಚ್ಚುವರಿ ಶಕ್ತಿ/ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ದೇಹದಲ್ಲಿ ______ ರೂಪದಲ್ಲಿ ಸಂಗ್ರಹವಾಗುತ್ತದೆ.",a:"ಕೊಬ್ಬು",lo:12},
+    {q:"ಕ್ರೀಡಾಪಟುಗಳ ಸ್ನಾಯು ನಿರ್ಮಾಣ ಹಾಗೂ ಬೆಳೆಯುತ್ತಿರುವ ಮಕ್ಕಳಿಗೆ ಅಗತ್ಯವಾದ ಪೋಷಕ ______.",a:"ಪ್ರೋಟೀನ್",lo:12},
+    {q:"ನೀರು ನಮ್ಮ ದೇಹದಿಂದ ತ್ಯಾಜ್ಯಗಳನ್ನು ______ ಮತ್ತು ______ ರೂಪದಲ್ಲಿ ಹೊರಹಾಕುತ್ತದೆ.",a:"ಬೆವರು ಮತ್ತು ಮೂತ್ರ",lo:12},
+    {q:"ಭಾರತದಲ್ಲಿ ಮಧ್ಯಾಹ್ನದ ಬಿಸಿ ಊಟ / ಪೌಷ್ಟಿಕತೆ ಸಮೀಕ್ಷೆಯಲ್ಲಿ ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸಿದ ವಿಜ್ಞಾನಿ ______.",a:"ಕೊಲುತ್ತೂರು ಗೋಪಾಲನ್",lo:12},
+    {q:"ಮೌಲ್ಯವರ್ಧಿತ ಆಹಾರಗಳಿಗೆ ಎರಡು ಉದಾಹರಣೆಗಳೆಂದರೆ ______ ಮತ್ತು ______.",a:"ಅಯೋಡಿನ್ ಯುಕ್ತ ಉಪ್ಪು ಮತ್ತು ಶಿಶು ಆಹಾರಗಳು",lo:12}
+  ],
+  SHORT:[
+    {q:"ಪೋಷಕಗಳೆಂದರೇನು? ಅವುಗಳ ಪ್ರಮುಖ ವಿಧಗಳನ್ನು ಹೆಸರಿಸಿ.",a:"ದೇಹಕ್ಕೆ ಶಕ್ತಿ, ಬೆಳವಣಿಗೆ ಮತ್ತು ಆರೋಗ್ಯ ನೀಡುವ ಆಹಾರದ ಘಟಕಗಳೇ ಪೋಷಕಗಳು: ಕಾರ್ಬೋಹೈಡ್ರೇಟ್, ಕೊಬ್ಬು, ಪ್ರೋಟೀನ್, ವಿಟಮಿನ್ ಮತ್ತು ಖನಿಜಗಳು.",lo:12,marks:2},
+    {q:"ಆಹಾರದ ಘಟಕಗಳಾದರೂ ಪೋಷಕಗಳಲ್ಲದ ನಾರು ಪದಾರ್ಥ ಮತ್ತು ನೀರಿನ ಪ್ರಾಮುಖ್ಯತೆ ತಿಳಿಸಿ.",a:"ನಾರು ಪದಾರ್ಥವು ಜೀರ್ಣಕ್ರಿಯೆ ಸುಗಮಗೊಳಿಸಿ ಮಲಬದ್ಧತೆ ತಡೆಯುತ್ತದೆ; ನೀರು ಪೋಷಕಾಂಶ ಸಾಗಣೆ, ತ್ಯಾಜ್ಯ ವಿಸರ್ಜನೆ ಮತ್ತು ದೇಹದ ತಾಪ ನಿಯಂತ್ರಿಸುತ್ತದೆ.",lo:12,marks:2},
+    {q:"ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಸಮೃದ್ಧವಾದ ನಾಲ್ಕು ಆಹಾರ ಪದಾರ್ಥಗಳನ್ನು ಹೆಸರಿಸಿ.",a:"ಅಕ್ಕಿ, ಗೋಧಿ, ರಾಗಿ, ಜೋಳ (ಅಥವಾ ಆಲೂಗಡ್ಡೆ, ಬಾಳೆಹಣ್ಣು).",lo:12,marks:2},
+    {q:"ಚಳಿಗಾಲದಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಲಡ್ಡುಗಳನ್ನು ಏಕೆ ಸೇವಿಸುತ್ತಾರೆ?",a:"ಗೋಧಿ/ಕಡಲೆಹಿಟ್ಟು, ಬೆಲ್ಲ, ತುಪ್ಪ ಮತ್ತು ಬೀಜಗಳಿಂದ ಕೂಡಿರುವ ಲಡ್ಡು ಹೆಚ್ಚು ಶಕ್ತಿ ಮತ್ತು ಕೊಬ್ಬು ನೀಡಿ ಚಳಿಗಾಲದಲ್ಲಿ ದೇಹವನ್ನು ಬೆಚ್ಚಗಿಡುತ್ತದೆ.",lo:12,marks:2},
+    {q:"ಸಂತುಲಿತ ಆಹಾರ ಎಂದರೇನು?",a:"ದೇಹದ ಬೆಳವಣಿಗೆ ಮತ್ತು ಆರೋಗ್ಯಕ್ಕೆ ಅಗತ್ಯವಿರುವ ಎಲ್ಲಾ ಪೋಷಕಾಂಶಗಳು, ನಾರು ಮತ್ತು ನೀರನ್ನು ಸರಿಯಾದ ಪ್ರಮಾಣದಲ್ಲಿ ಹೊಂದಿರುವ ಆಹಾರವೇ ಸಂತುಲಿತ ಆಹಾರ.",lo:12,marks:2},
+    {q:"ಸಿರಿಧಾನ್ಯಗಳೆಂದರೇನು? ಎರಡು ಉದಾಹರಣೆ ಕೊಡಿ.",a:"ವಿವಿಧ ವಾಯುಗುಣಗಳಲ್ಲಿ ಬೆಳೆಯುವ ಅಧಿಕ ಪೋಷಕಾಂಶಯುಕ್ತ ಸಣ್ಣ ಧಾನ್ಯಗಳೇ ಸಿರಿಧಾನ್ಯಗಳು (ಮಿಲೆಟ್ಸ್); ಉದಾ: ರಾಗಿ, ಜೋಳ, ಸಜ್ಜೆ.",lo:12,marks:2}
+  ],
+  SOLVE:[
+    {q:"ಈ ಕೆಳಗಿನ ಪೋಷಕಗಳ ಗುಂಪುಗಳನ್ನು ಹೆಸರಿಸಿ: a) ಶಕ್ತಿ ಒದಗಿಸುವ ಪೋಷಕಗಳು b) ದೇಹ ನಿರ್ಮಾಣಕಾರಕ ಪೋಷಕಗಳು c) ರಕ್ಷಣಾತ್ಮಕ ಪೋಷಕಗಳು.",a:"a) ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಮತ್ತು ಕೊಬ್ಬುಗಳು; b) ಪ್ರೋಟೀನ್; c) ವಿಟಮಿನ್ಗಳು ಮತ್ತು ಖನಿಜಗಳು.",lo:12,marks:3},
+    {q:"ಅನಿಲ್‌ಗೆ ಮಂದ ಬೆಳಕಿನಲ್ಲಿ ವಸ್ತುಗಳು ಕಾಣುತ್ತಿಲ್ಲ: A) ನ್ಯೂನ್ಯತಾ ರೋಗ ಯಾವುದು? B) ಯಾವ ಪೋಷಕದ ಕೊರತೆ? C) ಯಾವ ಆಹಾರ ಸೇವಿಸಬೇಕು?",a:"A) ಇರುಳುಕುರುಡು (Night blindness); B) ವಿಟಮಿನ್ A ಕೊರತೆ; C) ಕ್ಯಾರೆಟ್, ಪಪ್ಪಾಯಿ, ಮಾವು, ಹಾಲು, ಸೊಪ್ಪು.",lo:12,marks:3},
+    {q:"ಅನುಷಾಗೆ ವಸಡಿನಿಂದ ರಕ್ತ ಒಸರುತ್ತಿದೆ ಮತ್ತು ಗಾಯ ನಿಧಾನವಾಗಿ ವಾಸಿಯಾಗುತ್ತಿದೆ: A) ರೋಗ ಯಾವುದು? B) ಕೊರತೆಯ ಪೋಷಕ? C) ಸೂಕ್ತ ಆಹಾರ ಯಾವುದು?",a:"A) ಸ್ಕರ್ವಿ (Scurvy); B) ವಿಟಮಿನ್ C ಕೊರತೆ; C) ನೆಲ್ಲಿಕಾಯಿ, ನಿಂಬೆ, ಕಿತ್ತಲೆ, ಸೀಬೆಕಾಯಿ, ಟೊಮ್ಯಾಟೋ.",lo:12,marks:3},
+    {q:"ಆಹಾರ ಮೈಲುಗಳು (Food Miles) ಎಂದರೇನು? ಅವುಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುವುದರಿಂದ ಆಗುವ ಮೂರು ಅನುಕೂಲಗಳನ್ನು ಬರೆಯಿರಿ.",a:"ಆಹಾರ ಉತ್ಪಾದಕರಿಂದ ಗ್ರಾಹಕನಿಗೆ ತಲುಪುವ ಒಟ್ಟು ದೂರವೇ ಆಹಾರ ಮೈಲು. ಕಡಿಮೆ ಮಾಡುವುದರಿಂದ ಸಾರಿಗೆ ವೆಚ್ಚ/ಮಾಲಿನ್ಯ ಕಡಿಮೆ, ಸ್ಥಳೀಯ ರೈತರಿಗೆ ಬೆಂಬಲ ಮತ್ತು ತಾಜಾ ಆಹಾರ ದೊರೆಯುತ್ತದೆ.",lo:12,marks:3}
+  ],
+  APPLY:[
+    {q:"ಆಹಾರದಲ್ಲಿ ಪಿಷ್ಟದ (Starch) ಇರುವಿಕೆಯ ಪರೀಕ್ಷೆಯನ್ನು ಹೇಗೆ ಮಾಡುವಿರಿ? ವಿಧಾನ ಮತ್ತು ಫಲಿತಾಂಶ ವಿವರಿಸಿ.",a:"ಆಹಾರದ ಚೂರು (ಉದಾ: ಆಲೂಗೆಡ್ಡೆ/ಅನ್ನ) ತೆಗೆದುಕೊಂಡು 2-3 ಹನಿ ದುರ್ಬಲ ಅಯೋಡಿನ್ ದ್ರಾವಣ ಹಾಕಿದಾಗ ನೀಲಿ-ಕಪ್ಪು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿದರೆ ಅದರಲ್ಲಿ ಪಿಷ್ಟ ಇದೆ ಎಂದು ಖಚಿತಪಡಿಸಬಹುದು.",lo:12,marks:4},
+    {q:"ಆಹಾರದಲ್ಲಿ ಪ್ರೋಟೀನ್ ಇರುವಿಕೆಯ ಪರೀಕ್ಷೆಯನ್ನು ಹಂತ-ಹಂತವಾಗಿ ವಿವರಿಸಿ.",a:"ಆಹಾರದ ಪುಡಿ/ಪೇಸ್ಟ್‌ಗೆ ನೀರು ಸೇರಿಸಿ ಕಲಕಿ, 2 ಹನಿ ಕಾಪರ್ ಸಲ್ಫೇಟ್ ಮತ್ತು 10 ಹನಿ ಕಾಸ್ಟಿಕ್ ಸೋಡಾ ದ್ರಾವಣ ಸೇರಿಸಿ ಕುಲುಕಿ ಇಟ್ಟಾಗ ನೇರಳೆ ಬಣ್ಣ ಬಂದರೆ ಪ್ರೋಟೀನ್ ಇದೆ ಎಂದರ್ಥ.",lo:12,marks:4},
+    {q:"ಆಹಾರದಲ್ಲಿ ಕೊಬ್ಬಿನ (Fat) ಇರುವಿಕೆಯ ಪರೀಕ್ಷೆಯನ್ನು ವಿವರಿಸಿ ಮತ್ತು ಗೌರವ್‌ನ ಮೂಳೆ ಮುರಿತಕ್ಕೆ ಕ್ಯಾಲ್ಸಿಯಂ ಜೊತೆ ವಿಟಮಿನ್ D ಏಕೆ ನೀಡುತ್ತಾರೆ?",a:"ಕಾಗದದಲ್ಲಿ ಆಹಾರ ಜಜ್ಜಿ ಒಣಗಿಸಿದಾಗ ಎಣ್ಣೆ ಕಲೆ ಉಳಿದರೆ ಕೊಬ್ಬು ಇದೆ. ಕ್ಯಾಲ್ಸಿಯಂ ಅನ್ನು ದೇಹ ಸರಿಯಾಗಿ ಹೀರಿಕೊಳ್ಳಲು ವಿಟಮಿನ್ D ಅಗತ್ಯವಾದ್ದರಿಂದ ವೈದ್ಯರು ಅದನ್ನು ನೀಡುತ್ತಾರೆ.",lo:12,marks:4},
+    {q:"ಮೇದೂ ತರಕಾರಿ ತಿನ್ನದೆ ಬಿಸ್ಕತ್ತು, ನೂಡಲ್ಸ್ ಮಾತ್ರ ತಿನ್ನುವುದರಿಂದ ಹೊಟ್ಟೆನೋವು ಮತ್ತು ಮಲಬದ್ಧತೆ ಬಂದಿದೆ. ಅವನು ಮಾಡಬೇಕಾದ ಆಹಾರ ಬದಲಾವಣೆಗಳೇನು?",a:"ಹಸಿರು ತರಕಾರಿಗಳು, ಹಣ್ಣುಗಳು, ಧಾನ್ಯಗಳು ಮತ್ತು ಬೇಳೆಕಾಳುಗಳಂತಹ ನಾರು ಪದಾರ್ಥಗಳನ್ನು ಹೆಚ್ಚಿಸಿ ಸಾಕಷ್ಟು ನೀರು ಕುಡಿಯುವುದರಿಂದ ಜೀರ್ಣಕ್ರಿಯೆ ಸುಧಾರಿಸಿ ಮಲಬದ್ಧತೆ ನಿವಾರಣೆಯಾಗುತ್ತದೆ.",lo:12,marks:4}
+  ],
+  HOTS:[
+    {q:"'ಎಲ್ಲಾ ಪಿಷ್ಟಗಳು ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳಾಗಿವೆ ಆದರೆ ಎಲ್ಲಾ ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳು ಪಿಷ್ಟಗಳಲ್ಲ' — ಈ ಹೇಳಿಕೆಯನ್ನು ಸಕ್ಕರೆ ಮತ್ತು ಅಯೋಡಿನ್ ಪರೀಕ್ಷೆಯ ಆಧಾರದ ಮೇಲೆ ಸಮರ್ಥಿಸಿ.",a:"ಪಿಷ್ಟ, ಸಕ್ಕರೆ ಮತ್ತು ನಾರು ಇವು ಕಾರ್ಬೋಹೈಡ್ರೇಟ್‌ಗಳ ವಿಧಗಳು. ಅಯೋಡಿನ್ ಕೇವಲ ಪಿಷ್ಟದೊಂದಿಗೆ ಮಾತ್ರ ನೀಲಿ-ಕಪ್ಪು ಬಣ್ಣ ನೀಡುತ್ತದೆ; ಸಕ್ಕರೆಯು ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಆಗಿದ್ದರೂ ಪಿಷ್ಟವಲ್ಲದ ಕಾರಣ ಅಯೋಡಿನ್‌ಗೆ ಬಣ್ಣ ಬದಲಾಯಿಸುವುದಿಲ್ಲ.",lo:12,marks:5},
+    {q:"ಸಿರಿಧಾನ್ಯಗಳು ಆರೋಗ್ಯಕರ ಆಹಾರದ ಆಯ್ಕೆಯಾಗಿದ್ದರೂ, ಕೇವಲ ಸಿರಿಧಾನ್ಯಗಳನ್ನು ಮಾತ್ರ ಸೇವಿಸುವುದು ಏಕೆ ಸಾಕಾಗುವುದಿಲ್ಲ? ವಿವರಿಸಿ.",a:"ಸಿರಿಧಾನ್ಯಗಳಲ್ಲಿ ನಾರು, ಖನಿಜ ಮತ್ತು ವಿಟಮಿನ್‌ಗಳಿದ್ದರೂ ದೇಹದ ಸಂಪೂರ್ಣ ಬೆಳವಣಿಗೆಗೆ ಪ್ರೋಟೀನ್, ಆರೋಗ್ಯಕರ ಕೊಬ್ಬು, ಇತರ ಜೀವಸತ್ವಗಳು ಮತ್ತು ನೀರು ಬೇಕಾಗುವುದರಿಂದ ವೈವಿಧ್ಯಮಯ ಸಂತುಲಿತ ಆಹಾರ ಅಗತ್ಯ.",lo:12,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 4 ---------- */
+ch4: {
+  code:"ಅಧ್ಯಾಯ 4",
+  name:"ಕಾಂತಗಳ ಅನ್ವೇಷಣೆ (Exploring Magnets)",
+  los:[5],
+  MCQ:[
+    {q:"ಕೆಳಗೆ ನೀಡಿರುವ ವಸ್ತುಗಳಲ್ಲಿ ಕಾಂತೀಯ ವಸ್ತುಗಳನ್ನು ಗುರುತಿಸಿ:",options:["ಕಬ್ಬಿಣ","ನಿಕ್ಕಲ್","ಕೋಬಾಲ್ಟ್","ಮೇಲಿನ ಎಲ್ಲವು"],a:"ಮೇಲಿನ ಎಲ್ಲವು",lo:5},
+    {q:"ಸರಿಯಾದ ಜೋಡಿಯನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ:",options:["ಕಬ್ಬಿಣ – ಕಾಂತೀಯ","ರಬ್ಬರ್ – ನೈಸರ್ಗಿಕ ಕಾಂತ","ಲಾಳಾಕೃತಿ ಕಾಂತ – ಅಕಾಂತೀಯ","ಲೋಡ್‌ಸ್ಟೋನ್ – ಕೃತಕ ಕಾಂತ"],a:"ಕಬ್ಬಿಣ – ಕಾಂತೀಯ",lo:5},
+    {q:"ದಂಡಕಾಂತವನ್ನು ಕಬ್ಬಿಣದ ರಜಗಳ ಬಳಿ ತಂದಾಗ ಗರಿಷ್ಠ ಪ್ರಮಾಣದ ರಜಗಳು ಅಂಟಿಕೊಳ್ಳುವ ಭಾಗ:",options:["ಉತ್ತರ ಧ್ರುವ","ದಕ್ಷಿಣ ಧ್ರುವ","ಎರಡೂ ಧ್ರುವಗಳು","ಕಾಂತದ ಮಧ್ಯಭಾಗ"],a:"ಎರಡೂ ಧ್ರುವಗಳು",lo:5},
+    {q:"ಕಾಂತವಾಗಿ ಪರಿವರ್ತಿಸಬಹುದಾದ ವಸ್ತು ಯಾವುದು?",options:["ಕಬ್ಬಿಣದ ಮೊಳೆ","ಮರದ ಹಲಗೆ","ಪೇಪರ್","ಪ್ಲಾಸ್ಟಿಕ್ ತಟ್ಟೆ"],a:"ಕಬ್ಬಿಣದ ಮೊಳೆ",lo:5},
+    {q:"ಈ ಸಾಧನದಲ್ಲಿ ಕಾಂತವನ್ನು ಬಳಸಿರುವುದಿಲ್ಲ:",options:["ಧ್ವನಿ ವರ್ಧಕ","ಕಂಪ್ಯೂಟರ್","ಮರದ ಕುಕ್ಕರ್/ಸೌಟು","ದಿಕ್ಕೂಚಿ"],a:"ಮರದ ಕುಕ್ಕರ್/ಸೌಟು",lo:5},
+    {q:"ಕಾಂತವನ್ನು ಪದೇ ಪದೇ ಎತ್ತರದಿಂದ ಬೀಳಿಸಿದರೆ ಏನಾಗುತ್ತದೆ?",options:["ಪುಡಿಯಾಗುತ್ತದೆ","ಕಾಂತೀಯ ಗುಣ ಹೆಚ್ಚುತ್ತದೆ","ಕಾಂತೀಯ ಗುಣ ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ","ಗೋಲಾಕೃತಿ ಪಡೆಯುತ್ತದೆ"],a:"ಕಾಂತೀಯ ಗುಣ ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ",lo:5},
+    {q:"ಟಿವಿ, ಮೊಬೈಲ್, ರಿಮೋಟ್ ಹತ್ತಿರ ಕಾಂತ ತಂದರೆ ಆಗುವ ಪರಿಣಾಮ:",options:["ಸಾಧನಗಳು ಹಾಳಾಗಬಹುದು","ಕಾಂತ ಹೊಳೆಯುತ್ತದೆ","ಬೆಳಕು ಬರುತ್ತದೆ","ಏನೂ ಆಗುವುದಿಲ್ಲ"],a:"ಸಾಧನಗಳು ಹಾಳಾಗಬಹುದು",lo:5},
+    {q:"ಮುಕ್ತವಾಗಿ ತೂಗುಬಿಟ್ಟ ಕಾಂತವು ಯಾವಾಗಲೂ ಯಾವ ದಿಕ್ಕನ್ನು ಸೂಚಿಸುತ್ತದೆ?",options:["ಪೂರ್ವ - ಪಶ್ಚಿಮ","ಉತ್ತರ - ದಕ್ಷಿಣ","ದಕ್ಷಿಣ - ಪಶ್ಚಿಮ","ಉತ್ತರ - ಪಶ್ಚಿಮ"],a:"ಉತ್ತರ - ದಕ್ಷಿಣ",lo:5},
+    {q:"ಕಾಂತದ ಸಮಾನ ಧ್ರುವಗಳು ಒಂದನ್ನೊಂದು ಏನು ಮಾಡುತ್ತವೆ?",options:["ಆಕರ್ಷಿಸುತ್ತವೆ","ವಿಕರ್ಷಿಸುತ್ತವೆ","ಬದಲಾವಣೆ ಇಲ್ಲ","ಕತ್ತರಿಸುತ್ತವೆ"],a:"ವಿಕರ್ಷಿಸುತ್ತವೆ",lo:5},
+    {q:"ಕಾಂತದ ಅಸಮಾನ (ವಿಜಾತಿ) ಧ್ರುವಗಳು ಒಂದನ್ನೊಂದು ಏನು ಮಾಡುತ್ತವೆ?",options:["ವಿಕರ್ಷಿಸುತ್ತವೆ","ಆಕರ್ಷಿಸುತ್ತವೆ","ದೂರ ತಳ್ಳುತ್ತವೆ","ಬದಲಾವಣೆ ಇಲ್ಲ"],a:"ಆಕರ್ಷಿಸುತ್ತವೆ",lo:5},
+    {q:"ದಿಕ್ಕೂಚಿಯನ್ನು ಯಾವುದಕ್ಕಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ?",options:["ತಾಪ ಅಳೆಯಲು","ದಿಕ್ಕು ತಿಳಿಯಲು","ದೂರ ಅಳೆಯಲು","ತೂಕ ಅಳೆಯಲು"],a:"ದಿಕ್ಕು ತಿಳಿಯಲು",lo:5},
+    {q:"ನೈಸರ್ಗಿಕ ಕಾಂತಕ್ಕೆ ಉದಾಹರಣೆ ಯಾವುದು?",options:["ಪಟ್ಟಿ ಕಾಂತ","ಲಾಳಾಕೃತಿ ಕಾಂತ","ಮ್ಯಾಗ್ನಟೈಟ್ (ಲೋಡ್‌ಸ್ಟೋನ್)","ಸೂಜಿ ಕಾಂತ"],a:"ಮ್ಯಾಗ್ನಟೈಟ್ (ಲೋಡ್‌ಸ್ಟೋನ್)",lo:5}
+  ],
+  FILL:[
+    {q:"ಹಿಂದಿನ ಕಾಲದಲ್ಲಿ ನಾವಿಕರು ಬಳಸುತ್ತಿದ್ದ ನೈಸರ್ಗಿಕ ಕಾಂತದ ಕಲ್ಲು ______.",a:"ಲೋಡ್‌ಸ್ಟೋನ್ / ಮ್ಯಾಗ್ನಟೈಟ್",lo:5},
+    {q:"ಕಾಂತವು ಆಕರ್ಷಿಸುವ ವಸ್ತುಗಳನ್ನು ______ ವಸ್ತುಗಳು ಎನ್ನುವರು.",a:"ಕಾಂತೀಯ",lo:5},
+    {q:"ಕಸದ ರಾಶಿಯಿಂದ ಕಬ್ಬಿಣವನ್ನು ಪ್ರತ್ಯೇಕಿಸಲು ______ ಬಳಸುವರು.",a:"ಕಾಂತವನ್ನು",lo:5},
+    {q:"ಕುದುರೆ ಲಾಳಾಕಾರದ ಕಾಂತ ______ ಧ್ರುವಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ.",a:"ಎರಡು",lo:5},
+    {q:"ಕಾಂತೀಯ ದಿಕ್ಕೂಚಿಯ ಸೂಜಿಯು ಯಾವಾಗಲೂ ______ ದಿಕ್ಕಿನಲ್ಲಿ ವಿಶ್ರಾಂತ ಸ್ಥಿತಿಗೆ ಬರುತ್ತದೆ.",a:"ಉತ್ತರ - ದಕ್ಷಿಣ",lo:5},
+    {q:"ಪ್ರತಿಯೊಂದು ಕಾಂತವೂ ಯಾವಾಗಲೂ ______ ಧ್ರುವಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ.",a:"ಎರಡು (ಉತ್ತರ ಮತ್ತು ದಕ್ಷಿಣ)",lo:5},
+    {q:"ಕೃತಕ ಕಾಂತಗಳನ್ನು ವಿವಿಧ ______ ಗಳಲ್ಲಿ ತಯಾರಿಸಲಾಗುತ್ತದೆ.",a:"ಆಕಾರಗಳಲ್ಲಿ",lo:5},
+    {q:"ಕಾಂತದಿಂದ ಆಕರ್ಷಿಸಲ್ಪಡದ ವಸ್ತುಗಳನ್ನು ______ ವಸ್ತುಗಳು ಎನ್ನಲಾಗುತ್ತದೆ.",a:"ಅಕಾಂತೀಯ",lo:5},
+    {q:"ಕಾಂತದ ಎರಡು ಧ್ರುವಗಳೆಂದರೆ ______ ಧ್ರುವ ಮತ್ತು ದಕ್ಷಿಣ ಧ್ರುವ.",a:"ಉತ್ತರ",lo:5},
+    {q:"ದಿಕ್ಕೂಚಿಯಲ್ಲಿ ಬಳಸುವ ಸೂಜಿಯು ಒಂದು ಸಣ್ಣ ______ ಆಗಿದೆ.",a:"ಕಾಂತ",lo:5}
+  ],
+  SHORT:[
+    {q:"ಕಾಂತೀಯ ಮತ್ತು ಅಕಾಂತೀಯ ವಸ್ತುಗಳೆಂದರೇನು? ಉದಾಹರಣೆ ಕೊಡಿ.",a:"ಕಾಂತದಿಂದ ಆಕರ್ಷಿಸಲ್ಪಡುವ ವಸ್ತುಗಳು ಕಾಂತೀಯ ವಸ್ತುಗಳು (ಉದಾ: ಕಬ್ಬಿಣ, ನಿಕ್ಕಲ್); ಆಕರ್ಷಿಸಲ್ಪಡದವು ಅಕಾಂತೀಯ ವಸ್ತುಗಳು (ಉದಾ: ಪ್ಲಾಸ್ಟಿಕ್, ಮರ, ಗಾಜು).",lo:5,marks:2},
+    {q:"ಸಮುದ್ರದಲ್ಲಿ ಹಡಗು ನಡೆಸುವ ನಾವಿಕರು ಹೇಗೆ ಸೂಕ್ತ ದಿಕ್ಕಿನಲ್ಲಿ ಸಾಗುತ್ತಿದ್ದರು? ವಿವರಿಸಿ.",a:"ನಾವಿಕರು ರಾತ್ರಿ ನಕ್ಷತ್ರಗಳ ನೆರವು ಹಾಗೂ ಕಾಂತೀಯ ದಿಕ್ಕೂಚಿ ಉಪಕರಣ ಬಳಸಿ ಉತ್ತರ-ದಕ್ಷಿಣ ದಿಕ್ಕು ಗುರುತಿಸಿ ಸರಿಯಾದ ದಿಕ್ಕಿನಲ್ಲಿ ಸಾಗುತ್ತಿದ್ದರು.",lo:5,marks:2},
+    {q:"ಕಾಂತಗಳ ನಾಲ್ಕು ಪ್ರಮುಖ ಗುಣಗಳನ್ನು ತಿಳಿಸಿ.",a:"1. ಎರಡು ಧ್ರುವಗಳಿರುತ್ತವೆ; 2. ಕಾಂತೀಯ ವಸ್ತುಗಳನ್ನು ಆಕರ್ಷಿಸುತ್ತವೆ; 3. ಸಜಾತಿ ಧ್ರುವಗಳು ವಿಕರ್ಷಿಸುತ್ತವೆ; 4. ವಿಜಾತಿ ಧ್ರುವಗಳು ಆಕರ್ಷಿಸುತ್ತವೆ.",lo:5,marks:2},
+    {q:"ನೈಸರ್ಗಿಕ ಕಾಂತ ಮತ್ತು ಕೃತಕ ಕಾಂತಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸ ತಿಳಿಸಿ.",a:"ನೈಸರ್ಗಿಕ ಕಾಂತ ಪ್ರಕೃತಿಯಲ್ಲಿ (ಶಿಲೆಗಳಲ್ಲಿ) ಸಿಗುತ್ತದೆ, ಆಕಾರ ಅನಿಯಮಿತ (ಉದಾ: ಮ್ಯಾಗ್ನಟೈಟ್); ಕೃತಕ ಕಾಂತ ಮಾನವ ನಿರ್ಮಿತ, ನಿರ್ದಿಷ್ಟ ಆಕಾರ/ಹೆಚ್ಚಿನ ಶಕ್ತಿ ಹೊಂದಿರುತ್ತದೆ.",lo:5,marks:2},
+    {q:"ಕಾಂತವನ್ನು ಸಂರಕ್ಷಿಸುವ ಎರಡು ವಿಧಾನಗಳನ್ನು ತಿಳಿಸಿ.",a:"1. ಜೋಡಿ ಕಾಂತಗಳ ವಿಜಾತಿ ಧ್ರುವಗಳು ಒಂದೇ ಕಡೆ ಬರುವಂತೆ ಇಟ್ಟು ಮಧ್ಯೆ ಮರದ ತುಂಡು ಹಾಗೂ ತುದಿಗಳಲ್ಲಿ ಕಬ್ಬಿಣದ ಪಟ್ಟಿ ಇಡಬೇಕು; 2. ಬಿಸಿ ಮಾಡಬಾರದು, ಬೀಳಿಸಬಾರದು.",lo:5,marks:2},
+    {q:"ಕಬ್ಬಿಣದ ಸೂಜಿಯನ್ನು ಕಾಂತವನ್ನಾಗಿ ಹೇಗೆ ಮಾಡುವಿರಿ?",a:"ಕಬ್ಬಿಣದ ಸೂಜಿಯ ಮೇಲೆ ದಂಡಕಾಂತದ ಒಂದು ಧ್ರುವವನ್ನು ಇಟ್ಟು ಒಂದೇ ದಿಕ್ಕಿನಲ್ಲಿ 30-40 ಬಾರಿ ಉಜ್ಜುವುದರಿಂದ ಸೂಜಿಯು ಕಾಂತವಾಗುತ್ತದೆ.",lo:5,marks:2}
+  ],
+  SOLVE:[
+    {q:"ಗೀತಾಳ ಕಾಂತ ಮುರಿದುಹೋಗಿದೆ; ಒಂದೇ ಧ್ರುವ ಇದೆ ಎನ್ನುತ್ತಾಳೆ, ಸೀತಾ ಎರಡು ಧ್ರುವ ಇದೆ ಎನ್ನುತ್ತಾಳೆ. ಯಾರ ವಿಚಾರ ಸರಿ ಮತ್ತು ಏಕೆ?",a:"ಸೀತಾಳ ವಿಚಾರ ಸರಿ. ಏಕಧ್ರುವ ಕಾಂತ ಇರಲು ಸಾಧ್ಯವಿಲ್ಲ; ಕಾಂತವನ್ನು ಎಷ್ಟೇ ತುಂಡು ಮಾಡಿದರೂ ಪ್ರತಿ ತುಂಡೂ ಉತ್ತರ ಮತ್ತು ದಕ್ಷಿಣ ಧ್ರುವ ಹೊಂದಿರುತ್ತದೆ.",lo:5,marks:3},
+    {q:"ಕಾಂತೀಯ ದಿಕ್ಕೂಚಿಯು ವಿಶ್ರಾಂತಿ ಸ್ಥಿತಿಯಲ್ಲಿ ಯಾವಾಗಲೂ ಉತ್ತರ-ದಕ್ಷಿಣ ದಿಕ್ಕಿನಲ್ಲಿ ನಿಲ್ಲಲು ಕಾರಣವೇನು?",a:"ಭೂಮಿಯೂ ಒಂದು ಬೃಹತ್ ಕಾಂತದಂತೆ ವರ್ತಿಸುವುದರಿಂದ ಮುಕ್ತವಾಗಿ ತಿರುಗುವ ಕಾಂತೀಯ ಸೂಜಿಯು ಉತ್ತರ-ದಕ್ಷಿಣ ದಿಕ್ಕಿನಲ್ಲಿ ನಿಲ್ಲುತ್ತದೆ.",lo:5,marks:3},
+    {q:"ಕಾಂತಗಳನ್ನು ಯಾವ ವಸ್ತುಗಳಿಂದ ದೂರ ಇಡಬೇಕು ಮತ್ತು ಏಕೆ?",a:"ಮೊಬೈಲ್, ಟಿವಿ, ಕಂಪ್ಯೂಟರ್, ರಿಮೋಟ್, ಕ್ಯಾಸೆಟ್ ಮತ್ತು ಸಿಡಿಗಳಿಂದ ದೂರ ಇಡಬೇಕು; ಏಕೆಂದರೆ ಕಾಂತದ ಕ್ಷೇತ್ರದಿಂದ ಈ ಎಲೆಕ್ಟ್ರಾನಿಕ್/ದತ್ತಾಂಶ ಸಾಧನಗಳು ಹಾಳಾಗಬಹುದು.",lo:5,marks:3},
+    {q:"ಕಬ್ಬಿಣದ ಪುಡಿ ಮತ್ತು ಮರಳಿನ ಮಿಶ್ರಣದಿಂದ ಕಬ್ಬಿಣದ ಪುಡಿಯನ್ನು ಹೇಗೆ ಬೇರ್ಪಡಿಸುವಿರಿ?",a:"ಮಿಶ್ರಣದಲ್ಲಿ ದಂಡಕಾಂತವನ್ನು ಹೊರಳಿಸಿದಾಗ ಕಾಂತೀಯ ವಸ್ತುವಾದ ಕಬ್ಬಿಣದ ಪುಡಿ ಧ್ರುವಗಳಿಗೆ ಅಂಟಿಕೊಳ್ಳುತ್ತದೆ; ಅಕಾಂತೀಯ ಮರಳು ಕೆಳಗೆ ಉಳಿಯುತ್ತದೆ.",lo:5,marks:3}
+  ],
+  APPLY:[
+    {q:"ಧ್ರುವಗಳನ್ನು ಗುರುತಿಸಿರದ ದಂಡಕಾಂತದ ಉತ್ತರ ಧ್ರುವವನ್ನು ಮತ್ತೊಂದು ಕಾಂತ ಬಳಸದೆ ಹೇಗೆ ಗುರುತಿಸುವಿರಿ?",a:"ದಂಡಕಾಂತದ ಮಧ್ಯಕ್ಕೆ ದಾರ ಕಟ್ಟಿ ಸಮತೋಲನದಲ್ಲಿ ಸ್ವತಂತ್ರವಾಗಿ ತೂಗುಬಿಡಿ. ಅದು ವಿಶ್ರಾಂತಿಗೆ ಬಂದಾಗ ಉತ್ತರ ದಿಕ್ಕಿಗೆ ಮುಖ ಮಾಡಿರುವ ತುದಿಯೇ ಉತ್ತರ ಧ್ರುವ (N).",lo:5,marks:4},
+    {q:"ನಮ್ಮ ದೈನಂದಿನ ಜೀವನದಲ್ಲಿ ಕಾಂತಗಳು ಬಳಕೆಯಾಗುವ ನಾಲ್ಕು ವಸ್ತುಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡಿ.",a:"1. ದಿಕ್ಕೂಚಿ; 2. ಪರ್ಸ್ ಮತ್ತು ಪೆನ್ಸಿಲ್ ಬಾಕ್ಸ್‌ನ ಮುಚ್ಚಳಗಳು; 3. ರೆಫ್ರಿಜರೇಟರ್ ಬಾಗಿಲು; 4. ಸ್ಪೀಕರ್‌ಗಳು ಮತ್ತು ಡಸ್ಟರ್/ಪಿನ್ ಹೋಲ್ಡರ್.",lo:5,marks:4},
+    {q:"ಪಟ್ಟಿ ಕಾಂತದ ಧ್ರುವಗಳನ್ನು ಗುರುತಿಸಲು ಒಂದು ಸರಳ ಪ್ರಯೋಗ ತಿಳಿಸಿ.",a:"ಪಟ್ಟಿ ಕಾಂತವನ್ನು ಕಬ್ಬಿಣದ ರಜಗಳ ಹತ್ತಿರ ತಂದಾಗ ಯಾವ ಎರಡು ತುದಿಗಳಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಕಬ್ಬಿಣದ ರಜಗಳು ಅಂಟಿಕೊಳ್ಳುತ್ತವೆಯೋ ಆ ತುದಿಗಳೇ ಧ್ರುವಗಳು.",lo:5,marks:4},
+    {q:"ಕಾಂತವನ್ನು ಜಾಗರೂಕತೆಯಿಂದ ಇಡದಿದ್ದರೆ (ಬಿಸಿ ಮಾಡಿದರೆ, ಬೀಳಿಸಿದರೆ, ಸುತ್ತಿಗೆಯಿಂದ ಹೊಡೆದರೆ) ಏನಾಗುತ್ತದೆ?",a:"ಕಾಂತದ ಕಣಗಳ ಜೋಡಣೆ ಏರುಪೇರಾಗಿ ಕಾಂತೀಯ ಶಕ್ತಿ ಕ್ಷೀಣಿಸುತ್ತದೆ ಅಥವಾ ನಾಶವಾಗುತ್ತದೆ; ಆದ್ದರಿಂದ ಕೀಪರ್ ಬಳಸಿ ಜಾಗರೂಕತೆಯಿಂದ ಸಂಗ್ರಹಿಸಬೇಕು.",lo:5,marks:4}
+  ],
+  HOTS:[
+    {q:"ಎರಡು ಒಂದೇ ರೀತಿಯ ಕಬ್ಬಿಣದ ಸಲಾಕೆಗಳಿವೆ — ಒಂದಕ್ಕೆ ಕಾಂತತ್ವ ಇದೆ, ಇನ್ನೊಂದಕ್ಕೆ ಇಲ್ಲ. ಇವುಗಳನ್ನು ಬೇರೆ ಕಾಂತ ಬಳಸದೆ ಹೇಗೆ ಗುರುತಿಸುವಿರಿ?",a:"ಒಂದು ಸಲಾಕೆಗೆ ದಾರ ಕಟ್ಟಿ ಸ್ವತಂತ್ರವಾಗಿ ತೂಗುಬಿಡಿ; ಅದು ಉತ್ತರ-ದಕ್ಷಿಣ ದಿಕ್ಕಿನಲ್ಲಿ ನಿಂತರೆ ಅದು ಕಾಂತ. ಅಥವಾ ಒಂದರ ತುದಿಯನ್ನು ಇನ್ನೊಂದರ ಮಧ್ಯಭಾಗಕ್ಕೆ ತಂದಾಗ ಮಧ್ಯದಲ್ಲಿ ಆಕರ್ಷಣೆ ಕಡಿಮೆಯಿದ್ದರೆ ಅದು ಕಾಂತ.",lo:5,marks:5},
+    {q:"ವಿವಿಧ ಆಕಾರದ ಕಾಂತಗಳನ್ನು (ದಂಡಕಾಂತ, ಲಾಳಾಕೃತಿ ಕಾಂತ, ಸೂಜಿ ಕಾಂತ, ಸ್ತಂಭ/ಸಿಲಿಂಡರ್ ಕಾಂತ, ಗೋಳ ಕಾಂತ) ಹೆಸರಿಸಿ ಅವುಗಳ ಬಳಕೆ ವಿವರಿಸಿ.",a:"ದಂಡಕಾಂತ ಮತ್ತು ಸ್ತಂಭಕಾಂತ ಪ್ರಯೋಗಗಳಲ್ಲಿ, ಲಾಳಾಕೃತಿ ಕಾಂತ ಹೆಚ್ಚಿನ ಆಕರ್ಷಣೆಗೆ, ಸೂಜಿ ಕಾಂತ ದಿಕ್ಕೂಚಿಯಲ್ಲಿ ಮತ್ತು ಗೋಳ ಕಾಂತ/ಕಾಂತೀಯ ಮಾದರಿಗಳಲ್ಲಿ ಬಳಕೆಯಾಗುತ್ತವೆ.",lo:5,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 5 ---------- */
+ch5: {
+  code:"ಅಧ್ಯಾಯ 5",
+  name:"ಉದ್ದದ ಅಳತೆ ಮತ್ತು ಚಲನೆ (Measurement of Length and Motion)",
+  los:[4],
+  MCQ:[
+    {q:"ಅಳತೆಯಲ್ಲಿ ನಿರ್ದೇಶಕ ಬಿಂದುವನ್ನು (Reference Point) ಪರಿಗಣಿಸುವುದರ ಉದ್ದೇಶ:",options:["ಅಳತೆಯನ್ನು ಸುಲಭಗೊಳಿಸುವುದು","ಸ್ಥಾನ/ಚಲನೆಯನ್ನು ನಿಖರವಾಗಿ ನಿರ್ಧರಿಸುವುದು","ವಸ್ತುಗಳನ್ನು ಹೋಲಿಸುವುದು","ಕಾಲವನ್ನು ಅಳೆಯುವುದು"],a:"ಸ್ಥಾನ/ಚಲನೆಯನ್ನು ನಿಖರವಾಗಿ ನಿರ್ಧರಿಸುವುದು",lo:4},
+    {q:"ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಆಂದೋಲನ ಚಲನೆಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",options:["ಗಡಿಯಾರದ ಲೋಲಕ","ಚಲಿಸುತ್ತಿರುವ ಜೋಕಾಲಿ","ಅಲುಗಾಡುತ್ತಿರುವ ಎಲೆ","ಮೇಲಿನ ಎಲ್ಲವೂ"],a:"ಮೇಲಿನ ಎಲ್ಲವೂ",lo:4},
+    {q:"ಉದ್ದದ ಅಂತರಾಷ್ಟ್ರೀಯ ಏಕಮಾನ (SI Unit) ಯಾವುದು?",options:["ಸೆಂಟಿಮೀಟರ್","ಮಿಲಿಮೀಟರ್","ಮೀಟರ್ (m)","ಕಿಲೋಮೀಟರ್"],a:"ಮೀಟರ್ (m)",lo:4},
+    {q:"ಒಂದು ಮೀಟರ್‌ನಲ್ಲಿರುವ ಸೆಂಟಿಮೀಟರ್‌ಗಳ ಸಂಖ್ಯೆ ಎಷ್ಟು?",options:["10","50","100","1000"],a:"100",lo:4},
+    {q:"ತರಗತಿಯಲ್ಲಿ ಬಳಸುವ ಸ್ಕೇಲ್‌ನಲ್ಲಿನ ಉದ್ದದ ಕನಿಷ್ಠ ಏಕಮಾನ ಯಾವುದು?",options:["ಮೀಟರ್","ಸೆಂಟಿಮೀಟರ್","ಮಿಲಿಮೀಟರ್ (mm)","ಕಿಲೋಮೀಟರ್"],a:"ಮಿಲಿಮೀಟರ್ (mm)",lo:4},
+    {q:"ಬೆಂಚ್‌ನ ಉದ್ದ 5 ಮೀಟರ್ ಆದರೆ ಅದರ ಉದ್ದ cm ಗಳಲ್ಲಿ ಎಷ್ಟು?",options:["50 cm","500 cm","5 cm","100 cm"],a:"500 cm",lo:4},
+    {q:"ಮಿಲಿಮೀಟರ್ ಹಾಗೂ ಸೆಂಟಿಮೀಟರ್‌ಗಳಿಗೆ ಇರುವ ಸರಿಯಾದ ಸಂಬಂಧ:",options:["1 mm = 1 cm","1 m = 10 cm","1 mm = 0.1 cm","1 mm = 100 cm"],a:"1 mm = 0.1 cm",lo:4},
+    {q:"ಕಿಲೋಮೀಟರ್ ಕಲ್ಲು (Milestone) ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ?",options:["ತಲುಪಲು ಬೇಕಾದ ಕಾಲ","ನಿರ್ದೇಶಕ ಬಿಂದುವಿನಿಂದ ನಿರ್ದಿಷ್ಟ ಸ್ಥಳಕ್ಕೆ ಇರುವ ದೂರ","ವಾಹನದ ವೇಗ","ಪ್ರಯಾಣದ ದಿಕ್ಕು"],a:"ನಿರ್ದೇಶಕ ಬಿಂದುವಿನಿಂದ ನಿರ್ದಿಷ್ಟ ಸ್ಥಳಕ್ಕೆ ಇರುವ ದೂರ",lo:4},
+    {q:"ಹೊಲಿಗೆ ಯಂತ್ರದ ಸೂಜಿಯ ಚಲನೆ ಯಾವ ವಿಧದ್ದು?",options:["ವೃತ್ತೀಯ ಚಲನೆ","ಭ್ರಮಣ ಚಲನೆ","ಆಂದೋಲನ ಚಲನೆ","ಅನಿಯಮಿತ ಚಲನೆ"],a:"ಆಂದೋಲನ ಚಲನೆ",lo:4},
+    {q:"ಪ್ರತಿಪಾದನೆ: ಕೈಗೇಣನ್ನು ದೂರದ ಆದರ್ಶಮಾನವಾಗಿ ಬಳಸಬಾರದು. ಕಾರಣ: ಕೈಗೇಣು ವ್ಯಕ್ತಿಯಿಂದ ವ್ಯಕ್ತಿಗೆ ಬದಲಾಗುತ್ತದೆ.",options:["ಪ್ರತಿಪಾದನೆ ಸರಿ, ಕಾರಣ ತಪ್ಪು","ಎರಡೂ ಸರಿ","ಎರಡೂ ತಪ್ಪು","ಪ್ರತಿಪಾದನೆ ತಪ್ಪು, ಕಾರಣ ಸರಿ"],a:"ಎರಡೂ ಸರಿ",lo:4},
+    {q:"ಆಟದ ಮೈದಾನದ ಉದ್ದವನ್ನು ನಿಖರವಾಗಿ ಅಳೆಯಲು ರವಿ ಯಾವುದನ್ನು ಬಳಸಬೇಕು?",options:["ಕೈಗೇಣು","ಹೆಜ್ಜೆಗಳು","ಮೀಟರ್ ಟೇಪ್ / ಅಳತೆ ಪಟ್ಟಿ","ಪ್ಲಾಸ್ಟಿಕ್ ದಾರ"],a:"ಮೀಟರ್ ಟೇಪ್ / ಅಳತೆ ಪಟ್ಟಿ",lo:4},
+    {q:"ಸೀಲಿಂಗ್ ಫ್ಯಾನಿನ ರೆಕ್ಕೆಗಳ ಚಲನೆ ಯಾವ ರೀತಿಯ ಚಲನೆ?",options:["ಸರಳ ರೇಖೀಯ","ವೃತ್ತೀಯ ಚಲನೆ","ಆಂದೋಲನ ಚಲನೆ","ಸರಳ ರೇಖೆ ಮಾತ್ರ"],a:"ವೃತ್ತೀಯ ಚಲನೆ",lo:4}
+  ],
+  FILL:[
+    {q:"ಬಟ್ಟೆ ಅಂಗಡಿಯವನು ಬಟ್ಟೆ ಅಳೆಯಲು ______ ದಿಂದ ತಯಾರಿಸಿದ ಮೀಟರ್ ಪಟ್ಟಿ ಬಳಸುತ್ತಾನೆ.",a:"ಲೋಹ",lo:4},
+    {q:"ವಸ್ತುವಿನ ಸ್ಥಾನವು ನಿರ್ದೇಶಕ ಬಿಂದುವಿನಿಂದ ಕಾಲದೊಂದಿಗೆ ಬದಲಾಗದಿದ್ದರೆ ಆ ವಸ್ತು ______ ಸ್ಥಿತಿಯಲ್ಲಿದೆ ಎನ್ನುತ್ತೇವೆ.",a:"ನಿಶ್ಚಲ",lo:4},
+    {q:"ನಿರ್ದಿಷ್ಟ ಬಿಂದುವಿನ ಮೂಲಕ ಹಿಂದೆ-ಮುಂದೆ ಚಲಿಸುವ ಚಲನೆಯನ್ನು ______ ಚಲನೆ ಎನ್ನುತ್ತಾರೆ.",a:"ಆಂದೋಲನ",lo:4},
+    {q:"1 ಮೀಟರನ್ನು 100 ಸಮಭಾಗಗಳಾಗಿ ವಿಭಾಗಿಸಿದಾಗ ಪ್ರತಿ ಭಾಗದ ಅಳತೆ ______ ಆಗಿರುತ್ತದೆ.",a:"1 ಸೆಂಟಿಮೀಟರ್ (cm)",lo:4},
+    {q:"1 ಕಿಲೋಮೀಟರ್ = ______ ಮೀಟರ್‌ಗಳಿಗೆ ಸಮ.",a:"1000",lo:4},
+    {q:"ವಸ್ತುವು ಸರಳರೇಖೆಯಲ್ಲಿ ಚಲಿಸುತ್ತಿದ್ದರೆ ಅದನ್ನು ______ ಚಲನೆ ಎನ್ನುವರು.",a:"ಸರಳ ರೇಖೀಯ",lo:4},
+    {q:"ವಸ್ತುವು ತನ್ನ ಅಕ್ಷದ ಸುತ್ತ ತಾನೇ ಸುತ್ತುವ ಚಲನೆಯನ್ನು ______ ಚಲನೆ ಎನ್ನುತ್ತೇವೆ.",a:"ಭ್ರಮಣ",lo:4},
+    {q:"ನಿರ್ದಿಷ್ಟ ಕಾಲಾವಧಿಯಲ್ಲಿ ಚಲನೆ ಪುನರಾವರ್ತನೆಯಾಗುತ್ತಿದ್ದರೆ ಅದನ್ನು ______ ಚಲನೆ ಎನ್ನುತ್ತಾರೆ.",a:"ಆವರ್ತಕ (Periodic)",lo:4},
+    {q:"ಅಳತೆಯ ನಿರೂಪಣೆಯಲ್ಲಿ ______ ಮತ್ತು ______ ಎಂಬ ಎರಡು ಅಂಶಗಳಿರುತ್ತವೆ.",a:"ಸಂಖ್ಯಾ ಮೌಲ್ಯ, ಅಳತೆಯ ಏಕಮಾನ",lo:4},
+    {q:"ಅಂತರರಾಷ್ಟ್ರೀಯ ಮಟ್ಟದಲ್ಲಿ ಅಂಗೀಕರಿಸಲ್ಪಟ್ಟ ಮಾನಕಗಳನ್ನು ______ ಏಕಮಾನಗಳು ಎನ್ನುತ್ತಾರೆ.",a:"SI (ಅಂತರಾಷ್ಟ್ರೀಯ)",lo:4}
+  ],
+  SHORT:[
+    {q:"ಅಳತೆಯ ಆದರ್ಶಮಾನ (Standard Unit) ಎಂದರೇನು? ಅದರ ಉದ್ದೇಶವೇನು?",a:"ಯಾರು, ಎಲ್ಲಿ, ಎಷ್ಟು ಬಾರಿ ಅಳೆದರೂ ಒಂದೇ ಮೌಲ್ಯ ನೀಡುವ ಮಾನವೇ ಆದರ್ಶಮಾನ. ವ್ಯಾಪಾರ, ಪ್ರಯಾಣ ಮತ್ತು ವಿಜ್ಞಾನದಲ್ಲಿ ಏಕರೂಪತೆ ಹಾಗೂ ನಿಖರತೆಗಾಗಿ ಇದು ಅಗತ್ಯ.",lo:4,marks:2},
+    {q:"1.5 km ಅನ್ನು ಮೀಟರ್‌ಗೆ ಮತ್ತು 1.65 m ಅನ್ನು cm ಗೆ ಪರಿವರ್ತಿಸಿ.",a:"1.5 km = 1.5 × 1000 = 1500 m; 1.65 m = 1.65 × 100 = 165 cm.",lo:4,marks:2},
+    {q:"ಚಲನೆ ಎಂದರೇನು? ದರ್ಜಿ ಬಟ್ಟೆ ಅಳೆಯಲು ಹೆಜ್ಜೆ ಬಳಸದೆ ಟೇಪ್ ಏಕೆ ಬಳಸುತ್ತಾರೆ?",a:"ನಿರ್ದೇಶಕ ಬಿಂದುವಿನಿಂದ ಕಾಲದೊಂದಿಗೆ ವಸ್ತುವಿನ ಸ್ಥಾನ ಬದಲಾಗುವುದೇ ಚಲನೆ. ಹೆಜ್ಜೆ ವ್ಯಕ್ತಿಯಿಂದ ವ್ಯಕ್ತಿಗೆ ಬದಲಾಗುವುದರಿಂದ ನಿಖರತೆಗಾಗಿ ಟೇಪ್ ಬಳಸುತ್ತಾರೆ.",lo:4,marks:2},
+    {q:"ವಸ್ತುವಿನ ಉದ್ದವನ್ನು ಸ್ಕೇಲ್‌ನಿಂದ ಓದುವಾಗ ಕಣ್ಣಿನ ಸ್ಥಾನ ಎಲ್ಲಿರಬೇಕು ಮತ್ತು ಏಕೆ?",a:"ದೃಷ್ಟಿ ದೋಷ (Parallax error) ತಪ್ಪಿಸಲು ಕಣ್ಣು ನೇರವಾಗಿ ಅಳತೆ ಬಿಂದುವಿನ ಮೇಲ್ಬಾಗದಲ್ಲಿರಬೇಕು.",lo:4,marks:2},
+    {q:"ಮುರಿದ ತುದಿಯಿರುವ ಸ್ಕೇಲ್‌ನಲ್ಲಿ 2 cm ನಿಂದ ಆರಂಭಿಸಿ 8 cm ಗೆ ತಲುಪಿದರೆ ವಸ್ತುವಿನ ನಿಜವಾದ ಉದ್ದವೆಷ್ಟು?",a:"ನಿಜವಾದ ಉದ್ದ = 8 cm - 2 cm = 6 cm.",lo:4,marks:2},
+    {q:"ಗಾಳಿ ಬೀಸಿದಾಗ ಮರದ ಕೊಂಬೆಗಳ ಚಲನೆ ಮತ್ತು ಕ್ರೀಡಾಪಟುವಿನ ಓಟದ ಚಲನೆ ಯಾವ ಪ್ರಕಾರದ್ದು?",a:"ಮರದ ಕೊಂಬೆಗಳ ಚಲನೆ ಆಂದೋಲನ ಚಲನೆ; ಓಟದ ಚಲನೆ ಆವರ್ತಕ/ರೇಖೀಯ ಚಲನೆ.",lo:4,marks:2}
+  ],
+  SOLVE:[
+    {q:"ನೆಲದ ಮೇಲೆ ಉರುಳುವ ಚೆಂಡಿನಲ್ಲಿ ನೀವು ಯಾವ ಎರಡು ಚಲನೆಗಳನ್ನು ಗುರುತಿಸುವಿರಿ?",a:"ಚೆಂಡು ಮುಂದೆ ಸಾಗುವುದರಿಂದ ಸರಳ ರೇಖೀಯ ಚಲನೆ ಮತ್ತು ತನ್ನ ಅಕ್ಷದ ಮೇಲೆ ತಿರುಗುವುದರಿಂದ ಭ್ರಮಣ ಚಲನೆ ಇರುತ್ತದೆ.",lo:4,marks:3},
+    {q:"ರಾಧಾಳ ಶಾಲೆಯಿಂದ ಮನೆಗೆ ಇರುವ ದೂರ 2250 ಮೀಟರ್. ಇದನ್ನು ಕಿಲೋಮೀಟರ್‌ಗೆ ಬದಲಾಯಿಸುವ ಲೆಕ್ಕಾಚಾರ ತೋರಿಸಿ.",a:"1000 m = 1 km ಆದ್ದರಿಂದ 2250 ÷ 1000 = 2.25 km.",lo:4,marks:3},
+    {q:"ಬಟ್ಟೆಯ ಉದ್ದವನ್ನು ಅಳೆಯಲು ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವವುಳ್ಳ (elastic) ಟೇಪ್ ಬಳಸಬಾರದು ಏಕೆ? ಮತ್ತು ನಗರಗಳ ದೂರವನ್ನು cm ನಲ್ಲಿ ಏಕೆ ಬರೆಯುವುದಿಲ್ಲ?",a:"ಎಳೆದಾಗ ಎಲಾಸ್ಟಿಕ್ ಟೇಪ್ ಉದ್ದ ಹೆಚ್ಚಾಗಿ ತಪ್ಪು ಅಳತೆ ನೀಡುತ್ತದೆ; ನಗರಗಳ ನಡುವಿನ ದೂರ ದೊಡ್ಡದಿರುವುದರಿಂದ cm ಬದಲು km ಸೂಕ್ತ.",lo:4,marks:3},
+    {q:"ಆಕಾಶದಲ್ಲಿ ಹಾರುವ ಗಾಳಿಪಟದಲ್ಲಿ ಯಾವ ಚಲನೆಗಳನ್ನು ಕಾಣಬಹುದು?",a:"ಗಾಳಿಯ ಹರಿವಿಗೆ ತಕ್ಕಂತೆ ದಿಕ್ಕು ಬದಲಾಯಿಸುವ ಅನಿಯಮಿತ ಚಲನೆ ಮತ್ತು ದಾರದ ನಿಯಂತ್ರಣದಲ್ಲಿ ತೂಗಾಡುವ ಆಂದೋಲನ ಚಲನೆಯನ್ನು ಕಾಣಬಹುದು.",lo:4,marks:3}
+  ],
+  APPLY:[
+    {q:"'ಚಲನೆ ಮತ್ತು ನಿಶ್ಚಲನೆಗಳು ಸಾಪೇಕ್ಷವಾಗಿವೆ / ನಿರ್ದೇಶಕ ಬಿಂದುವನ್ನು ಅವಲಂಬಿಸಿವೆ' — ಚಲಿಸುತ್ತಿರುವ ರೈಲಿನ ಉದಾಹರಣೆಯೊಂದಿಗೆ ಸಮರ್ಥಿಸಿ.",a:"ಚಲಿಸುವ ರೈಲಿನಲ್ಲಿ ಕುಳಿತಿರುವ ವ್ಯಕ್ತಿಗೆ ತನ್ನ ಮುಂದಿನ ಸೂಟ್‌ಕೇಸ್ ನಿಶ್ಚಲವಾಗಿರುತ್ತದೆ; ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ನಲ್ಲಿ ನಿಂತ ವ್ಯಕ್ತಿಗೆ ಅದೇ ಸೂಟ್‌ಕೇಸ್ ರೈಲಿನೊಂದಿಗೆ ಚಲಿಸುತ್ತಿರುವಂತೆ ಕಾಣುತ್ತದೆ.",lo:4,marks:4},
+    {q:"ನಿಮ್ಮ ತರಗತಿಯ ಕೋಣೆಯ ಉದ್ದವನ್ನು ಅಳೆಯಲು ಶಿಕ್ಷಕರು ಕೊಟ್ಟ ಮಾಪನ ಸಾಧನ ಬಳಸಿ ನಿಖರ ವರದಿ ಸಿದ್ಧಪಡಿಸುವ ಹಂತಗಳನ್ನು ಬರೆಯಿರಿ.",a:"1. ಪ್ರಮಾಣಿತ ಟೇಪ್/ಮೀಟರ್ ಪಟ್ಟಿ ತೆಗೆದುಕೊಳ್ಳಿ; 2. ಒಂದು ಮೂಲೆಯಿಂದ ಇನ್ನೊಂದು ಮೂಲೆಗೆ ನೇರವಾಗಿ ಎಳೆದು ಓದುವಿಕೆ ದಾಖಲಿಸಿ; 3. 3 ಬಾರಿ ಅಳೆದು ಸರಾಸರಿ ತೆಗೆದುಕೊಳ್ಳಿ; 4. m ಮತ್ತು cm ನಲ್ಲಿ ವರದಿ ಬರೆಯಿರಿ.",lo:4,marks:4},
+    {q:"ವಕ್ರರೇಖೆಯ (Curved line) ಉದ್ದವನ್ನು ನೇರ ಸ್ಕೇಲ್‌ನಿಂದ ನೇರವಾಗಿ ಅಳೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ; ನಮ್ಯ ದಾರ/ಟೇಪ್ ಬಳಸಿ ಹೇಗೆ ಅಳೆಯುವಿರಿ?",a:"ವಕ್ರರೇಖೆಯ ಪ್ರತಿ ತಿರುವಿನ ಮೇಲೆ ದಾರವನ್ನು ಸರಿಯಾಗಿ ಹೊಂದಿಸಿ ಗುರುತು ಹಾಕಿ, ನಂತರ ಆ ದಾರವನ್ನು ನೇರ ಸ್ಕೇಲ್ ಮೇಲೆ ಇಟ್ಟು ಉದ್ದ ಅಳೆಯಬೇಕು.",lo:4,marks:4},
+    {q:"SI ಏಕಮಾನ ಪದ್ಧತಿಯನ್ನು ಜಗತ್ತಿನಾದ್ಯಂತ ಏಕೆ ಅಳವಡಿಸಿಕೊಳ್ಳಲಾಗಿದೆ? ವಿವರಿಸಿ.",a:"ಅಂತರರಾಷ್ಟ್ರೀಯ ವ್ಯಾಪಾರ, ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ವೈಜ್ಞಾನಿಕ ಸಂಶೋಧನೆಗಳಲ್ಲಿ ಭಾಷೆ/ಸ್ಥಳದ ಭೇದವಿಲ್ಲದೆ ಏಕರೂಪ ಮತ್ತು ನಿಖರ ಅಳತೆಗಾಗಿ SI ಪದ್ಧತಿ ಅಗತ್ಯ.",lo:4,marks:4}
+  ],
+  HOTS:[
+    {q:"ಚಲನೆಯ ಮುಖ್ಯ ವಿಧಗಳನ್ನು (ರೇಖೀಯ, ವೃತ್ತೀಯ, ಆಂದೋಲನ, ಭ್ರಮಣ, ಆವರ್ತಕ) ತಲಾ ಒಂದು ಉದಾಹರಣೆಯೊಂದಿಗೆ ವಿವರಿಸಿ.",a:"ರೇಖೀಯ: ಬೀಳುವ ಹಣ್ಣು; ವೃತ್ತೀಯ: ಫ್ಯಾನ್ ರೆಕ್ಕೆ ತುದಿ; ಆಂದೋಲನ: ಲೋಲಕ; ಭ್ರಮಣ: ತಿರುಗುವ ಬುಗುರಿ; ಆವರ್ತಕ: ಗಡಿಯಾರದ ಸೆಕೆಂಡ್ ಮುಳ್ಳು/ಲೋಲಕ.",lo:4,marks:5},
+    {q:"ಒಂದು ಚಲಿಸುವ ಸೈಕಲ್‌ನ ಚಕ್ರದಲ್ಲಿ ಯಾವ ವಿಧದ ಚಲನೆಗಳಿವೆ ಮತ್ತು ಅವು ಹೇಗೆ ಭಿನ್ನವಾಗಿವೆ?",a:"ಚಕ್ರವು ತನ್ನ ಅಕ್ಷದ ಸುತ್ತ ತಿರುಗುವುದರಿಂದ ಭ್ರಮಣ ಚಲನೆ ಮತ್ತು ಸೈಕಲ್‌ನೊಂದಿಗೆ ಮುಂದೆ ಸಾಗುವುದರಿಂದ ಸರಳ ರೇಖೀಯ ಚಲನೆ — ಇವೆರಡರ ಸಂಯೋಜನೆ ಇರುತ್ತದೆ.",lo:4,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 6 ---------- */
+ch6: {
+  code:"ಅಧ್ಯಾಯ 6",
+  name:"ನಮ್ಮ ಸುತ್ತಲಿನ ಸಾಮಗ್ರಿಗಳು (Materials Around Us)",
+  los:[1],
+  MCQ:[
+    {q:"ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದರ ಮೇಲೆ ಬೆಳಕು ಬಿದ್ದಾಗ ಹೊಳೆಯುತ್ತದೆ?",options:["ಪೇಪರ್","ಸೀಮೆಸುಣ್ಣ","ಮರದ ತುಂಡು","ಅಲ್ಯೂಮಿನಿಯಂ ಹಾಳೆ"],a:"ಅಲ್ಯೂಮಿನಿಯಂ ಹಾಳೆ",lo:1},
+    {q:"ಗಾಳಿಯ ಮೂಲಕ ನೋಡಬಹುದು ಆದರೆ ಮರದ ಬಾಗಿಲಿನ ಮೂಲಕ ನೋಡಲಾಗದು; ಏಕೆಂದರೆ ಅವು ಕ್ರಮವಾಗಿ:",options:["ಪಾರದರ್ಶಕ ಮತ್ತು ಅಪಾರದರ್ಶಕ","ಅರೆಪಾರದರ್ಶಕ ಮತ್ತು ಪಾರದರ್ಶಕ","ಪಾರದರ್ಶಕ ಮತ್ತು ಅರೆಪಾರದರ್ಶಕ","ಎರಡೂ ಅಪಾರದರ್ಶಕ"],a:"ಪಾರದರ್ಶಕ ಮತ್ತು ಅಪಾರದರ್ಶಕ",lo:1},
+    {q:"ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ನೀರಿನಲ್ಲಿ ಕರಗುವುದಿಲ್ಲ?",options:["ಉಪ್ಪು","ಸಕ್ಕರೆ","ಗ್ಲೂಕೋಸ್","ಎಣ್ಣೆ"],a:"ಎಣ್ಣೆ",lo:1},
+    {q:"ತೈಲ ಮಿಶ್ರಿತ ಕಾಗದವು ಇದಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿದೆ:",options:["ಪಾರದರ್ಶಕ","ಅಪಾರದರ್ಶಕ","ಅರೆಪಾರದರ್ಶಕ","ಲೋಹ"],a:"ಅರೆಪಾರದರ್ಶಕ",lo:1},
+    {q:"ಲೋಹಗಳು ಸಾಮಾನ್ಯ ದಿನಗಳಲ್ಲಿ ಹೊಳಪನ್ನು ಕಳೆದುಕೊಳ್ಳಲು ಕಾರಣ:",options:["ಧೂಳಿನಿಂದಾಗಿ","ಗಾಳಿ ಮತ್ತು ತೇವಾಂಶದ ಕ್ರಿಯೆಯಿಂದಾಗಿ","ಶಾಖದಿಂದಾಗಿ","ತಣ್ಣನೆಯಿಂದಾಗಿ"],a:"ಗಾಳಿ ಮತ್ತು ತೇವಾಂಶದ ಕ್ರಿಯೆಯಿಂದಾಗಿ",lo:1},
+    {q:"ನೀರಿನ ಮೇಲೆ ತೇಲುವ ವಸ್ತುವನ್ನು ಗುರುತಿಸಿ:",options:["ನಾಣ್ಯ","ಕಲ್ಲು","ಒಣಗಿದ ಎಲೆ","ಗಾಜಿನ ಗೋಲಿ"],a:"ಒಣಗಿದ ಎಲೆ",lo:1},
+    {q:"ಗಟ್ಟಿಯಾದ (ಕಠಿಣ) ವಸ್ತುವಿನ ಗುಣಲಕ್ಷಣ ಯಾವುದು?",options:["ಸುಲಭವಾಗಿ ಕುಗ್ಗಿಸಬಹುದು","ಸುಲಭವಾಗಿ ಗೀಚಲು ಅಥವಾ ಕುಗ್ಗಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ","ಆಕಾರ ಸುಲಭವಾಗಿ ಬದಲಾಯಿಸಬಹುದು","ನೀರಿನಲ್ಲಿ ಕರಗುತ್ತದೆ"],a:"ಸುಲಭವಾಗಿ ಗೀಚಲು ಅಥವಾ ಕುಗ್ಗಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ",lo:1},
+    {q:"ಅಂಗಡಿಯವರು ಮಿಠಾಯಿಗಳನ್ನು ಗಾಜಿನ ಅಥವಾ ಪಾರದರ್ಶಕ ಪ್ಲಾಸ್ಟಿಕ್ ಡಬ್ಬಿಗಳಲ್ಲಿ ಇಡಲು ಕಾರಣವೇನು?",options:["ಅವು ಅಗ್ಗ","ಅವು ಅಪಾರದರ್ಶಕ","ಖರೀದಿಸುವವರಿಗೆ ವಸ್ತುಗಳು ಸುಲಭವಾಗಿ ಕಾಣಿಸಲಿ ಎಂದು","ಅವು ಭಾರವಾಗಿವೆ"],a:"ಖರೀದಿಸುವವರಿಗೆ ವಸ್ತುಗಳು ಸುಲಭವಾಗಿ ಕಾಣಿಸಲಿ ಎಂದು",lo:1},
+    {q:"ನೀರಿನಲ್ಲಿ ಕರಗುವ ಅನಿಲ ಯಾವುದು?",options:["ಸಾರಜನಕ","ಆಮ್ಲಜನಕ","ಜಲಜನಕ","ಮಿಥೇನ್"],a:"ಆಮ್ಲಜನಕ",lo:1},
+    {q:"ಒಂದು ವಸ್ತುವನ್ನು ತಯಾರಿಸಲು ಸಾಮಗ್ರಿಯನ್ನು ಯಾವುದರ ಆಧಾರದ ಮೇಲೆ ಆಯ್ಕೆ ಮಾಡಲಾಗುತ್ತದೆ?",options:["ಬಣ್ಣ ಮಾತ್ರ","ಗುಣಲಕ್ಷಣಗಳು ಮತ್ತು ಬಳಕೆಯ ಉದ್ದೇಶ","ತೂಕ ಮಾತ್ರ","ಲಭ್ಯತೆ ಮಾತ್ರ"],a:"ಗುಣಲಕ್ಷಣಗಳು ಮತ್ತು ಬಳಕೆಯ ಉದ್ದೇಶ",lo:1},
+    {q:"ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಲೋಹವಲ್ಲ?",options:["ಮರ","ಚಿನ್ನ","ತಾಮ್ರ","ಅಲ್ಯೂಮಿನಿಯಂ"],a:"ಮರ",lo:1},
+    {q:"ನೀರಿನಲ್ಲಿ ಮುಳುಗುವ ಆದರೆ ಕೊಬ್ಬರಿ ಎಣ್ಣೆಯಲ್ಲಿ ತೇಲುವ ವಸ್ತುವಿನ ಸಾಂದ್ರತೆ:",options:["ನೀರಿಗಿಂತ ಹೆಚ್ಚು","ನೀರಿಗಿಂತ ಕಡಿಮೆ, ಎಣ್ಣೆಗಿಂತ ಹೆಚ್ಚು","ಎರಡಕ್ಕಿಂತಲೂ ಕಡಿಮೆ","ಎರಡಕ್ಕಿಂತಲೂ ಹೆಚ್ಚು"],a:"ನೀರಿಗಿಂತ ಕಡಿಮೆ, ಎಣ್ಣೆಗಿಂತ ಹೆಚ್ಚು",lo:1}
+  ],
+  FILL:[
+    {q:"ಒಂದು ಲೀಟರ್ ನೀರನ್ನು 250 ml ಪರಿಮಾಣದ ______ ಲೋಟಗಳಿಗೆ ತುಂಬಿಸಬಹುದು.",a:"4",lo:1},
+    {q:"ದ್ರವ್ಯರಾಶಿಯ ಅಂತರಾಷ್ಟ್ರೀಯ ಏಕಮಾನ (SI) ______.",a:"ಕಿಲೋಗ್ರಾಂ (kg)",lo:1},
+    {q:"ವಸ್ತುಗಳ ಭಾರವನ್ನು ತೂಗಿ ನಿರ್ಧರಿಸುವುದರಿಂದ ದ್ರವ್ಯರಾಶಿಗೆ ಸಾಮಾನ್ಯವಾಗಿ ______ ಎನ್ನುತ್ತಾರೆ.",a:"ತೂಕ / ಭಾರ",lo:1},
+    {q:"ವಜ್ರವು ಅತ್ಯಂತ ______ ವಸ್ತುವಾಗಿದೆ.",a:"ಕಠಿಣವಾದ",lo:1},
+    {q:"ಒಂದು ವಸ್ತುವನ್ನು ಉತ್ಪಾದಿಸಲು ಬಳಸುವ ಪದಾರ್ಥವನ್ನು ______ ಎನ್ನುತ್ತಾರೆ.",a:"ಸಾಮಗ್ರಿ (ಪದಾರ್ಥ)",lo:1},
+    {q:"ವಸ್ತುಗಳನ್ನು ಗುಣಲಕ್ಷಣಗಳ ಆಧಾರದ ಮೇಲೆ ಗುಂಪುಗಳಾಗಿ ಜೋಡಿಸುವ ವಿಧಾನವನ್ನು ______ ಎನ್ನುವರು.",a:"ವರ್ಗೀಕರಣ",lo:1},
+    {q:"ಜಾಗವನ್ನು ಆಕ್ರಮಿಸುವ ಮತ್ತು ದ್ರವ್ಯರಾಶಿಯನ್ನು ಹೊಂದಿರುವುದನ್ನು ______ ಎನ್ನುವರು.",a:"ದ್ರವ್ಯ (Matter)",lo:1},
+    {q:"ಸಾಮಗ್ರಿಗಳ ಮೇಲ್ಮೈ ಹೊಳೆಯುವ ಗುಣವನ್ನು ______ ಎನ್ನಲಾಗುತ್ತದೆ.",a:"ದ್ಯುತಿ (ಹೊಳಪು / Lustre)",lo:1},
+    {q:"ನೀರಿನಲ್ಲಿ ಸಂಪೂರ್ಣವಾಗಿ ಕರಗುವ ಸಾಮಗ್ರಿಗಳನ್ನು ______ ಸಾಮಗ್ರಿಗಳು ಎನ್ನುತ್ತಾರೆ.",a:"ದ್ರಾವ್ಯ (Soluble)",lo:1},
+    {q:"ಕಾಗದದಿಂದ ಪುಸ್ತಕಗಳು ಮತ್ತು ______ ತಯಾರಿಸಬಹುದು.",a:"ಕ್ಯಾಲೆಂಡರ್‌ಗಳು / ಬ್ಯಾಗ್‌ಗಳು",lo:1}
+  ],
+  SHORT:[
+    {q:"ಪಾರದರ್ಶಕ, ಅರೆಪಾರದರ್ಶಕ ಮತ್ತು ಅಪಾರದರ್ಶಕ ವಸ್ತುಗಳೆಂದರೇನು? ತಲಾ ಒಂದು ಉದಾಹರಣೆ ಕೊಡಿ.",a:"ಪಾರದರ್ಶಕ: ಬೆಳಕು ಸಂಪೂರ್ಣ ಹಾದುಹೋಗುತ್ತದೆ (ಗಾಜು); ಅರೆಪಾರದರ್ಶಕ: ಭಾಗಶಃ ಬೆಳಕು ಹಾದುಹೋಗುತ್ತದೆ (ಎಣ್ಣೆ ಕಾಗದ); ಅಪಾರದರ್ಶಕ: ಬೆಳಕು ಹಾದುಹೋಗುವುದಿಲ್ಲ (ಮರ/ಕಲ್ಲು).",lo:1,marks:2},
+    {q:"ಸಾಮಗ್ರಿಗಳನ್ನು ವರ್ಗೀಕರಿಸುವುದರಿಂದ ಆಗುವ ಎರಡು ಪ್ರಯೋಜನಗಳನ್ನು ಬರೆಯಿರಿ.",a:"1. ವಸ್ತುಗಳನ್ನು ಸುಲಭವಾಗಿ ಗುರುತಿಸಲು ಮತ್ತು ಹುಡುಕಲು ಅನುಕೂಲ; 2. ಗುಣಲಕ್ಷಣಗಳ ವ್ಯವಸ್ಥಿತ ಅಧ್ಯಯನಕ್ಕೆ ಸಹಾಯಕ.",lo:1,marks:2},
+    {q:"ಮೃದು ಮತ್ತು ಕಠಿಣ ಸಾಮಗ್ರಿಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು?",a:"ಮೃದು ಸಾಮಗ್ರಿಗಳನ್ನು ಸುಲಭವಾಗಿ ಒತ್ತಬಹುದು ಅಥವಾ ಗೀಚಬಹುದು (ಉದಾ: ಸ್ಪಂಜು); ಕಠಿಣ ಸಾಮಗ್ರಿಗಳನ್ನು ಸುಲಭವಾಗಿ ಒತ್ತಲು/ಗೀಚಲು ಸಾಧ್ಯವಿಲ್ಲ (ಉದಾ: ಕಬ್ಬಿಣ).",lo:1,marks:2},
+    {q:"ಅಡುಗೆ ಪಾತ್ರೆಗಳಿಗೆ ಮರದ ಅಥವಾ ಪ್ಲಾಸ್ಟಿಕ್ ಹಿಡಿಕೆ ಏಕೆ ಅಳವಡಿಸಿರುತ್ತಾರೆ?",a:"ಮರ ಮತ್ತು ಪ್ಲಾಸ್ಟಿಕ್ ಶಾಖದ ಅವಾಹಕಗಳಾಗಿರುವುದರಿಂದ ಪಾತ್ರೆ ಬಿಸಿಯಾದರೂ ಹಿಡಿಕೆ ಬಿಸಿಯಾಗದೆ ಸುಲಭವಾಗಿ ಹಿಡಿಯಬಹುದು.",lo:1,marks:2},
+    {q:"ಕಾಗದದಿಂದ ನೀರಿನ ಲೋಟ ಮಾಡಲು ಏಕೆ ಸಾಧ್ಯವಿಲ್ಲ? ಮತ್ತು ಕಬ್ಬಿಣದ ಸಲಾಕೆ ಏಕೆ ಹೊಳೆಯುತ್ತದೆ?",a:"ಕಾಗದ ನೀರು ಹೀರಿ ನೆನೆದು ಹರಿದುಹೋಗುತ್ತದೆ; ಕಬ್ಬಿಣ ಲೋಹವಾಗಿರುವುದರಿಂದ ನೈಸರ್ಗಿಕ ಹೊಳಪು ಹೊಂದಿದೆ.",lo:1,marks:2},
+    {q:"ನಾಣ್ಯ, ಒಣಗಿದ ಎಲೆ, ಕಲ್ಲು, ಪ್ಲಾಸ್ಟಿಕ್ ಚಮಚ — ಇವುಗಳನ್ನು ನೀರಿನಲ್ಲಿ ತೇಲುವ ಮತ್ತು ಮುಳುಗುವ ವಸ್ತುಗಳಾಗಿ ವರ್ಗೀಕರಿಸಿ.",a:"ತೇಲುವ ವಸ್ತುಗಳು: ಒಣಗಿದ ಎಲೆ, ಪ್ಲಾಸ್ಟಿಕ್ ಚಮಚ; ಮುಳುಗುವ ವಸ್ತುಗಳು: ನಾಣ್ಯ, ಕಲ್ಲು.",lo:1,marks:2}
+  ],
+  SOLVE:[
+    {q:"ಇತ್ತೀಚಿನ ದಿನಗಳಲ್ಲಿ ಮಣ್ಣಿನ ಪಾತ್ರೆಗಳ ಬದಲಾಗಿ ಲೋಹದ ಪಾತ್ರೆಗಳನ್ನು ಏಕೆ ಬಳಸುತ್ತಾರೆ? ಮೂರು ಕಾರಣ ಕೊಡಿ.",a:"ಲೋಹದ ಪಾತ್ರೆಗಳು ಸುಲಭವಾಗಿ ಒಡೆಯುವುದಿಲ್ಲ, ಹೆಚ್ಚು ಕಾಲ ಬಾಳಿಕೆ ಬರುತ್ತವೆ ಮತ್ತು ಶಾಖವನ್ನು ಸಮವಾಗಿ ಹಂಚುತ್ತವೆ.",lo:1,marks:3},
+    {q:"ಪರೀಕ್ಷಾ ನಾಳಿಕೆಯಲ್ಲಿರುವ ತಿಳಿಯಾದ ದ್ರವವು ದ್ರಾವಣವೋ ಅಥವಾ ಶುದ್ಧ ನೀರೋ ಎಂದು ಹೇಗೆ ಪರೀಕ್ಷಿಸುವಿರಿ?",a:"ದ್ರವದ ಕೆಲವು ಹನಿಗಳನ್ನು ತಟ್ಟೆಯಲ್ಲಿ ಹಾಕಿ ಬಿಸಿ ಮಾಡಿ/ಆವಿಯಾಗಲು ಬಿಡಿ; ಬಿಳಿ ಅವಶೇಷ ಉಳಿದರೆ ಅದು ದ್ರಾವಣ, ಏನೂ ಉಳಿಯದಿದ್ದರೆ ಅದು ಶುದ್ಧ ನೀರು.",lo:1,marks:3},
+    {q:"ಲೋಹಗಳ ಮೂರು ಪ್ರಮುಖ ಸಾಮಾನ್ಯ ಗುಣಲಕ್ಷಣಗಳನ್ನು ಉದಾಹರಣೆ ಸಹಿತ ಬರೆಯಿರಿ.",a:"1. ಹೊಳಪು (ಚಿನ್ನ, ಬೆಳ್ಳಿ); 2. ಕಠಿಣತೆ (ಕಬ್ಬಿಣ); 3. ಶಾಖ ಮತ್ತು ವಿದ್ಯುತ್ ವಾಹಕತೆ (ತಾಮ್ರ, ಅಲ್ಯೂಮಿನಿಯಂ).",lo:1,marks:3},
+    {q:"ಮಂಜುಗಡ್ಡೆಯು ನೀರಿಗಿಂತ ಗಟ್ಟಿಯಾಗಿದ್ದರೂ ನೀರಿನ ಮೇಲೆ ಏಕೆ ತೇಲುತ್ತದೆ? ವೈಜ್ಞಾನಿಕ ಕಾರಣ ಕೊಡಿ.",a:"ನೀರು ಮಂಜುಗಡ್ಡೆಯಾದಾಗ ಗಾತ್ರ ಹೆಚ್ಚಾಗಿ ಸಾಂದ್ರತೆ ಕಡಿಮೆಯಾಗುತ್ತದೆ; ನೀರಿಗಿಂತ ಕಡಿಮೆ ಸಾಂದ್ರತೆ ಇರುವುದರಿಂದ ಮಂಜುಗಡ್ಡೆ ನೀರಿನ ಮೇಲೆ ತೇಲುತ್ತದೆ.",lo:1,marks:3}
+  ],
+  APPLY:[
+    {q:"ಸಾಂದ್ರತೆ (ತೇಲುವ ಮತ್ತು ಮುಳುಗುವ ಗುಣ) ಪರೀಕ್ಷಿಸಲು ನೀವು ಮಾಡುವ ಪ್ರಯೋಗವನ್ನು ಸಾಮಗ್ರಿ, ವಿಧಾನ ಮತ್ತು ತೀರ್ಮಾನದೊಂದಿಗೆ ವಿವರಿಸಿ.",a:"ಸಾಮಗ್ರಿ: ನೀರಿನ ಬೀಕರ್, ಕಲ್ಲು, ನಾಣ್ಯ, ಒಣಗಿದ ಎಲೆ, ಪ್ಲಾಸ್ಟಿಕ್ ಚಮಚ. ವಿಧಾನ: ನೀರಿನಲ್ಲಿ ಒಂದೊಂದಾಗಿ ಹಾಕಿ. ತೀರ್ಮಾನ: ನೀರಿಗಿಂತ ಹೆಚ್ಚು ಸಾಂದ್ರತೆ ಇರುವವು ಮುಳುಗುತ್ತವೆ, ಕಡಿಮೆ ಇರುವವು ತೇಲುತ್ತವೆ.",lo:1,marks:4},
+    {q:"ಪೆನ್ನು, ಕುರ್ಚಿ, ಬಕೆಟ್, ಕಪಾಟು, ಕಿಟಕಿ ಸರಳು, ಆಟಿಕೆಗಳು, ಮೇಜು, ತಟ್ಟೆ — ಇವುಗಳನ್ನು ಬಳಸಿದ ಸಾಮಗ್ರಿಗಳ ಆಧಾರದ ಮೇಲೆ ವರ್ಗೀಕರಿಸಿ.",a:"ಪ್ಲಾಸ್ಟಿಕ್: ಪೆನ್ನು, ಬಕೆಟ್, ಆಟಿಕೆಗಳು; ಮರ: ಕುರ್ಚಿ, ಮೇಜು; ಲೋಹ: ಕಪಾಟು, ಕಿಟಕಿ ಸರಳು, ತಟ್ಟೆ.",lo:1,marks:4},
+    {q:"'ಎಲ್ಲಾ ಪಾರದರ್ಶಕ ವಸ್ತುಗಳು ಗಾಜಿನಿಂದಲೇ ಮಾಡಲ್ಪಟ್ಟಿರುವುದಿಲ್ಲ' — ದೈನಂದಿನ ಜೀವನದ ಮೂರು ಉದಾಹರಣೆಗಳೊಂದಿಗೆ ಸಮರ್ಥಿಸಿ.",a:"ಶುದ್ಧ ನೀರು, ಶುದ್ಧ ಗಾಳಿ ಮತ್ತು ಪಾರದರ್ಶಕ ಪ್ಲಾಸ್ಟಿಕ್ ಬಾಟಲಿಗಳು ಗಾಜಿನಲ್ಲದಿದ್ದರೂ ಪಾರದರ್ಶಕವಾಗಿವೆ.",lo:1,marks:4},
+    {q:"ಕಾರ್ಬೋನೇಟೆಡ್ ತಂಪು ಪಾನೀಯದ ಮುಚ್ಚಳ ತೆಗೆದಾಗ ನೊರೆ ಏಕೆ ಹೊರಬರುತ್ತದೆ ಮತ್ತು ಜಲಚರಗಳು ನೀರಿನಲ್ಲಿ ಹೇಗೆ ಬದುಕುತ್ತವೆ?",a:"ಹೆಚ್ಚಿನ ಒತ್ತಡದಲ್ಲಿ ಕರಗಿಸಿದ್ದ CO₂ ಒತ್ತಡ ಕಡಿಮೆಯಾದಾಗ ಗುಳ್ಳೆಗಳಾಗಿ ಹೊರಬರುತ್ತದೆ; ನೀರಿನಲ್ಲಿ ಕರಗಿದ ಆಮ್ಲಜನಕವನ್ನು ಜಲಚರಗಳು ಉಸಿರಾಟಕ್ಕೆ ಬಳಸುತ್ತವೆ.",lo:1,marks:4}
+  ],
+  HOTS:[
+    {q:"ಚಿನ್ನ, ಕಬ್ಬಿಣ, ಸಕ್ಕರೆ, ಗಾಜು, ಎಣ್ಣೆ ಸವರಿದ ಕಾಗದ — ಇವುಗಳ ವಿಶಿಷ್ಟ ಗುಣಲಕ್ಷಣಗಳನ್ನು ಗುರುತಿಸಿ ದೈನಂದಿನ ಬಳಕೆಗೆ ಹೇಗೆ ಹೊಂದುತ್ತವೆ ಎಂದು ವಿವರಿಸಿ.",a:"ಚಿನ್ನ: ಹೊಳಪು/ತುಕ್ಕು ನಿರೋಧಕ (ಆಭರಣ); ಕಬ್ಬಿಣ: ಗಟ್ಟಿತನ (ನಿರ್ಮಾಣ); ಸಕ್ಕರೆ: ನೀರಿನಲ್ಲಿ ದ್ರಾವ್ಯ (ಆಹಾರ); ಗಾಜು: ಪಾರದರ್ಶಕ (ಕಿಟಕಿ/ಕನ್ನಡಕ); ಎಣ್ಣೆ ಕಾಗದ: ಅರೆಪಾರದರ್ಶಕ.",lo:1,marks:5},
+    {q:"ಒಂದೇ ವಸ್ತುವಿನ (ಉದಾ: ಕಬ್ಬಿಣ ಅಥವಾ ನೀರು) ವಿವಿಧ ಸ್ಥಿತಿ ಮತ್ತು ಬಳಕೆಯ ಸಂದರ್ಭಗಳಲ್ಲಿ ಗುಣಲಕ್ಷಣಗಳು ಹೇಗೆ ಬದಲಾಗುತ್ತವೆ? ವಿವರಿಸಿ.",a:"ನೀರು ದ್ರವ, ಘನ (ಮಂಜುಗಡ್ಡೆ) ಮತ್ತು ಅನಿಲ (ಆವಿ) ಸ್ಥಿತಿಗಳಲ್ಲಿ ಬೇರೆ ಬೇರೆ ಸಾಂದ್ರತೆ ಮತ್ತು ಆಕಾರ ಹೊಂದಿರುತ್ತದೆ; ಕಬ್ಬಿಣ ಶುದ್ಧವಾಗಿದ್ದಾಗ ಹೊಳೆಯುತ್ತದೆ, ತೇವಾಂಶದಿಂದ ತುಕ್ಕು ಹಿಡಿದಾಗ ಹೊಳಪು ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ.",lo:1,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 7 ---------- */
+ch7: {
+  code:"ಅಧ್ಯಾಯ 7",
+  name:"ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ (Temperature and its Measurement)",
+  los:[2],
+  MCQ:[
+    {q:"ತಾಪದ ಅಂತರಾಷ್ಟ್ರೀಯ (SI) ಏಕಮಾನ ಯಾವುದು?",options:["ವಾಟ್","ಕೆಲ್ವಿನ್ (K)","ಸೆಲ್ಸಿಯಸ್","ಫ್ಯಾರನ್‌ಹೀಟ್"],a:"ಕೆಲ್ವಿನ್ (K)",lo:2},
+    {q:"ತಾಪಮಾಪಕ (ಥರ್ಮಾಮೀಟರ್) ಯಾವುದನ್ನು ಅಳೆಯುತ್ತದೆ?",options:["ಸಮಯ","ಬೆಳಕಿನ ತೀವ್ರತೆ","ತಾಪ / ತಾಪಮಾನ","ಗಾಳಿಯ ಒತ್ತಡ"],a:"ತಾಪ / ತಾಪಮಾನ",lo:2},
+    {q:"ಬೇಸಿಗೆಯಲ್ಲಿ ನಲ್ಲಿಯ ನೀರು ರೆಫ್ರಿಜರೇಟರ್‌ನ ತಣ್ಣನೆಯ ನೀರಿಗಿಂತ:",options:["ಹೆಚ್ಚು ಬಿಸಿಯಾಗಿರುತ್ತದೆ","ಹೆಚ್ಚು ತಂಪಾಗಿರುತ್ತದೆ","ಸಮಾನ ತಾಪ ಹೊಂದಿರುತ್ತದೆ","ಗಟ್ಟಿಯಾಗಿರುತ್ತದೆ"],a:"ಹೆಚ್ಚು ಬಿಸಿಯಾಗಿರುತ್ತದೆ",lo:2},
+    {q:"ಮಾನವ ದೇಹದ ತಾಪವನ್ನು ಅಳೆಯಲು ಬಳಸುವ ತಾಪಮಾಪಕ:",options:["ಪ್ರಯೋಗಶಾಲಾ ತಾಪಮಾಪಕ","ಪ್ರಾಯೋಗಿಕ ತಾಪಮಾಪಕ","ವೈದ್ಯಕೀಯ / ಕ್ಲಿನಿಕಲ್ ತಾಪಮಾಪಕ","ಗೋಡೆ ತಾಪಮಾಪಕ"],a:"ವೈದ್ಯಕೀಯ / ಕ್ಲಿನಿಕಲ್ ತಾಪಮಾಪಕ",lo:2},
+    {q:"ಡಿಜಿಟಲ್ ವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕದಲ್ಲಿ ತಾಪವನ್ನು ಇದರ ಸಹಾಯದಿಂದ ನಿರ್ಧರಿಸಲಾಗುತ್ತದೆ:",options:["ಶಾಖ ಸಂವೇದಕಗಳು (Heat sensors)","ಶೀತ ಚಿಪ್ಸ್","ಬಿಸಿ ಕೊಳವೆ","ಗಾಜಿನ ಕೊಳವೆ"],a:"ಶಾಖ ಸಂವೇದಕಗಳು (Heat sensors)",lo:2},
+    {q:"37°C ತಾಪವು ಫ್ಯಾರನ್‌ಹೀಟ್‌ನಲ್ಲಿ ಇದಕ್ಕೆ ಸಮಾನವಾಗಿದೆ:",options:["97.4°F","97.6°F","98.4°F","98.6°F"],a:"98.6°F",lo:2},
+    {q:"ದೇಹದ ನೇರ ಸಂಪರ್ಕವಿಲ್ಲದೆ ದೇಹದ ತಾಪವನ್ನು ಅಳೆಯಬಲ್ಲ ತಾಪಮಾಪಕ:",options:["ಪಾದರಸ ತಾಪಮಾಪಕ","ಡಿಜಿಟಲ್ ಸಂಪರ್ಕ ತಾಪಮಾಪಕ","ಅವಕೆಂಪು (ಇನ್‌ಫ್ರಾರೆಡ್) ತಾಪಮಾಪಕ","ಪ್ರಯೋಗಶಾಲಾ ತಾಪಮಾಪಕ"],a:"ಅವಕೆಂಪು (ಇನ್‌ಫ್ರಾರೆಡ್) ತಾಪಮಾಪಕ",lo:2},
+    {q:"ಈ ತಾಪಗಳಲ್ಲಿ ಯಾವುದು ನೀರಿನ ಘನೀಕರಣ ಬಿಂದುವಿಗಿಂತ (0°C) ಕೆಳಗಿದೆ?",options:["0°C","-5°C","10°C","5°C"],a:"-5°C",lo:2},
+    {q:"ವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕದ ಓದುವಿಕೆಯನ್ನು ಯಾವಾಗಲೂ ಹೀಗೆ ಹಿಡಿದು ಓದಬೇಕು:",options:["ಕೈಯಲ್ಲಿ ಓರೆಯಾಗಿ","ಕಣ್ಣಿನ ಮಟ್ಟದಲ್ಲಿ","ಕಣ್ಣಿನ ಮಟ್ಟಕ್ಕಿಂತ ಕೆಳಗೆ","ತಲೆ ಮೇಲೆ"],a:"ಕಣ್ಣಿನ ಮಟ್ಟದಲ್ಲಿ",lo:2},
+    {q:"ತಾಪಮಾಪಕದಲ್ಲಿ ಪಾದರಸವನ್ನು ಬಳಸಲು ಮುಖ್ಯ ಕಾರಣ:",options:["ಬಣ್ಣಬಣ್ಣದ್ದಾಗಿದೆ","ಗಾಜಿಗೆ ಅಂಟುತ್ತದೆ","ಶಾಖದ ಉತ್ತಮ ವಾಹಕ ಮತ್ತು ಗಾಜಿಗೆ ಅಂಟಿಕೊಳ್ಳುವುದಿಲ್ಲ","ಸುಲಭವಾಗಿ ಕುದಿಯುತ್ತದೆ"],a:"ಶಾಖದ ಉತ್ತಮ ವಾಹಕ ಮತ್ತು ಗಾಜಿಗೆ ಅಂಟಿಕೊಳ್ಳುವುದಿಲ್ಲ",lo:2},
+    {q:"ಕೆಲ್ವಿನ್ ಮಾಪಕದಲ್ಲಿ ತಾಪ = ಸೆಲ್ಸಿಯಸ್ ಮಾಪಕದಲ್ಲಿ ತಾಪ + ______",options:["273.15","273.25","273.75","100"],a:"273.15",lo:2},
+    {q:"'ಭಾರತದ ಹವಾಮಾನ ಮಹಿಳೆ' ಎಂದು ಯಾರನ್ನು ಕರೆಯಲಾಗುತ್ತದೆ?",options:["ಅನ್ನಾ ಮಣಿ","ಸುನಿತಾ ವಿಲಿಯಮ್ಸ್","ಕಲ್ಪನಾ ಚಾವ್ಲಾ","ಟೆಸ್ಸಿ ಥಾಮಸ್"],a:"ಅನ್ನಾ ಮಣಿ",lo:2}
+  ],
+  FILL:[
+    {q:"ಡಿಜಿಟಲ್ ತಾಪಮಾಪಕದಲ್ಲಿ ತಾಪವನ್ನು ______ ಗಳ ಸಹಾಯದಿಂದ ನಿರ್ಧರಿಸಲಾಗುತ್ತದೆ.",a:"ಶಾಖ ಸಂವೇದಕಗಳು",lo:2},
+    {q:"ಕೋವಿಡ್-19 ಸಮಯದಲ್ಲಿ ದೂರದಿಂದ ತಾಪ ಅಳೆಯಲು ಬಳಸಿದ ವಿಶೇಷ ತಾಪಮಾಪಕ ______ ತಾಪಮಾಪಕ.",a:"ಸಂಪರ್ಕರಹಿತ (ಇನ್‌ಫ್ರಾರೆಡ್)",lo:2},
+    {q:"ಆರೋಗ್ಯವಂತ ವಯಸ್ಕ ಮಾನವ ದೇಹದ ಸಾಮಾನ್ಯ ತಾಪವನ್ನು ______ ಎಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",a:"37°C (98.6°F)",lo:2},
+    {q:"ಮಂಜುಗಡ್ಡೆಯಷ್ಟು ತಣ್ಣನೆಯ ನೀರಿನ ತಾಪವನ್ನು ______ ತಾಪಮಾಪಕದಿಂದ ಅಳೆಯಬಹುದು.",a:"ಪ್ರಯೋಗಶಾಲಾ",lo:2},
+    {q:"ತಾಪಮಾಪಕದಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಬಳಸುವ ದ್ರವ ______ ಅಥವಾ ಆಲ್ಕೋಹಾಲ್.",a:"ಪಾದರಸ",lo:2},
+    {q:"______ ತಾಪಮಾಪಕ ತನ್ನ ಕ್ಯಾಪಿಲ್ಲರಿ ಟ್ಯೂಬ್‌ನಲ್ಲಿ ಸಂಕುಚನ (Kink) ಹೊಂದಿದೆ.",a:"ವೈದ್ಯಕೀಯ (ಕ್ಲಿನಿಕಲ್)",lo:2},
+    {q:"ನೀರು 0°C ನಲ್ಲಿ ಹೆಪ್ಪುಗಟ್ಟುತ್ತದೆ ಮತ್ತು ______ ನಲ್ಲಿ ಕುದಿಯುತ್ತದೆ.",a:"100°C",lo:2},
+    {q:"ಸಂಪರ್ಕರಹಿತ ತಾಪಮಾಪಕಗಳಲ್ಲಿ ______ ಕಿರಣಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ.",a:"ಅವಗೆಂಪು (Infrared)",lo:2},
+    {q:"ಪ್ರಯೋಗಶಾಲಾ ತಾಪಮಾಪಕದ ಸಾಮಾನ್ಯ ವ್ಯಾಪ್ತಿ ______ °C ನಿಂದ 110°C ವರೆಗೆ.",a:"-10",lo:2},
+    {q:"ತಾಪದ SI ಮಾನ ______ ಆಗಿದೆ.",a:"ಕೆಲ್ವಿನ್ (K)",lo:2}
+  ],
+  SHORT:[
+    {q:"'ತಾಪ' (Temperature) ಈ ಪರಿಕಲ್ಪನೆಯನ್ನು ವ್ಯಾಖ್ಯಾನಿಸಿ.",a:"ಒಂದು ವಸ್ತುವಿನ ಬಿಸಿ ಅಥವಾ ತಣ್ಣನೆಯ ಮಟ್ಟದ ವಿಶ್ವಾಸಾರ್ಹ ಅಳತೆಯೇ ತಾಪ (ತಾಪಮಾನ).",lo:2,marks:2},
+    {q:"ವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕದಲ್ಲಿನ ಸಂಕುಚನದ (Kink) ಕಾರ್ಯವೇನು?",a:"ಓದುವಿಕೆಯನ್ನು ದಾಖಲಿಸುವಾಗ ಪಾದರಸವು ತಾನಾಗಿಯೇ ಬಲ್ಬ್‌ಗೆ ವೇಗವಾಗಿ ಹಿಂತಿರುಗಿ ಬೀಳುವುದನ್ನು ತಡೆಯುತ್ತದೆ.",lo:2,marks:2},
+    {q:"ತಾಪವನ್ನು ಅಳೆಯುವ ಮೂರು ಮಾಪಕಗಳು ಯಾವುವು?",a:"1. ಸೆಲ್ಸಿಯಸ್ ಮಾಪಕ (°C); 2. ಫ್ಯಾರನ್‌ಹೀಟ್ ಮಾಪಕ (°F); 3. ಕೆಲ್ವಿನ್ ಮಾಪಕ (K).",lo:2,marks:2},
+    {q:"ದೇಹದ ತಾಪದ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರುವ ಅಂಶಗಳು ಯಾವುವು?",a:"ವಯಸ್ಸು, ದಿನದ ಸಮಯ ಮತ್ತು ದೈಹಿಕ ಚಟುವಟಿಕೆಯ ಮಟ್ಟ.",lo:2,marks:2},
+    {q:"ನಮ್ಮ ದೇಹದ ತಾಪವನ್ನು ಅಳೆಯಲು ಪ್ರಯೋಗಶಾಲಾ ತಾಪಮಾಪಕವನ್ನು ಏಕೆ ಬಳಸಲಾಗುವುದಿಲ್ಲ?",a:"ಪ್ರಯೋಗಶಾಲಾ ತಾಪಮಾಪಕದಲ್ಲಿ ಸಂಕುಚನವಿಲ್ಲದ ಕಾರಣ ದ್ರವದಿಂದ ಹೊರತೆಗೆದ ತಕ್ಷಣ ಪಾದರಸ ಇಳಿಯುತ್ತದೆ ಹಾಗೂ ಅದರ ವ್ಯಾಪ್ತಿ ವಿಶಾಲವಾಗಿರುತ್ತದೆ.",lo:2,marks:2},
+    {q:"ಕೋಮಲ್ ತನಗೆ 101 ಡಿಗ್ರಿ ಜ್ವರವಿದೆ ಎನ್ನುತ್ತಾಳೆ; ಅದು ಯಾವ ಮಾಪಕದಲ್ಲಿದೆ?",a:"ಫ್ಯಾರನ್‌ಹೀಟ್ (°F) ಮಾಪಕದಲ್ಲಿದೆ (ಏಕೆಂದರೆ ಸೆಲ್ಸಿಯಸ್‌ನಲ್ಲಿ 101°C ನೀರಿನ ಕುದಿಯುವ ಬಿಂದುವಿಗಿಂತ ಹೆಚ್ಚು).",lo:2,marks:2}
+  ],
+  SOLVE:[
+    {q:"ಪ್ರಯೋಗಶಾಲಾ ತಾಪಮಾಪಕದಲ್ಲಿ 0°C ಮತ್ತು 100°C ನಡುವೆ 50 ವಿಭಾಗಗಳಿದ್ದರೆ, ಪ್ರತಿ ವಿಭಾಗವು ಎಷ್ಟು ತಾಪವನ್ನು ಅಳೆಯುತ್ತದೆ?",a:"ಪ್ರತಿ ವಿಭಾಗ = 100°C / 50 = 2°C.",lo:2,marks:3},
+    {q:"ತಾಪಮಾಪಕಗಳಲ್ಲಿ ಪಾದರಸವನ್ನು ಏಕೆ ಬಳಸಲಾಗುತ್ತದೆ? ಮೂರು ಕಾರಣಗಳನ್ನು ಬರೆಯಿರಿ.",a:"ತಾಪ ಬದಲಾದಂತೆ ಸಮವಾಗಿ ವಿಸ್ತರಿಸುತ್ತದೆ/ಸಂಕುಚಿಸುತ್ತದೆ, ಹೊಳೆಯುವುದರಿಂದ ಸುಲಭವಾಗಿ ಕಾಣುತ್ತದೆ, ಗಾಜಿಗೆ ಅಂಟಿಕೊಳ್ಳುವುದಿಲ್ಲ ಮತ್ತು ವ್ಯಾಪಕ ತಾಪದಲ್ಲಿ ದ್ರವವಾಗಿರುತ್ತದೆ.",lo:2,marks:3},
+    {q:"ಡಿಜಿಟಲ್ ವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕಗಳನ್ನು ಪಾದರಸ ತಾಪಮಾಪಕಗಳಿಗಿಂತ ಸುರಕ್ಷಿತವೆಂದು ಏಕೆ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ?",a:"ಪಾದರಸವು ವಿಷಕಾರಿಯಾಗಿದ್ದು ಒಡೆದರೆ ಅಪಾಯ; ಡಿಜಿಟಲ್ ತಾಪಮಾಪಕದಲ್ಲಿ ಪಾದರಸವಿಲ್ಲ, ಸಂಖ್ಯೆಗಳು ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣಿಸುತ್ತವೆ ಮತ್ತು ಶಾಖ ಸಂವೇದಕದಿಂದ ನಿಖರ ಫಲಿತಾಂಶ ನೀಡುತ್ತದೆ.",lo:2,marks:3},
+    {q:"ಮೂರು ಮುಖ್ಯ ತಾಪ ಮಾಪಕಗಳನ್ನು (ಸೆಲ್ಸಿಯಸ್, ಫ್ಯಾರನ್‌ಹೀಟ್, ಕೆಲ್ವಿನ್) ನೀರಿನ ಕುದಿ/ಘನೀಕರಣ ಬಿಂದುಗಳೊಂದಿಗೆ ವಿವರಿಸಿ.",a:"ಸೆಲ್ಸಿಯಸ್: 0°C ಘನೀಕರಣ, 100°C ಕುದಿಯುವ ಬಿಂದು. ಫ್ಯಾರನ್‌ಹೀಟ್: 32°F ಘನೀಕರಣ, 212°F ಕುದಿಯುವ ಬಿಂದು. ಕೆಲ್ವಿನ್: SI ಏಕಮಾನ, 0 K ಸಂಪೂರ್ಣ ಶೂನ್ಯ.",lo:2,marks:3}
+  ],
+  APPLY:[
+    {q:"ವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕ ಮತ್ತು ಪ್ರಯೋಗಶಾಲಾ ತಾಪಮಾಪಕಗಳ ನಡುವಿನ ನಾಲ್ಕು ವ್ಯತ್ಯಾಸಗಳನ್ನು ಬರೆಯಿರಿ.",a:"1. ವೈದ್ಯಕೀಯ: ದೇಹದ ತಾಪಕ್ಕೆ; ಪ್ರಯೋಗಶಾಲಾ: ದ್ರವ/ವಸ್ತುಗಳ ತಾಪಕ್ಕೆ. 2. ವ್ಯಾಪ್ತಿ: 35°C–42°C vs -10°C–110°C. 3. ಸಂಕುಚನ (Kink): ವೈದ್ಯಕೀಯದಲ್ಲಿದೆ, ಪ್ರಯೋಗಶಾಲಾದಲ್ಲಿಲ್ಲ. 4. ಬಳಕೆಯ ನಂತರ ಓದುವಿಕೆ.",lo:2,marks:4},
+    {q:"ಪ್ರಯೋಗಶಾಲಾ ತಾಪಮಾಪಕವನ್ನು ಬಳಸಿ ದ್ರವದ ತಾಪವನ್ನು ನಿಖರವಾಗಿ ಅಳೆಯುವ ನಾಲ್ಕು ಹಂತಗಳನ್ನು ವಿವರಿಸಿ.",a:"1. ಲಂಬವಾಗಿ ಹಿಡಿಯಿರಿ; 2. ಬಲ್ಬ್ ಬೀಕರ್‌ನ ತಳ ಅಥವಾ ಬದಿಗಳಿಗೆ ತಾಗದಂತೆ ಮುಳುಗಿಸಿ; 3. ದ್ರವದಲ್ಲಿ ಮುಳುಗಿರುವಾಗಲೇ ಓದಿ; 4. ಕಣ್ಣು ನೇರವಾಗಿ ದ್ರವ ಮಟ್ಟದಲ್ಲಿರಲಿ.",lo:2,marks:4},
+    {q:"ಡಿಜಿಟಲ್ ವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕವನ್ನು ಸರಿಯಾಗಿ ಬಳಸುವ ವಿಧಾನ ಮತ್ತು ನೈರ್ಮಲ್ಯ ಕ್ರಮಗಳನ್ನು ವಿವರಿಸಿ.",a:"ತುದಿಯನ್ನು ಸಾಬೂನು/ನೀರಿನಿಂದ ತೊಳೆದು, ರೀಸೆಟ್ ಮಾಡಿ ನಾಲಿಗೆ ಕೆಳಗೆ ಇಡಿ; ಬೀಪ್ ಶಬ್ದ ಬಂದ ನಂತರ ಓದಿ ದಾಖಲಿಸಿ, ಮತ್ತೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ ಒಣಗಿಸಿ.",lo:2,marks:4},
+    {q:"ಕುದಿಯುವ ನೀರಿನ ತಾಪವನ್ನು ಅಳೆಯಲು ವಿದ್ಯಾರ್ಥಿಗಳು ಪ್ರಯತ್ನಿಸಿದಾಗ ಬೇರೆ ಬೇರೆ ಫಲಿತಾಂಶ ಬಂದಿರಲು ಕಾರಣವೇನು?",a:"ತಾಪಮಾಪಕವನ್ನು ತಪ್ಪಾದ ಕೋನದಲ್ಲಿ ಹಿಡಿಯುವುದು, ಬಲ್ಬ್ ಪಾತ್ರೆ ತಳಕ್ಕೆ ತಾಗುವುದು ಅಥವಾ ಕಣ್ಣಿನ ಮಟ್ಟ ಸರಿಯಾಗಿಲ್ಲದಿರುವುದು ಕಾರಣವಾಗಿರಬಹುದು.",lo:2,marks:4}
+  ],
+  HOTS:[
+    {q:"25°C ತಾಪಮಾನವನ್ನು ಕೆಲ್ವಿನ್ ಮಾಪಕಕ್ಕೆ ಪರಿವರ್ತಿಸಿ ಮತ್ತು ದೈನಂದಿನ ಜೀವನದಲ್ಲಿ ವಿವಿಧ ತಾಪಮಾನ ಮಾಪಕಗಳ ಅಗತ್ಯವನ್ನು ವಿಶ್ಲೇಷಿಸಿ.",a:"25°C + 273.15 = 298.15 K. ವೈಜ್ಞಾನಿಕ ಲೆಕ್ಕಾಚಾರಕ್ಕೆ ಕೆಲ್ವಿನ್, ಹವಾಮಾನ/ಅಡುಗೆಗೆ ಸೆಲ್ಸಿಯಸ್ ಮತ್ತು ಕೆಲವೆಡೆ ಜ್ವರ ಮಾಪನಕ್ಕೆ ಫ್ಯಾರನ್‌ಹೀಟ್ ಬಳಸಲಾಗುತ್ತದೆ.",lo:2,marks:5},
+    {q:"ಪಾದರಸ ತಾಪಮಾಪಕದ ಬದಲು ಸಂಪರ್ಕರಹಿತ ಇನ್‌ಫ್ರಾರೆಡ್ ತಾಪಮಾಪಕವು ಸಾಂಕ್ರಾಮಿಕ ರೋಗಗಳ ಕಾಲದಲ್ಲಿ ಹೇಗೆ ಹೆಚ್ಚು ಪ್ರಯೋಜನಕಾರಿ?",a:"ವ್ಯಕ್ತಿಯನ್ನು ಮುಟ್ಟದೆ ದೂರದಿಂದಲೇ ಅವಕೆಂಪು ವಿಕಿರಣದ ಮೂಲಕ ತಾಪ ಅಳೆಯುವುದರಿಂದ ಸೋಂಕು ಹರಡುವ ಅಪಾಯ ತಪ್ಪುತ್ತದೆ ಮತ್ತು ವೇಗವಾಗಿ ತಪಾಸಣೆ ಮಾಡಬಹುದು.",lo:2,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 8 ---------- */
+ch8: {
+  code:"ಅಧ್ಯಾಯ 8",
+  name:"ನೀರಿನ ಸ್ಥಿತಿಗಳ ಮೂಲಕ ಒಂದು ಪಯಣ (A Journey through States of Water)",
+  los:[3],
+  MCQ:[
+    {q:"ನೀರಿನ ಮೂರು ಭೌತಿಕ ಸ್ಥಿತಿಗಳು ಯಾವುವು?",options:["ಮಂಜುಗಡ್ಡೆ, ನೀರು, ಎಣ್ಣೆ","ಘನ, ಅರೆಘನ, ಅನಿಲ","ಘನ, ದ್ರವ, ಅನಿಲ","ಮಂಜುಗಡ್ಡೆ, ಮೋಡ, ನೀರಾವಿ"],a:"ಘನ, ದ್ರವ, ಅನಿಲ",lo:3},
+    {q:"ತನ್ನ ಪಾತ್ರೆಯ ಆಕಾರ ಪಡೆಯುವ ಹಾಗೂ ಸ್ಥಿರ ಪರಿಮಾಣ ಹೊಂದಿರುವ ನೀರಿನ ಸ್ಥಿತಿ:",options:["ಘನ","ದ್ರವ","ಅನಿಲ","ಪ್ಲಾಸ್ಮಾ"],a:"ದ್ರವ",lo:3},
+    {q:"ಕೊಚ್ಚೆಗುಂಡಿಯ ನೀರು ಬಿಸಿಲಿನಿಂದ ಮಾಯವಾಗಲು ಕಾರಣ:",options:["ಮಣ್ಣಿನಲ್ಲಿ ಇಂಗುವುದು","ಆವೀಕರಣದಿಂದಾಗಿ","ಹರಿದು ಹೋಗುವುದು","ಘನೀಕರಣ"],a:"ಆವೀಕರಣದಿಂದಾಗಿ",lo:3},
+    {q:"ವಾತಾವರಣದಲ್ಲಿನ ನೀರಾವಿಯು ಮಂಜು (fog) ಆಗಿ ರೂಪಗೊಳ್ಳಲು ಕಾರಣ:",options:["ಆವೀಕರಣ","ಘನೀಕರಣ","ಬಾಷ್ಪೀಕರಣ","ಸಾಂದ್ರೀಕರಣ"],a:"ಸಾಂದ್ರೀಕರಣ",lo:3},
+    {q:"ಮಣ್ಣಿನ ಮಡಿಕೆಯಲ್ಲಿನ ನೀರು ತಣ್ಣಗಿರಲು ಕಾರಣ:",options:["ಸೂರ್ಯನ ಬೆಳಕು ತಡೆಯುತ್ತದೆ","ಮಡಿಕೆ ನೀರು ಹೀರುತ್ತದೆ","ರಂಧ್ರಗಳಲ್ಲಿ ನೀರು ಸೇರಿ ಆವಿಯಾಗಿ ತಣ್ಣಗಾಗುತ್ತದೆ","ಯಾವುದೂ ಅಲ್ಲ"],a:"ರಂಧ್ರಗಳಲ್ಲಿ ನೀರು ಸೇರಿ ಆವಿಯಾಗಿ ತಣ್ಣಗಾಗುತ್ತದೆ",lo:3},
+    {q:"ಆವೀಕರಣ ವೇಗವಾಗಿ ಸಂಭವಿಸುವುದು ಯಾವಾಗ?",options:["ಕಡಿಮೆ ತಾಪಮಾನವಿದ್ದಾಗ","ಹೆಚ್ಚಿನ ಗಾಳಿ ಮತ್ತು ಬಿಸಿಲು ಇದ್ದಾಗ","ಮೋಡ ಕವಿದಾಗ","ಚಳಿಗಾಲದಲ್ಲಿ"],a:"ಹೆಚ್ಚಿನ ಗಾಳಿ ಮತ್ತು ಬಿಸಿಲು ಇದ್ದಾಗ",lo:3},
+    {q:"ನೀರು ತನ್ನ ಯಾವ ಸ್ಥಿತಿಯಲ್ಲಿ ಹೆಚ್ಚಿನ ಶಕ್ತಿಯನ್ನು ಹೊಂದಿರುತ್ತದೆ?",options:["ಘನ","ದ್ರವ","ಅನಿಲ (ನೀರಾವಿ)","ಮಂಜುಗಡ್ಡೆ"],a:"ಅನಿಲ (ನೀರಾವಿ)",lo:3},
+    {q:"ಬೆಳಗಿನ ಜಾವ ಎಲೆಗಳ ಮೇಲಿನ ಇಬ್ಬನಿ ಹನಿಗಳು ಉಂಟಾಗಲು ಕಾರಣ:",options:["ನೀರಾವಿ ಸಾಂದ್ರೀಕರಣಗೊಂಡು ಮೇಲ್ಮೈ ತಣ್ಣಗಾಗುವುದು","ಎಲೆ ನೀರು ಹೀರುವುದು","ರಾತ್ರಿ ಮಳೆಯಾಗುವುದು","ಎಲೆಯಿಂದ ನೀರು ಹೊರಬರುವುದು"],a:"ನೀರಾವಿ ಸಾಂದ್ರೀಕರಣಗೊಂಡು ಮೇಲ್ಮೈ ತಣ್ಣಗಾಗುವುದು",lo:3},
+    {q:"ನೀರು ಮಂಜುಗಡ್ಡೆಯಾಗುವ ಪ್ರಕ್ರಿಯೆ:",options:["ಕರಗುವಿಕೆ","ಘನೀಕರಣ","ಆವಿಯಾಗುವಿಕೆ","ಸಾಂದ್ರೀಕರಣ"],a:"ಘನೀಕರಣ",lo:3},
+    {q:"ಮಂಜುಗಡ್ಡೆ ಕರಗಿ ನೀರಾಗುವ ಪ್ರಕ್ರಿಯೆಗೆ ಹೀಗೆನ್ನುತ್ತಾರೆ:",options:["ಕರಗುವಿಕೆ / ದ್ರವೀಕರಣ","ಘನೀಕರಣ","ಆವಿಯಾಗುವಿಕೆ","ಸಾಂದ್ರೀಕರಣ"],a:"ಕರಗುವಿಕೆ / ದ್ರವೀಕರಣ",lo:3},
+    {q:"ಸಸ್ಯಗಳು ಎಲೆಗಳ ಮೂಲಕ ಹೆಚ್ಚುವರಿ ನೀರನ್ನು ಹೊರಹಾಕುವ ಪ್ರಕ್ರಿಯೆ:",options:["ಬಾಷ್ಪ ವಿಸರ್ಜನೆ (Transpiration)","ಸಾಂದ್ರೀಕರಣ","ಘನೀಕರಣ","ಕರಗುವಿಕೆ"],a:"ಬಾಷ್ಪ ವಿಸರ್ಜನೆ (Transpiration)",lo:3},
+    {q:"ತಣ್ಣನೆಯ ನೀರಿನ ಲೋಟದ ಹೊರಭಾಗದಲ್ಲಿ ನೀರಿನ ಹನಿಗಳು ಕಾಣಿಸಿಕೊಳ್ಳಲು ಕಾರಣ:",options:["ಲೋಟದಿಂದ ನೀರು ಸೋರುವುದು","ಗಾಳಿಯಲ್ಲಿನ ನೀರಾವಿಯ ಸಾಂದ್ರೀಕರಣ","ಗಾಳಿ ಆವಿಯಾಗುವುದು","ಗಾಜು ಕರಗುವುದು"],a:"ಗಾಳಿಯಲ್ಲಿನ ನೀರಾವಿಯ ಸಾಂದ್ರೀಕರಣ",lo:3}
+  ],
+  FILL:[
+    {q:"ಶೀತಲ ನೀರಿನ ಗಾಜಿನ ಹೊರಭಾಗದಲ್ಲಿ ನೀರಿನ ಹನಿ ಕಾಣಿಸುವ ಪ್ರಕ್ರಿಯೆ ______.",a:"ಸಾಂದ್ರೀಕರಣ",lo:3},
+    {q:"ತೇವ ಬಟ್ಟೆಗಳನ್ನು ಇಸ್ತ್ರಿ ಮಾಡಿದಾಗ ಉಗಿ ಬರುವುದು ______ ಪ್ರಕ್ರಿಯೆ.",a:"ಆವೀಕರಣ",lo:3},
+    {q:"ನೀರನ್ನು ಮಂಜುಗಡ್ಡೆಯಾಗಿಸುವ ಪ್ರಕ್ರಿಯೆ ______.",a:"ಘನೀಕರಣ",lo:3},
+    {q:"ನೀರು ನೀರಾವಿಯಾಗಿ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ ______.",a:"ಆವೀಕರಣ",lo:3},
+    {q:"ಘನ ಸ್ಥಿತಿಯಿಂದ ನೇರವಾಗಿ ಅನಿಲ ಸ್ಥಿತಿಗೆ ಬದಲಾಗುವುದು ______.",a:"ಉತ್ಪತನ",lo:3},
+    {q:"ಭೂಮಿ ಮತ್ತು ವಾತಾವರಣದ ನಡುವೆ ನಿರಂತರ ನೀರಿನ ಪರಿಚಲನೆಗೆ ______ ಎನ್ನುತ್ತಾರೆ.",a:"ಜಲಚಕ್ರ",lo:3},
+    {q:"ಗಾಳಿಯಲ್ಲಿನ ನೀರಾವಿಯ ಪ್ರಮಾಣವನ್ನು ______ ಎನ್ನುವರು.",a:"ಆರ್ದ್ರತೆ (Humidity)",lo:3},
+    {q:"ಆವೀಕರಣದಿಂದ ತಣ್ಣನೆಯ ಅನುಭವ ನೀಡುವ ಪ್ರಕ್ರಿಯೆಗೆ ______ ಪರಿಣಾಮ ಎನ್ನುತ್ತಾರೆ.",a:"ಶೈತ್ಯನ (Cooling)",lo:3},
+    {q:"ನೀರಾವಿಯುಕ್ತ ಗಾಳಿಯ ಸಾಂದ್ರತೆ ಕಡಿಮೆ ಇರುವುದರಿಂದ ಅದು ವಾಯುಮಂಡಲದಲ್ಲಿ ______.",a:"ಮೇಲೇರುತ್ತದೆ",lo:3},
+    {q:"ಪ್ರಕೃತಿಯಲ್ಲಿ ಘನರೂಪದ ನೀರು ಮಂಜುಗಡ್ಡೆ ಮತ್ತು ______ ರೂಪದಲ್ಲಿದೆ.",a:"ಹಿಮನದಿಗಳು",lo:3}
+  ],
+  SHORT:[
+    {q:"ಆವೀಕರಣವನ್ನು ಪ್ರಭಾವಿಸುವ ಅಂಶಗಳನ್ನು ಹೆಸರಿಸಿ.",a:"ತಾಪಮಾನ, ಸೂರ್ಯನ ಬಿಸಿಲು, ಗಾಳಿಯ ವೇಗ, ವಾತಾವರಣದ ಆರ್ದ್ರತೆ ಮತ್ತು ಮೇಲ್ಮೈ ವಿಸ್ತೀರ್ಣ.",lo:3,marks:2},
+    {q:"ಆರ್ದ್ರತೆ (Humidity) ಎಂದರೇನು? ಆರ್ದ್ರತೆ ಮತ್ತು ಆವೀಕರಣದ ನಡುವಿನ ಸಂಬಂಧ ತಿಳಿಸಿ.",a:"ಗಾಳಿಯಲ್ಲಿರುವ ನೀರಾವಿಯ ಪ್ರಮಾಣವೇ ಆರ್ದ್ರತೆ. ಗಾಳಿಯಲ್ಲಿ ಆರ್ದ್ರತೆ ಹೆಚ್ಚಾದರೆ ಆವೀಕರಣದ ದರ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",lo:3,marks:2},
+    {q:"ಶೈತ್ಯನ ಪರಿಣಾಮ ಎಂದರೇನು? ಒಂದು ಉದಾಹರಣೆ ನೀಡಿ.",a:"ಆವೀಕರಣದ ಮೂಲಕ ವಸ್ತುವಿನ ತಾಪಮಾನ ಕಡಿಮೆಯಾಗಿ ತಣ್ಣನೆಯ ಅನುಭವ ನೀಡುವ ಪ್ರಕ್ರಿಯೆ; ಉದಾ: ಬೆವರಿನ ನಂತರ ಮೈ ತಣ್ಣಗಾಗುವುದು.",lo:3,marks:2},
+    {q:"ಚಳಿಗಾಲದಲ್ಲಿ ಕೊಬ್ಬರಿ ಎಣ್ಣೆ ಏಕೆ ಹೆಪ್ಪುಗಟ್ಟುತ್ತದೆ? ಮತ್ತು ಹೆಚ್ಚು ಗಾಳಿ ಇರುವಾಗ ಬಟ್ಟೆ ಏಕೆ ಬೇಗ ಒಣಗುತ್ತದೆ?",a:"ಕಡಿಮೆ ತಾಪಮಾನದಿಂದ ಕೊಬ್ಬರಿ ಎಣ್ಣೆ ಘನೀಕರಣಗೊಳ್ಳುತ್ತದೆ; ಗಾಳಿಯ ವೇಗದಿಂದ ನೀರಾವಿ ಬೇಗ ಸಾಗುವುದರಿಂದ ಆವೀಕರಣ ವೇಗವಾಗಿ ಬಟ್ಟೆ ಒಣಗುತ್ತದೆ.",lo:3,marks:2},
+    {q:"ಕನ್ನಡಕದ ಗಾಜಿನ ಮೇಲೆ ಉಸಿರಾಡಿದಾಗ ಅದು ಏಕೆ ಮಂಜುಮಂಜಾಗುತ್ತದೆ?",a:"ಉಸಿರಿನ ಬೆಚ್ಚನೆಯ ನೀರಾವಿಯು ತಂಪಾದ ಗಾಜಿಗೆ ತಗುಲಿ ಸಾಂದ್ರೀಕರಣಗೊಂಡು ಸಣ್ಣ ಹನಿಗಳಾಗುವುದರಿಂದ ಮಂಜುಮಂಜಾಗುತ್ತದೆ.",lo:3,marks:2},
+    {q:"ಬಿಸಿಲಿನಲ್ಲಿ ನಿಲ್ಲಿಸಿದ ದ್ವಿಚಕ್ರ ವಾಹನದ ಬಿಸಿ ಆಸನವನ್ನು ಹೇಗೆ ತಂಪಾಗಿಸಬಹುದು?",a:"ಒದ್ದೆಯಾದ ಬಟ್ಟೆಯನ್ನು ಆಸನದ ಮೇಲೆ ಹಾಕುವುದರಿಂದ ಅಥವಾ ನೀರು ಚಿಮುಕಿಸುವುದರಿಂದ ಆವೀಕರಣದ ಶೈತ್ಯನ ಪರಿಣಾಮದಿಂದ ಆಸನ ತಣ್ಣಗಾಗುತ್ತದೆ.",lo:3,marks:2}
+  ],
+  SOLVE:[
+    {q:"ಮೋಡಗಳು ಹೇಗೆ ಉಂಟಾಗುತ್ತವೆ ಮತ್ತು ಮಳೆ ಹೇಗೆ ಆಗುತ್ತದೆ? ವಿವರಿಸಿ.",a:"ಮೇಲೇರುವ ನೀರಾವಿಯು ಎತ್ತರದಲ್ಲಿ ತಂಪಾಗಿ ಧೂಳಿನ ಕಣಗಳ ಸುತ್ತ ಸಾಂದ್ರೀಕರಣಗೊಂಡು ಸಣ್ಣ ಹನಿಗಳಾಗಿ ಮೋಡಗಳಾಗುತ್ತವೆ. ಹನಿಗಳು ದೊಡ್ಡದಾಗಿ ಭಾರವಾದಾಗ ಮಳೆಯಾಗಿ ಬೀಳುತ್ತವೆ.",lo:3,marks:3},
+    {q:"ನೀರಿನ ಮೂರು ಸ್ಥಿತಿಗಳನ್ನು (ಘನ, ದ್ರವ, ಅನಿಲ) ಆಕಾರ, ಪರಿಮಾಣ ಮತ್ತು ಉದಾಹರಣೆಗಳೊಂದಿಗೆ ವಿವರಿಸಿ.",a:"ಘನ (ಮಂಜುಗಡ್ಡೆ): ನಿಶ್ಚಿತ ಆಕಾರ ಮತ್ತು ಪರಿಮಾಣ. ದ್ರವ (ನೀರು): ಪಾತ್ರೆಯ ಆಕಾರ, ನಿಶ್ಚಿತ ಪರಿಮಾಣ. ಅನಿಲ (ನೀರಾವಿ): ಆಕಾರ/ಪರಿಮಾಣ ನಿಶ್ಚಿತವಲ್ಲ, ಹೆಚ್ಚು ಜಾಗ ಆಕ್ರಮಿಸುತ್ತದೆ.",lo:3,marks:3},
+    {q:"ಬಾಷ್ಪೀಕರಣ / ಆವೀಕರಣ ಮತ್ತು ಸಾಂದ್ರೀಕರಣಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸಗಳನ್ನು ತಿಳಿಸಿ.",a:"ಆವೀಕರಣ: ದ್ರವದಿಂದ ಅನಿಲಕ್ಕೆ ಬದಲಾವಣೆ, ಶಾಖ ಬೇಕು (ಬಟ್ಟೆ ಒಣಗುವುದು). ಸಾಂದ್ರೀಕರಣ: ಅನಿಲದಿಂದ ದ್ರವಕ್ಕೆ ಬದಲಾವಣೆ, ತಂಪಾಗಬೇಕು (ಇಬ್ಬನಿ/ಮೋಡ).",lo:3,marks:3},
+    {q:"ಮಳೆಗಾಲದ ದಿನಗಳು ಏಕೆ ಹೆಚ್ಚು ಆರ್ದ್ರತೆಯನ್ನು ಹೊಂದಿರುತ್ತವೆ ಮತ್ತು ನೀರಾವಿಯುಕ್ತ ಗಾಳಿ ಏಕೆ ಮೇಲೇರುತ್ತದೆ?",a:"ಮಳೆಗಾಲದಲ್ಲಿ ತೇವಾಂಶ/ಮಳೆ ಹನಿಗಳಿಂದ ಗಾಳಿಯಲ್ಲಿ ನೀರಾವಿ ಹೆಚ್ಚು ಇರುತ್ತದೆ; ನೀರಾವಿಯುಕ್ತ ಗಾಳಿಯ ಸಾಂದ್ರತೆ ಕಡಿಮೆಯಿರುವುದರಿಂದ ಅದು ಮೇಲೇರುತ್ತದೆ.",lo:3,marks:3}
+  ],
+  APPLY:[
+    {q:"'ನೀರು ನಮ್ಮ ಹಕ್ಕು ಎನ್ನುವ ಮೊದಲು ನೀರು ನಮ್ಮ ಜವಾಬ್ದಾರಿ ಎನ್ನಿ' — ಈ ಹೇಳಿಕೆಯ ಕುರಿತು ನಿಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.",a:"ಭೂಮಿಯ ಬಹುಪಾಲು ನೀರು ಉಪ್ಪು ನೀರಾಗಿದ್ದು, ಕುಡಿಯಲು ಯೋಗ್ಯ ಸಿಹಿನೀರು ಕಡಿಮೆ ಇದೆ. ಜನಸಂಖ್ಯೆ ಮತ್ತು ಮಾಲಿನ್ಯದಿಂದ ಕೊರತೆ ಹೆಚ್ಚುತ್ತಿರುವುದರಿಂದ ನೀರನ್ನು ಮಿತವಾಗಿ ಬಳಸಿ, ಮಾಲಿನ್ಯ ತಡೆದು ಮುಂದಿನ ಪೀಳಿಗೆಗೆ ಉಳಿಸುವುದು ನಮ್ಮ ಜವಾಬ್ದಾರಿ.",lo:3,marks:4},
+    {q:"ಜಲಚಕ್ರ ಎಂದರೇನು? ಜಲಚಕ್ರದಲ್ಲಿ ನೀರಿನ ಸ್ಥಿತಿಗಳು ಹೇಗೆ ಬದಲಾಗುತ್ತವೆ ಎಂಬುದನ್ನು ವಿವರಿಸಿ.",a:"ಸಾಗರ, ಕೆರೆ, ನದಿಗಳಿಂದ ಸೂರ್ಯನ ಶಾಖಕ್ಕೆ ನೀರು ಆವಿಯಾಗಿ, ಮೋಡವಾಗಿ, ಮಳೆ/ಹಿಮವಾಗಿ ಭೂಮಿಗೆ ಬಂದು ಮತ್ತೆ ಜಲಮೂಲ ಸೇರುವ ನಿರಂತರ ಚಕ್ರವೇ ಜಲಚಕ್ರ; ಇದರಲ್ಲಿ ದ್ರವ-ಅನಿಲ-ಘನ ಸ್ಥಿತಿಗಳ ಪರಿವರ್ತನೆ ನಡೆಯುತ್ತದೆ.",lo:3,marks:4},
+    {q:"ದ್ರವ ನೀರು ಮತ್ತು ನೀರಾವಿಯ ಗುಣಲಕ್ಷಣಗಳನ್ನು ಹೋಲಿಸಿ, ನೀರನ್ನು ಹೊರತುಪಡಿಸಿ ಆವಿಯಾಗುವ ಎರಡು ದ್ರವಗಳನ್ನು ಹೆಸರಿಸಿ.",a:"ದ್ರವ ನೀರಿಗೆ ಸ್ಥಿರ ಪರಿಮಾಣವಿದ್ದು ಪಾತ್ರೆಯ ಆಕಾರ ಪಡೆಯುತ್ತದೆ; ನೀರಾವಿ ಆಕಾರ ಮತ್ತು ಪರಿಮಾಣ ಬದಲಾಯಿಸುತ್ತದೆ. ಆಲ್ಕೋಹಾಲ್ ಮತ್ತು ನೈಲ್ ಪಾಲಿಶ್ ರಿಮೂವರ್ ಆವಿಯಾಗುವ ದ್ರವಗಳು.",lo:3,marks:4},
+    {q:"ಮಣ್ಣಿನ ಮಡಿಕೆಯಲ್ಲಿನ ನೀರು ಬೇಸಿಗೆಯಲ್ಲಿಯೂ ತಣ್ಣಗಿರಲು ಕಾರಣವೇನು? ಶೈತ್ಯನ ತತ್ವದೊಂದಿಗೆ ವಿವರಿಸಿ.",a:"ಮಡಿಕೆಯ ಸೂಕ್ಷ್ಮ ರಂಧ್ರಗಳ ಮೂಲಕ ನೀರು ಹೊರಬಂದು ಬಿಸಿ ಗಾಳಿಯಲ್ಲಿ ಆವಿಯಾಗುತ್ತದೆ; ಆವೀಕರಣಕ್ಕೆ ಬೇಕಾದ ಶಾಖವನ್ನು ಒಳಗಿನ ನೀರಿನಿಂದ ಹೀರಿಕೊಳ್ಳುವುದರಿಂದ ನೀರು ತಂಪಾಗಿರುತ್ತದೆ.",lo:3,marks:4}
+  ],
+  HOTS:[
+    {q:"ಜಲಚಕ್ರವು ನಿಂತುಹೋದರೆ ಅಥವಾ ಆವೀಕರಣ ಪ್ರಕ್ರಿಯೆ ನಡೆಯದಿದ್ದರೆ ಭೂಮಿಯ ಪರಿಸರ ಮತ್ತು ಜೀವಜಗತ್ತಿನ ಮೇಲೆ ಆಗುವ ಪರಿಣಾಮಗಳೇನು?",a:"ಮೋಡ ಮತ್ತು ಮಳೆ ಉಂಟಾಗದೆ ನದಿ-ಕೆರೆ-ಅಂತರ್ಜಲ ಬತ್ತಿಹೋಗುತ್ತವೆ, ಸಸ್ಯಗಳು ಒಣಗಿ ಆಹಾರ ಸರಪಳಿ ಕುಸಿಯುತ್ತದೆ ಮತ್ತು ಜೀವಿಗಳ ಅಸ್ತಿತ್ವಕ್ಕೆ ತೀವ್ರ ಧಕ್ಕೆಯಾಗುತ್ತದೆ.",lo:3,marks:5},
+    {q:"ಒಂದು ಮುಚ್ಚಿದ ಪಾತ್ರೆಯಲ್ಲಿರುವ ಬಿಸಿನೀರಿನಿಂದ ಬರುವ ಆವಿಯು ಮುಚ್ಚಳದ ಒಳಭಾಗದಲ್ಲಿ ಹನಿಗಳಾಗಿ ಸೇರಿ ಮತ್ತೆ ಕೆಳಗೆ ಬೀಳುವ ಕ್ರಿಯೆಯು ಜಲಚಕ್ರವನ್ನು ಹೇಗೆ ಪ್ರತಿನಿಧಿಸುತ್ತದೆ?",a:"ಬಿಸಿನೀರಿನ ಆವೀಕರಣವು ಸಾಗರದ ಆವೀಕರಣವನ್ನೂ, ತಂಪಾದ ಮುಚ್ಚಳದಲ್ಲಿ ಹನಿಗಳಾಗುವುದು ಸಾಂದ್ರೀಕರಣ/ಮೋಡ ರಚನೆಯನ್ನೂ, ಹನಿಗಳು ಬೀಳುವುದು ಮಳೆಯನ್ನೂ ಸಣ್ಣ ಪ್ರಮಾಣದಲ್ಲಿ ತೋರಿಸುತ್ತದೆ.",lo:3,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 9 ---------- */
+ch9: {
+  code:"ಅಧ್ಯಾಯ 9",
+  name:"ದೈನಂದಿನ ಜೀವನದಲ್ಲಿ ಬೇರ್ಪಡಿಸುವಿಕೆಯ ವಿಧಾನಗಳು (Methods of Separation in Everyday Life)",
+  los:[1],
+  MCQ:[
+    {q:"ಮಿಶ್ರಣಗಳಿಂದ ಘಟಕ ವಸ್ತುಗಳನ್ನು ಬೇರ್ಪಡಿಸುವ ಸರಿಯಾದ ಉದ್ದೇಶ:",options:["ಹಾನಿಕಾರಕ/ಅಶುದ್ಧ ಘಟಕ ತೆಗೆಯಲು","ಉಪಯುಕ್ತವಲ್ಲದ ಘಟಕ ತೆಗೆಯಲು","ಉಪಯುಕ್ತ ಘಟಕ ಪ್ರತ್ಯೇಕಿಸಲು","ಮೇಲಿನ ಎಲ್ಲವೂ"],a:"ಮೇಲಿನ ಎಲ್ಲವೂ",lo:1},
+    {q:"ಮಿಶ್ರಣದಿಂದ ಪದಾರ್ಥಗಳನ್ನು ಬೇರ್ಪಡಿಸಬೇಕಾದರೆ ಮಿಶ್ರಣ ಹೊಂದಿರಬಹುದಾದ ಭೌತ ಸ್ಥಿತಿ:",options:["ಘನ","ದ್ರವ","ಅನಿಲ","ಮೇಲಿನ ಎಲ್ಲವೂ"],a:"ಮೇಲಿನ ಎಲ್ಲವೂ",lo:1},
+    {q:"ಹೇಳಿಕೆ 1: ಅನುಪಯುಕ್ತ ಘಟಕ ಎಸೆಯುತ್ತೇವೆ; ಹೇಳಿಕೆ 2: ಉಪಯುಕ್ತ ಘಟಕ ಬಳಸುತ್ತೇವೆ. ಸರಿಯಾದ ಆಯ್ಕೆ:",options:["ಹೇಳಿಕೆ 1 ಮಾತ್ರ ಸರಿ","ಹೇಳಿಕೆ 2 ಮಾತ್ರ ಸರಿ","ಎರಡು ಹೇಳಿಕೆಗಳು ಸರಿ","ಎರಡು ಹೇಳಿಕೆಗಳು ತಪ್ಪು"],a:"ಎರಡು ಹೇಳಿಕೆಗಳು ಸರಿ",lo:1},
+    {q:"ಚಹಾ ಮಾಡುವಾಗ ಜರಡಿಯಿಂದ ಚಹಾ ಎಲೆ ಬೇರ್ಪಡಿಸುವ ಉದ್ದೇಶ:",options:["ಹಾನಿಕಾರಕ ಘಟಕ ತೆಗೆಯಲು","ಎರಡು ಪ್ರತ್ಯೇಕ ಉಪಯುಕ್ತ ಭಾಗ ಪಡೆಯಲು","ವಿಷ ತೆಗೆಯಲು","ಕುದಿಸಲು"],a:"ಎರಡು ಪ್ರತ್ಯೇಕ ಉಪಯುಕ್ತ ಭಾಗ ಪಡೆಯಲು",lo:1},
+    {q:"ಮರಳಿನಿಂದ ಕಲ್ಲುಗಳನ್ನು ಜರಡಿ ಹಿಡಿದು ಬೇರ್ಪಡಿಸಲು ಕಾರಣ:",options:["ಮರಳು ಜರಡಿಯಲ್ಲಿ ಉಳಿಯುತ್ತದೆ","ಸಣ್ಣ ಮರಳು ಕಣಗಳು ರಂಧ್ರದಲ್ಲಿ ಹಾದು ದೊಡ್ಡ ಕಲ್ಲು ಉಳಿಯುತ್ತದೆ","ಕಲ್ಲು ಕರಗುತ್ತದೆ","ಗಾಳಿ ಬೀಸುತ್ತದೆ"],a:"ಸಣ್ಣ ಮರಳು ಕಣಗಳು ರಂಧ್ರದಲ್ಲಿ ಹಾದು ದೊಡ್ಡ ಕಲ್ಲು ಉಳಿಯುತ್ತದೆ",lo:1},
+    {q:"ಭಾರವಾದ ಧಾನ್ಯದಿಂದ ಹಗುರವಾದ ಹೊಟ್ಟು ಬೇರ್ಪಡಿಸಲು ತೂರುವಿಕೆ ಬಳಸಲು ಕಾರಣ:",options:["ಹೊಟ್ಟನ್ನು ಗಾಳಿ ದೂರ ಒಯ್ಯುತ್ತದೆ","ಧಾನ್ಯ ಬೇರ್ಪಡುತ್ತದೆ","ಹೊಟ್ಟು ಮೇವು ಆಗುತ್ತದೆ","ಮೇಲಿನ ಎಲ್ಲವೂ"],a:"ಮೇಲಿನ ಎಲ್ಲವೂ",lo:1},
+    {q:"ಭತ್ತದ ಪೈರಿನಿಂದ ಧಾನ್ಯ ಬೇರ್ಪಡಿಸುವುದು: ಬಡಿಯುವಿಕೆ :: ಅಕ್ಕಿಯಿಂದ ಕಲ್ಲು ಬೇರ್ಪಡಿಸುವುದು:",options:["ತೂರುವಿಕೆ","ಕೈಯಿಂದ ಆರಿಸುವಿಕೆ","ಬಸಿಯುವಿಕೆ","ಶೋಧಿಸುವಿಕೆ"],a:"ಕೈಯಿಂದ ಆರಿಸುವಿಕೆ",lo:1},
+    {q:"ಮಣ್ಣು ಮಿಶ್ರಿತ ನೀರಿನಿಂದ ಸ್ವಚ್ಛ ನೀರು ಪಡೆಯಲು ಅನುಸರಿಸುವ ಕ್ರಮ:",options:["ಪ್ರಕ್ಷೇಪಣ, ಬಸಿಯುವಿಕೆ, ಸೋಸುವಿಕೆ","ಸೋಸುವಿಕೆ, ಬಸಿಯುವಿಕೆ, ಪ್ರಕ್ಷೇಪಣ","ಬಸಿಯುವಿಕೆ, ಸೋಸುವಿಕೆ, ಪ್ರಕ್ಷೇಪಣ","ತೂರುವಿಕೆ ಮಾತ್ರ"],a:"ಪ್ರಕ್ಷೇಪಣ, ಬಸಿಯುವಿಕೆ, ಸೋಸುವಿಕೆ",lo:1},
+    {q:"ಉಪ್ಪಿನ ಪರ್ಯಾಪ್ತ ದ್ರಾವಣವನ್ನು ಕಾಯಿಸಿದಾಗ:",options:["ಇನ್ನೂ ಹೆಚ್ಚು ಉಪ್ಪು ಕರಗಿಸಲು ಆಗುವುದಿಲ್ಲ","ಇನ್ನೂ ಹೆಚ್ಚಿನ ಉಪ್ಪು ಕರಗಿಸಬಹುದು","ಉಪ್ಪು ಮಾಯವಾಗುತ್ತದೆ","ನೀರು ಗಟ್ಟಿಯಾಗುತ್ತದೆ"],a:"ಇನ್ನೂ ಹೆಚ್ಚಿನ ಉಪ್ಪು ಕರಗಿಸಬಹುದು",lo:1},
+    {q:"ಸಮುದ್ರದ ನೀರಿನಿಂದ ಉಪ್ಪು ತಯಾರಿಸುವ ಹಂತಗಳ ಸರಿಯಾದ ಕ್ರಮ (i: ಗುಂಡಿಯಲ್ಲಿ ಸಂಗ್ರಹ, ii: ಶುದ್ಧೀಕರಣ, iii: ನೀರು ಆವಿಯಾಗಲು ಬಿಡುವುದು, iv: ಚೀಲದಲ್ಲಿ ತುಂಬುವುದು):",options:["i, ii, iii, iv","i, iii, ii, iv","ii, iii, iv, i","iv, iii, ii, i"],a:"i, iii, ii, iv",lo:1},
+    {q:"ಕೈಯಿಂದ ಆರಿಸುವಿಕೆಯು ಯಾವ ಉದ್ದೇಶವನ್ನು ಈಡೇರಿಸುತ್ತದೆ?",options:["ಸೋಸುವಿಕೆ","ವಿಂಗಡಣೆ","ಆವೀಕರಣ","ಬಸಿಯುವಿಕೆ"],a:"ವಿಂಗಡಣೆ",lo:1},
+    {q:"ಗುರುತ್ವ ಬಲದಿಂದ ಬೇರ್ಪಡಿಸುವಿಕೆಯಲ್ಲಿ (ಪ್ರಕ್ಷೇಪಣ):",options:["ಭಾರವಾದ ಘಟಕ ಮೇಲೆ ನಿಲ್ಲುತ್ತದೆ","ಹಗುರವಾದ ಘಟಕ ತಳದಲ್ಲಿರುತ್ತದೆ","ಭಾರವಾದ ಘಟಕ ತಳಭಾಗದಲ್ಲಿ ಸಂಗ್ರಹವಾಗುತ್ತದೆ","ಬೇರ್ಪಡುವುದಿಲ್ಲ"],a:"ಭಾರವಾದ ಘಟಕ ತಳಭಾಗದಲ್ಲಿ ಸಂಗ್ರಹವಾಗುತ್ತದೆ",lo:1}
+  ],
+  FILL:[
+    {q:"ನೀರಾವಿಯು ದ್ರವರೂಪಕ್ಕೆ ಬದಲಾಗುವ ಕ್ರಿಯೆಯನ್ನು ______ ಎನ್ನುತ್ತೇವೆ.",a:"ಸಾಂದ್ರೀಕರಣ",lo:1},
+    {q:"ನೀರು ಮತ್ತು ಎಣ್ಣೆಯ ಮಿಶ್ರಣವನ್ನು ಬೇರ್ಪಡಿಸಲು ______ ವಿಧಾನ ಬಳಸಬಹುದು.",a:"ಬಸಿಯುವಿಕೆ (Decantation)",lo:1},
+    {q:"ಮೊಸರಿನಿಂದ ಬೆಣ್ಣೆಯನ್ನು ಹೊರತೆಗೆಯಲು ______ ವಿಧಾನ ಬಳಸಲಾಗುತ್ತದೆ.",a:"ಕಡೆಯುವಿಕೆ (Churning)",lo:1},
+    {q:"ಹಿಟ್ಟಿನಿಂದ ತೌಡು ಅಥವಾ ಕಸ ಬೇರ್ಪಡಿಸಲು ಮನೆಯಲ್ಲಿ ______ ವಿಧಾನ ಬಳಸುತ್ತಾರೆ.",a:"ಜರಡಿ ಹಿಡಿಯುವಿಕೆ (Sieving)",lo:1},
+    {q:"ಸಮುದ್ರದ ನೀರಿನಿಂದ ಸಾಮಾನ್ಯ ಉಪ್ಪನ್ನು ಪಡೆಯಲು ______ ವಿಧಾನ ಬಳಸುತ್ತಾರೆ.",a:"ಆವೀಕರಣ",lo:1},
+    {q:"ಒಣಗಿದ ದಂಡುಗಳಿಂದ ಧಾನ್ಯದ ಕಾಳುಗಳನ್ನು ಹೊಡೆದು ಬೇರ್ಪಡಿಸುವ ಕ್ರಿಯೆ ______.",a:"ಒಕ್ಕಣೆ / ಬಡಿಯುವಿಕೆ",lo:1},
+    {q:"ದ್ರವದಲ್ಲಿರುವ ಭಾರವಾದ ಘನ ಕಣಗಳು ತಳದಲ್ಲಿ ಕೂರುವ ಪ್ರಕ್ರಿಯೆಗೆ ______ ಎನ್ನುತ್ತಾರೆ.",a:"ಪ್ರಕ್ಷೇಪಣ (Sedimentation)",lo:1},
+    {q:"ನಿರ್ದಿಷ್ಟ ತಾಪದಲ್ಲಿ ಗರಿಷ್ಠ ದ್ರಾವ್ಯ ಕರಗಿರುವ ದ್ರಾವಣವನ್ನು ______ ದ್ರಾವಣ ಎನ್ನುವರು.",a:"ಪರ್ಯಾಪ್ತ (Saturated)",lo:1},
+    {q:"ಅತಿ ಚಿಕ್ಕ ರಂಧ್ರಗಳ ಸಲಕರಣೆಯಿಂದ ಅಶುದ್ಧತೆ ಬೇರ್ಪಡಿಸುವ ವಿಧಾನ ______.",a:"ಸೋಸುವಿಕೆ (Filtration)",lo:1},
+    {q:"ಅಕ್ಕಿಯಿಂದ ಸಣ್ಣ ಕಲ್ಲುಗಳನ್ನು ______ ವಿಧಾನದಿಂದ ಆರಿಸಲಾಗುತ್ತದೆ.",a:"ಕೈಯಿಂದ ಆರಿಸುವಿಕೆ",lo:1}
+  ],
+  SHORT:[
+    {q:"ತೂರುವಿಕೆ (Winnowing) ಎಂದರೇನು? ಅದನ್ನು ಎಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ?",a:"ಗಾಳಿಯ ಸಹಾಯದಿಂದ ಭಾರವಾದ ಧಾನ್ಯಗಳಿಂದ ಹಗುರವಾದ ಹೊಟ್ಟು ಅಥವಾ ಕಸವನ್ನು ಬೇರ್ಪಡಿಸುವ ವಿಧಾನ; ರೈತರು ಧಾನ್ಯ ಸ್ವಚ್ಛಗೊಳಿಸಲು ಬಳಸುತ್ತಾರೆ.",lo:1,marks:2},
+    {q:"ಬಡಿಯುವಿಕೆ (Threshing) ಎಂದರೇನು? ಇದನ್ನು ಯಾವ ಸಂದರ್ಭದಲ್ಲಿ ಬಳಸುವರು?",a:"ಪೈರು ಅಥವಾ ದಂಡುಗಳಿಂದ ಧಾನ್ಯದ ಕಾಳುಗಳನ್ನು ಬೇರ್ಪಡಿಸಲು ಗಟ್ಟಿ ನೆಲ/ಬಂಡೆಗೆ ಹೊಡೆಯುವ ಅಥವಾ ಯಂತ್ರ ಬಳಸುವ ವಿಧಾನ; ಕೊಯ್ಲಿನ ನಂತರ ಬಳಸುತ್ತಾರೆ.",lo:1,marks:2},
+    {q:"ಬಡಿಯುವಿಕೆ ಮತ್ತು ತೂರುವಿಕೆಯ ನಡುವಿನ ವ್ಯತ್ಯಾಸಗಳನ್ನು ತಿಳಿಸಿ.",a:"ಬಡಿಯುವಿಕೆ ದಂಡುಗಳಿಂದ ಕಾಳು ಬಿಡಿಸುವ ಕ್ರಿಯೆ (ಮೊದಲು ಮಾಡುತ್ತಾರೆ); ತೂರುವಿಕೆ ಗಾಳಿಯಿಂದ ಕಾಳು ಮತ್ತು ಹೊಟ್ಟು ಬೇರ್ಪಡಿಸುವ ಕ್ರಿಯೆ (ನಂತರ ಮಾಡುತ್ತಾರೆ).",lo:1,marks:2},
+    {q:"ದೈನಂದಿನ ಜೀವನದಲ್ಲಿ ಪದಾರ್ಥಗಳನ್ನು ಬೇರ್ಪಡಿಸುವುದು ಏಕೆ ಅಗತ್ಯ? ಎರಡು ಕಾರಣ ಬರೆಯಿರಿ.",a:"1. ಹಾನಿಕಾರಕ/ಅನುಪಯುಕ್ತ ಕಲ್ಲು, ಕಸ ತೆಗೆಯಲು; 2. ಉಪಯುಕ್ತ ಘಟಕಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಪಡೆಯಲು (ಉದಾ: ಬೆಣ್ಣೆ).",lo:1,marks:2},
+    {q:"ಪ್ರಕ್ಷೇಪಣ (Sedimentation) ಮತ್ತು ಬಸಿಯುವುದು (Decantation) ವಿಧಾನಗಳ ವ್ಯತ್ಯಾಸವೇನು?",a:"ಪ್ರಕ್ಷೇಪಣ: ಭಾರವಾದ ಘನ ಕಣ ತಳದಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳುವುದು. ಬಸಿಯುವುದು: ತಳದ ಮಣ್ಣು ಕದಡದಂತೆ ಮೇಲಿನ ಸ್ವಚ್ಛ ನೀರನ್ನು ಇನ್ನೊಂದು ಪಾತ್ರೆಗೆ ಬಗ್ಗಿಸುವುದು.",lo:1,marks:2},
+    {q:"ಆವಿಯಾಗುವಿಕೆ ಎಂದರೇನು? ಇದರ ಒಂದು ಪ್ರಮುಖ ಅನ್ವಯ ತಿಳಿಸಿ.",a:"ದ್ರವವು ಶಾಖದಿಂದ ಅನಿಲ/ಆವಿಯಾಗಿ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ; ಸಮುದ್ರದ ನೀರಿನಿಂದ ಉಪ್ಪು ತಯಾರಿಸಲು ಬಳಸುತ್ತಾರೆ.",lo:1,marks:2}
+  ],
+  SOLVE:[
+    {q:"ಸಮುದ್ರದ ನೀರಿನಿಂದ ಉಪ್ಪನ್ನು ಪಡೆಯುವ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ.",a:"ಆಳವಿಲ್ಲದ ಗುಂಡಿಗಳಲ್ಲಿ ಸಮುದ್ರದ ನೀರನ್ನು ಸಂಗ್ರಹಿಸಿ ಸೂರ್ಯನ ಶಾಖಕ್ಕೆ ನೀರು ಆವಿಯಾಗಲು ಬಿಡುತ್ತಾರೆ; ನೀರು ಆವಿಯಾದ ನಂತರ ಉಳಿಯುವ ಲವಣಗಳನ್ನು ಶುದ್ಧೀಕರಿಸಿ ಉಪ್ಪು ಪಡೆಯುತ್ತಾರೆ.",lo:1,marks:3},
+    {q:"ಬೇಯಿಸುವ ಮುನ್ನ ಬೇಳೆಯಲ್ಲಿರುವ ಹೊಟ್ಟು/ಧೂಳನ್ನು ಹೇಗೆ ಬೇರ್ಪಡಿಸುವಿರಿ?",a:"ಬೇಳೆಗೆ ನೀರು ಹಾಕಿ ತೊಳೆದಾಗ ಹಗುರವಾದ ಹೊಟ್ಟು/ಧೂಳು ಮೇಲೆ ತೇಲುತ್ತದೆ; ಅದನ್ನು ಬಸಿಯುವಿಕೆ ಮೂಲಕ ತೆಗೆದು ತಳದಲ್ಲಿರುವ ಬೇಳೆಯನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸುತ್ತಾರೆ.",lo:1,marks:3},
+    {q:"ಗೋಧಿ ಹಿಟ್ಟಿನಲ್ಲಿ ಮಿಶ್ರಣಗೊಂಡಿರುವ ಸಕ್ಕರೆಯನ್ನು ಬೇರೆ ಮಾಡಲು ಸಾಧ್ಯವೇ? ಹೌದು ಎಂದಾದರೆ ಹೇಗೆ?",a:"ಹೌದು; ಜರಡಿ ಹಿಡಿಯುವ ವಿಧಾನದಿಂದ. ಸೂಕ್ಷ್ಮ ಗೋಧಿ ಹಿಟ್ಟು ಜರಡಿಯ ರಂಧ್ರಗಳಲ್ಲಿ ಹಾದು ಹೋಗುತ್ತದೆ, ದಪ್ಪನೆಯ ಸಕ್ಕರೆ ಕಣಗಳು ಜರಡಿಯ ಮೇಲೆ ಉಳಿಯುತ್ತವೆ.",lo:1,marks:3},
+    {q:"ರೈತರು ಧಾನ್ಯದ ಕಾಳುಗಳನ್ನು ಕಸದಿಂದ ಬೇರ್ಪಡಿಸಲು ಬಳಸುವ ಎರಡು ಮುಖ್ಯ ಹಂತಗಳನ್ನು ವಿವರಿಸಿ.",a:"1. ಒಕ್ಕಣೆ/ಬಡಿಯುವಿಕೆ: ದಂಡುಗಳಿಂದ ಕಾಳುಗಳನ್ನು ಬಿಡಿಸುವುದು; 2. ತೂರುವಿಕೆ: ಎತ್ತರದಿಂದ ಸುರಿದಾಗ ಗಾಳಿಗೆ ಹಗುರ ಹೊಟ್ಟು ದೂರ ಬಿದ್ದು ಭಾರ ಧಾನ್ಯ ಕೆಳಗೆ ಬೀಳುವುದು.",lo:1,marks:3}
+  ],
+  APPLY:[
+    {q:"ಮರಳು ಮತ್ತು ಉಪ್ಪಿನ ಮಿಶ್ರಣದಿಂದ ಮರಳು, ಉಪ್ಪು ಮತ್ತು ನೀರನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಪಡೆಯುವ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ.",a:"ಮಿಶ್ರಣಕ್ಕೆ ನೀರು ಹಾಕಿ ಕಲಕಿ, ಪ್ರಕ್ಷೇಪಣ/ಸೋಸುವಿಕೆಯಿಂದ ಮರಳು ಬೇರ್ಪಡಿಸಿ. ಉಳಿದ ಉಪ್ಪುನೀರನ್ನು ಕೆಟಲ್‌ನಲ್ಲಿ ಕುದಿಸಿ ಆವಿಯನ್ನು ತಂಪು ಗಾಜು/ತಟ್ಟೆಗೆ ತಾಗಿಸಿ ಸಾಂದ್ರೀಕರಣದಿಂದ ಶುದ್ಧ ನೀರು ಪಡೆದು, ಕೊನೆಗೆ ಕೆಟಲ್‌ನಲ್ಲಿ ಉಪ್ಪು ಪಡೆಯಬಹುದು.",lo:1,marks:4},
+    {q:"ಮಣ್ಣು ಮಿಶ್ರಿತ ನೀರಿನಿಂದ ಸ್ವಚ್ಛ ನೀರನ್ನು ಪಡೆಯಲು ಅನುಸರಿಸುವ ಹಂತಗಳನ್ನು ವಿವರಿಸಿ.",a:"1. ನೀರನ್ನು ಕದಲದಂತೆ ಇಟ್ಟು ಪ್ರಕ್ಷೇಪಣದಿಂದ ಮಣ್ಣು ತಳಕ್ಕೆ ಸೇರಿಸಿ; 2. ಬಸಿಯುವಿಕೆಯಿಂದ ಮೇಲಿನ ನೀರನ್ನು ಬೇರೆ ಪಾತ್ರೆಗೆ ಹಾಕಿ; 3. ಬಟ್ಟೆ/ಫಿಲ್ಟರ್ ಪೇಪರ್ ಬಳಸಿ ಸೋಸುವಿಕೆಯಿಂದ ಉಳಿದ ಸೂಕ್ಷ್ಮ ಕಣಗಳನ್ನು ತೆಗೆಯಿರಿ.",lo:1,marks:4},
+    {q:"ಈ ಮಿಶ್ರಣಗಳಿಗೆ ಸೂಕ್ತ ಬೇರ್ಪಡಿಸುವ ವಿಧಾನ ತಿಳಿಸಿ: i) ಉದ್ದು-ಕಡಲೆಹಿಟ್ಟು ii) ನೀರು-ಸೀಮೆಸುಣ್ಣ iii) ಆಲೂಗಡ್ಡೆ-ಮುಸುಕಿನ ಜೋಳ iv) ಮರದ ಹೊಟ್ಟು-ಕಬ್ಬಿಣದ ಪುಡಿ.",a:"i) ಜರಡಿ ಹಿಡಿಯುವಿಕೆ; ii) ಸೋಸುವಿಕೆ; iii) ಕೈಯಿಂದ ಆರಿಸುವಿಕೆ; iv) ಕಾಂತೀಯ ಬೇರ್ಪಡಿಸುವಿಕೆ.",lo:1,marks:4},
+    {q:"ಸೋಸುವಿಕೆ (Filtration) ವಿಧಾನದ ಪ್ರಯೋಗ ಜೋಡಣೆಯ (ಫನಲ್, ಫಿಲ್ಟರ್ ಪೇಪರ್, ತ್ರಿಪಾದ ಸ್ತಂಭ, ಕೋನಿಕಲ್ ಫ್ಲಾಸ್ಕ್) ಕಾರ್ಯ ವಿವರಿಸಿ.",a:"ಫನಲ್‌ನಲ್ಲಿ ಮಡಚಿದ ಫಿಲ್ಟರ್ ಪೇಪರ್ ಇಟ್ಟು ತ್ರಿಪಾದ ಸ್ತಂಭದ ಮೇಲೆ ಇರಿಸಿ, ಕೆಳಗೆ ಕೋನಿಕಲ್ ಫ್ಲಾಸ್ಕ್ ಇಡುತ್ತಾರೆ; ಘನ ಕಣಗಳು ಕಾಗದದಲ್ಲಿ ಉಳಿದು ಶುದ್ಧ ದ್ರವ ಕೆಳಗೆ ಬೀಳುತ್ತದೆ.",lo:1,marks:4}
+  ],
+  HOTS:[
+    {q:"ಒಂದು ಮಿಶ್ರಣದಲ್ಲಿ ಕಬ್ಬಿಣದ ಪುಡಿ, ಮರಳು, ಉಪ್ಪು ಮತ್ತು ಮರದ ತುಂಡುಗಳಿವೆ — ಇವುಗಳನ್ನು ಒಂದೊಂದಾಗಿ ಬೇರ್ಪಡಿಸುವ ಕ್ರಮವನ್ನು ತರ್ಕಬದ್ಧವಾಗಿ ವಿವರಿಸಿ.",a:"1. ನೀರು ಹಾಕಿದಾಗ ಮರದ ತುಂಡು ಮೇಲೆ ತೇಲುತ್ತದೆ (ಬಸಿಯಿರಿ); 2. ಕಾಂತ ಬಳಸಿ ಕಬ್ಬಿಣದ ಪುಡಿ ತೆಗೆಯಿರಿ; 3. ಸೋಸುವಿಕೆಯಿಂದ ಮರಳು ಬೇರ್ಪಡಿಸಿ; 4. ಆವೀಕರಣದಿಂದ ಉಪ್ಪು ಪಡೆಯಿರಿ.",lo:1,marks:5},
+    {q:"ಪರ್ಯಾಪ್ತ ದ್ರಾವಣವನ್ನು ಬಿಸಿ ಮಾಡಿದಾಗ ಏಕೆ ಹೆಚ್ಚು ದ್ರಾವ್ಯ ಕರಗುತ್ತದೆ ಎಂಬುದನ್ನು ಕಣಗಳ ಚಲನೆಯ ಆಧಾರದ ಮೇಲೆ ವಿವರಿಸಿ.",a:"ತಾಪಮಾನ ಹೆಚ್ಚಾದಾಗ ದ್ರಾವಕದ ಕಣಗಳ ಚಲನೆ ವೇಗವಾಗಿ ಕಣಗಳ ನಡುವಿನ ಅಂತರ ಹೆಚ್ಚುತ್ತದೆ; ಇದರಿಂದ ಹೆಚ್ಚುವರಿ ದ್ರಾವ್ಯ ಕಣಗಳಿಗೂ ಸ್ಥಳಾವಕಾಶ ದೊರೆತು ಕರಗುತ್ತವೆ.",lo:1,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 10 ---------- */
+ch10: {
+  code:"ಅಧ್ಯಾಯ 10",
+  name:"ಜೀವಿಗಳು: ಅವುಗಳ ಗುಣಗಳ ಅನ್ವೇಷಣೆ (Living Creatures: Exploring their Characteristics)",
+  los:[8],
+  MCQ:[
+    {q:"ಕೊಳದಲ್ಲಿನ ನೀರಿನ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಅಥವಾ ಸಸ್ಯಗಳಿಗೆ ಅಂಟಿಕೊಂಡಿರುವ ಬಿಳಿ ಜೆಲ್ಲಿ ತರಹದ ಮೊಟ್ಟೆಗಳ ಗುಂಪು ಯಾವುದು?",options:["ಪಾಚಿ","ಸ್ಪಾನ್ (Spawn)","ಪರಾಗ","ಸಮುದ್ರಕಳೆ"],a:"ಸ್ಪಾನ್ (Spawn)",lo:8},
+    {q:"ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆ ತಪ್ಪಾಗಿದೆ?",options:["ಜೀವಂತ ಮತ್ತು ನಿರ್ಜೀವ ವಸ್ತುಗಳೆರಡೂ ಜೀವಕೋಶಗಳಿಂದ ಮಾಡಲ್ಪಟ್ಟಿವೆ","ನಿರ್ಜೀವ ವಸ್ತುಗಳು ವಸ್ತುವಿನಿಂದ ಮಾಡಲ್ಪಟ್ಟಿವೆ","ಜೀವಕೋಶವು ಎಲ್ಲಾ ಜೀವಿಗಳ ರಚನಾತ್ಮಕ ಘಟಕ","ಒಂದೇ ಬಗೆಯ ಜೀವಕೋಶಗಳು ಸೇರಿ ಅಂಗಾಂಶವಾಗುತ್ತವೆ"],a:"ಜೀವಂತ ಮತ್ತು ನಿರ್ಜೀವ ವಸ್ತುಗಳೆರಡೂ ಜೀವಕೋಶಗಳಿಂದ ಮಾಡಲ್ಪಟ್ಟಿವೆ",lo:8},
+    {q:"ಪ್ರಾಣಿಗಳು ಏಕೆ ಚಲಿಸುತ್ತವೆ?",options:["ಆಹಾರ ಹುಡುಕಲು","ಆಶ್ರಯ ಹುಡುಕಲು","ಶತ್ರುಗಳಿಂದ ತಪ್ಪಿಸಿಕೊಳ್ಳಲು","ಮೇಲಿನ ಎಲ್ಲವೂ"],a:"ಮೇಲಿನ ಎಲ್ಲವೂ",lo:8},
+    {q:"ಬೀಜ ಮೊಳಕೆಯೊಡೆಯಲು ಸಸ್ಯಗಳಿಗೆ ಮುಖ್ಯವಾಗಿ ಏನು ಬೇಕು?",options:["ಸೂರ್ಯನ ಬೆಳಕು ಮಾತ್ರ","ನೀರು ಮತ್ತು ಗಾಳಿ","ಮಣ್ಣು ಮತ್ತು ಕಲ್ಲು","ಗೊಬ್ಬರ ಮಾತ್ರ"],a:"ನೀರು ಮತ್ತು ಗಾಳಿ",lo:8},
+    {q:"ಡ್ರಾಸೆರಾದಂತಹ ಸಸ್ಯಗಳು ಕೀಟಗಳನ್ನು ಹೇಗೆ ಸೆರೆಹಿಡಿಯುತ್ತವೆ?",options:["ವಿಸರ್ಜನೆಯಿಂದ","ಚಲನೆಯಿಂದ","ಬೆಳವಣಿಗೆಯಿಂದ","ಉಸಿರಾಟದಿಂದ"],a:"ಚಲನೆಯಿಂದ",lo:8},
+    {q:"ಯಾವ ಪ್ರಕ್ರಿಯೆಯ ಸಮಯದಲ್ಲಿ ಶಕ್ತಿ ಬಿಡುಗಡೆಯಾಗುತ್ತದೆ?",options:["ಜೀರ್ಣಕ್ರಿಯೆ","ವಿಸರ್ಜನೆ","ಬೆಳವಣಿಗೆ","ಉಸಿರಾಟ"],a:"ಉಸಿರಾಟ",lo:8},
+    {q:"ಎಲ್ಲಾ ಜೀವಿಗಳಿಗೆ ಸಾಮಾನ್ಯವಾದ ಲಕ್ಷಣ ಯಾವುದು?",options:["ಬೆಳವಣಿಗೆ","ಸಂತಾನೋತ್ಪತ್ತಿ","ಪ್ರಚೋದನೆಗೆ ಪ್ರತಿಕ್ರಿಯೆ","ಮೇಲಿನ ಎಲ್ಲವೂ"],a:"ಮೇಲಿನ ಎಲ್ಲವೂ",lo:8},
+    {q:"ಬೀಜವನ್ನು ಕತ್ತಲೆಯಾದ ತೇವಾಂಶವುಳ್ಳ ಮಣ್ಣಿನಲ್ಲಿ ಇರಿಸಿದಾಗ ಏನಾಗುತ್ತದೆ?",options:["ಮೊಳಕೆಯೊಡೆದು ಚೆನ್ನಾಗಿ ಬೆಳೆಯುತ್ತದೆ","ಒಣಗುತ್ತದೆ","ಮೊಳಕೆಯೊಡೆಯುತ್ತದೆ ಆದರೆ ಬೆಳಕು ಇಲ್ಲದೆ ಚೆನ್ನಾಗಿ ಬೆಳೆಯುವುದಿಲ್ಲ","ಮೊಳಕೆಯೊಡೆಯುವುದಿಲ್ಲ"],a:"ಮೊಳಕೆಯೊಡೆಯುತ್ತದೆ ಆದರೆ ಬೆಳಕು ಇಲ್ಲದೆ ಚೆನ್ನಾಗಿ ಬೆಳೆಯುವುದಿಲ್ಲ",lo:8},
+    {q:"ಸಸ್ಯಗಳು ಮತ್ತು ಪ್ರಾಣಿಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಸರಿಯಾದ ಹೇಳಿಕೆ:",options:["ಎರಡೂ ಸ್ವಂತ ಆಹಾರ ತಯಾರಿಸುತ್ತವೆ","ಎರಡಕ್ಕೂ ಶಕ್ತಿಗಾಗಿ ಸೂರ್ಯನ ಬೆಳಕು ಬೇಕು","ಎರಡೂ ಶಕ್ತಿ ಪಡೆಯಲು ಉಸಿರಾಡುತ್ತವೆ","ಎರಡೂ ಸ್ಥಳಾಂತರಗೊಳ್ಳುತ್ತವೆ"],a:"ಎರಡೂ ಶಕ್ತಿ ಪಡೆಯಲು ಉಸಿರಾಡುತ್ತವೆ",lo:8},
+    {q:"ಸೊಳ್ಳೆ ಲಾರ್ವಾಗಳು ನೀರಿನಲ್ಲಿ ವಾಸಿಸುವಾಗ ಹೇಗೆ ಉಸಿರಾಡುತ್ತವೆ?",options:["ನೀರಿನ ಮೇಲ್ಮೈಗೆ ಬರುವ ಮೂಲಕ","ಕಿವಿರುಗಳಿಂದ","ಚರ್ಮದಿಂದ","ಶ್ವಾಸಕೋಶದಿಂದ"],a:"ನೀರಿನ ಮೇಲ್ಮೈಗೆ ಬರುವ ಮೂಲಕ",lo:8},
+    {q:"ಕಪ್ಪೆಯ ಜೀವನ ಚಕ್ರದಲ್ಲಿ ಬಾಲ ಮತ್ತು ಕಾಲುಗಳು ಇರುವ ಹಂತ:",options:["ಮೊಟ್ಟೆ","ಮರಿಕಪ್ಪೆ (Froglet)","ಭ್ರೂಣ","ಸ್ಪಾನ್"],a:"ಮರಿಕಪ್ಪೆ (Froglet)",lo:8},
+    {q:"ಹುರುಳಿ ಬೀಜಗಳು ಮೊಳಕೆಯೊಡೆಯಲು ಅಗತ್ಯವಾದ ಅನಿಲ ಯಾವುದು?",options:["ಸಾರಜನಕ","ಆಮ್ಲಜನಕ","ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್","ಹೈಡ್ರೋಜನ್"],a:"ಆಮ್ಲಜನಕ",lo:8}
+  ],
+  FILL:[
+    {q:"ಬೀಜದೊಳಗಿನ ಸಣ್ಣ ______ ಎಳೆಯ ಸಸ್ಯವಾಗಿ ಬೆಳೆಯುತ್ತದೆ.",a:"ಭ್ರೂಣ (Embryo)",lo:8},
+    {q:"______ ಹಂತವು ಬೆಳೆದು ವಯಸ್ಕ ಸೊಳ್ಳೆಯಾಗಿ ರೂಪಾಂತರಗೊಳ್ಳುತ್ತದೆ.",a:"ಪ್ಯೂಪಾ (Pupa)",lo:8},
+    {q:"______ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಸಣ್ಣ ರಂಧ್ರಗಳು ಸಸ್ಯಗಳು ಉಸಿರಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ.",a:"ಪತ್ರರಂಧ್ರಗಳು (Stomata)",lo:8},
+    {q:"ಎಲ್ಲಾ ಜೀವಿಗಳು ______ ಗೆ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತವೆ.",a:"ಪ್ರಚೋದನೆಗಳಿಗೆ (Stimuli)",lo:8},
+    {q:"______ ಪ್ರಕ್ರಿಯೆಯು ಜೀವಿಗಳ ಜಾತಿಯ ನಿರಂತರತೆಯನ್ನು ಕಾಯ್ದುಕೊಳ್ಳುತ್ತದೆ.",a:"ಸಂತಾನೋತ್ಪತ್ತಿ",lo:8},
+    {q:"ಜೀವಿಗಳಿಗೆ ಅವುಗಳ ಬೆಳವಣಿಗೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿಗೆ ______ ಅಗತ್ಯವಿದೆ.",a:"ಆಹಾರ / ಪೋಷಣೆ",lo:8},
+    {q:"ಅಮೀಬಾ ಮತ್ತು ಪ್ಯಾರಾಮೀಸಿಯಂ ______ ಜೀವಿಗಳಾಗಿವೆ.",a:"ಏಕಕೋಶ",lo:8},
+    {q:"ಬೆಳಕಿನ ಕಡೆಗೆ ಸಸ್ಯದ ಬೆಳವಣಿಗೆಯನ್ನು ______ ಎನ್ನುತ್ತಾರೆ.",a:"ಫೋಟೊಟ್ರೋಪಿಸಮ್ (ಪ್ರಕಾಶಾನುವರ್ತನೆ)",lo:8},
+    {q:"ಜೀವಿಯ ರಚನಾತ್ಮಕ ಮತ್ತು ಕಾರ್ಯಾತ್ಮಕ ಮೂಲಘಟಕ ______.",a:"ಜೀವಕೋಶ (Cell)",lo:8},
+    {q:"ದೇಹದಿಂದ ತ್ಯಾಜ್ಯ ಉತ್ಪನ್ನಗಳನ್ನು ಹೊರಹಾಕುವ ಪ್ರಕ್ರಿಯೆಗೆ ______ ಎನ್ನುತ್ತಾರೆ.",a:"ವಿಸರ್ಜನೆ",lo:8}
+  ],
+  SHORT:[
+    {q:"ಜೀವಿಗಳ ಅಗತ್ಯ ಲಕ್ಷಣಗಳು ಯಾವುವು?",a:"ಬೆಳವಣಿಗೆ, ಚಲನೆ, ಉಸಿರಾಟ, ಪೋಷಣೆ, ವಿಸರ್ಜನೆ, ಪ್ರಚೋದನೆಗೆ ಪ್ರತಿಕ್ರಿಯೆ, ಸಂತಾನೋತ್ಪತ್ತಿ ಮತ್ತು ಜೀವಿತಾವಧಿ.",lo:8,marks:2},
+    {q:"ಕಪ್ಪೆಯ ಜೀವನ ಚಕ್ರದ ಹಂತಗಳನ್ನು ತಿಳಿಸಿ.",a:"ಮೊಟ್ಟೆ (ಸ್ಪಾನ್) → ಭ್ರೂಣ → ಬಾಲವಿರುವ ಗೊದಮೊಟ್ಟೆ (ಟ್ಯಾಡ್‌ಪೋಲ್) → ಮರಿಕಪ್ಪೆ → ವಯಸ್ಕ ಕಪ್ಪೆ.",lo:8,marks:2},
+    {q:"ಬೀಜ ಮೊಳಕೆಯೊಡೆಯಲು ನೀರು ಏಕೆ ಅತ್ಯಗತ್ಯ?",a:"ನೀರು ಬೀಜದ ಹೊದಿಕೆಯನ್ನು ಮೃದುಗೊಳಿಸಿ, ಬೀಜದೊಳಗಿನ ಬೆಳವಣಿಗೆಯ ಕ್ರಿಯೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ.",lo:8,marks:2},
+    {q:"ಸಸ್ಯಗಳು ಸೂರ್ಯನ ಬೆಳಕಿಗೆ ಹೇಗೆ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತವೆ?",a:"ಸಸ್ಯಗಳ ಚಿಗುರುಗಳು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಗಾಗಿ ಬೆಳಕಿನ ಕಡೆಗೆ ಬಾಗಿ ಬೆಳೆಯುತ್ತವೆ; ಇದನ್ನು ಫೋಟೊಟ್ರೋಪಿಸಮ್ ಎನ್ನುತ್ತಾರೆ.",lo:8,marks:2},
+    {q:"ಸಂತಾನೋತ್ಪತ್ತಿ ಮತ್ತು ವಿಸರ್ಜನೆ ಎಂದರೇನು?",a:"ಸಂತಾನೋತ್ಪತ್ತಿ: ತಮ್ಮಂತೆಯೇ ಹೊಸ ಜೀವಿ ಉತ್ಪಾದಿಸುವುದು. ವಿಸರ್ಜನೆ: ದೇಹದ ತ್ಯಾಜ್ಯಗಳನ್ನು ಹೊರಹಾಕುವುದು.",lo:8,marks:2},
+    {q:"ಸಸ್ಯಗಳಲ್ಲಿ ಬೇರುಗಳು ಮತ್ತು ಚಿಗುರುಗಳು ಯಾವ ದಿಕ್ಕಿನಲ್ಲಿ ಬೆಳೆಯುತ್ತವೆ?",a:"ಬೇರುಗಳು ನೆಲದೊಳಗೆ ಕೆಳಮುಖವಾಗಿ (ಗುರುತ್ವದ ಕಡೆಗೆ) ಮತ್ತು ಚಿಗುರುಗಳು ಮೇಲ್ಮುಖವಾಗಿ (ಬೆಳಕಿನ ಕಡೆಗೆ) ಬೆಳೆಯುತ್ತವೆ.",lo:8,marks:2}
+  ],
+  SOLVE:[
+    {q:"ಹುರುಳಿ ಗಿಡದ ಜೀವನ ಚಕ್ರವನ್ನು ಹಂತ-ಹಂತವಾಗಿ ವಿವರಿಸಿ.",a:"ಬೀಜ → ನೀರು/ಗಾಳಿ ಪಡೆದು ಮೊಳಕೆಯೊಡೆದು ಬೇರು-ಚಿಗುರು ಬೆಳವಣಿಗೆ → ಎಲೆ, ಹೂ, ಕಾಯಿ/ಹಣ್ಣು → ಬೀಜಗಳಿಂದ ಹೊಸ ಚಕ್ರ ಆರಂಭ.",lo:8,marks:3},
+    {q:"ಕಪ್ಪೆಯ ಜೀವನ ಚಕ್ರವು ಸೊಳ್ಳೆಯ ಜೀವನ ಚಕ್ರಕ್ಕಿಂತ ಹೇಗೆ ಭಿನ್ನವಾಗಿದೆ?",a:"ಕಪ್ಪೆ: ಮೊಟ್ಟೆ → ಗೊದಮೊಟ್ಟೆ → ಮರಿಕಪ್ಪೆ → ವಯಸ್ಕ ಕಪ್ಪೆ (ನೀರಿನಿಂದ ನೆಲಕ್ಕೆ). ಸೊಳ್ಳೆ: ಮೊಟ್ಟೆ → ಲಾರ್ವಾ → ಪ್ಯೂಪಾ → ವಯಸ್ಕ ಸೊಳ್ಳೆ (ಲಾರ್ವಾ/ಪ್ಯೂಪಾ ನೀರಲ್ಲಿ, ವಯಸ್ಕ ಹಾರುತ್ತದೆ).",lo:8,marks:3},
+    {q:"ಗೊದಮೊಟ್ಟೆ ಹಂತದಲ್ಲಿ ಬಾಲವಿರುವುದರಿಂದ ಕಪ್ಪೆಗೆ ಏನು ಪ್ರಯೋಜನ?",a:"ಬಾಲವು ನೀರಿನಲ್ಲಿ ಸುಲಭವಾಗಿ ಈಜಲು, ಸಮತೋಲನ ಕಾಯ್ದುಕೊಳ್ಳಲು, ಆಹಾರ ಹುಡುಕಲು ಮತ್ತು ಪರಭಕ್ಷಕಗಳಿಂದ ತಪ್ಪಿಸಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",lo:8,marks:3},
+    {q:"ಜೀವಿಗಳು ಮತ್ತು ನಿರ್ಜೀವಿಗಳ ನಡುವಿನ ಮೂರು ಮುಖ್ಯ ವ್ಯತ್ಯಾಸಗಳನ್ನು ಬರೆಯಿರಿ.",a:"ಜೀವಿಗಳು ಆಹಾರ, ಉಸಿರಾಟ, ಬೆಳವಣಿಗೆ, ಸಂತಾನೋತ್ಪತ್ತಿ ಮತ್ತು ಜೀವಿತಾವಧಿ ಹೊಂದಿರುತ್ತವೆ; ನಿರ್ಜೀವಿಗಳಿಗೆ ಈ ಜೈವಿಕ ಲಕ್ಷಣಗಳಿಲ್ಲ.",lo:8,marks:3}
+  ],
+  APPLY:[
+    {q:"ಬೀಜ ಮೊಳಕೆಯೊಡೆಯಲು ಬೇಕಾದ ಪರಿಸ್ಥಿತಿಗಳನ್ನು ಅರಿತು ಧಾನ್ಯ ಮತ್ತು ಬೇಳೆಕಾಳುಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಸಂಗ್ರಹಿಸುವ ವಿಧಾನ ತಿಳಿಸಿ.",a:"ಮೊಳಕೆಯೊಡೆಯಲು ತೇವಾಂಶ/ನೀರು ಬೇಕಾಗುವುದರಿಂದ ಧಾನ್ಯಗಳನ್ನು ಚೆನ್ನಾಗಿ ಒಣಗಿಸಿ, ತೇವಾಂಶವಿಲ್ಲದ ಗಾಳಿಯಾಡದ ಡಬ್ಬಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಬೇಕು.",lo:8,marks:4},
+    {q:"ಹೂಕುಂಡವನ್ನು ವಾಲಿಸಿ/ಅಡ್ಡವಾಗಿ ಇಟ್ಟಾಗಲೂ ಚಿಗುರು ಮೇಲ್ಮುಖವಾಗಿ ಮತ್ತು ಬೇರು ಕೆಳಮುಖವಾಗಿ ಏಕೆ ಬೆಳೆಯುತ್ತವೆ?",a:"ಚಿಗುರು ಬೆಳಕಿನ ಕಡೆಗೆ (ಫೋಟೊಟ್ರೋಪಿಸಮ್) ಮತ್ತು ಬೇರು ಗುರುತ್ವದ ಕಡೆಗೆ (ಗ್ರಾವಿಟ್ರೋಪಿಸಮ್) ಬೆಳೆಯುವ ನೈಸರ್ಗಿಕ ಪ್ರತಿಕ್ರಿಯೆಯಿಂದಾಗಿ ಹೀಗಾಗುತ್ತದೆ.",lo:8,marks:4},
+    {q:"ಬೀಜ ಮೊಳಕೆಯೊಡೆಯುವಿಕೆಯ ಮೇಲೆ ತಾಪಮಾನದ ಪರಿಣಾಮ ಪರೀಕ್ಷಿಸಲು ಸರಳ ಪ್ರಯೋಗ ವಿನ್ಯಾಸಗೊಳಿಸಿ.",a:"ಸಮಾನ ಮಣ್ಣು/ಬೀಜವಿರುವ ಮಡಕೆಗಳನ್ನು ತಂಪು/ನೆರಳು, ಕೋಣೆಯ ಉಷ್ಣತೆ ಮತ್ತು ಬೆಚ್ಚಗಿನ ಸ್ಥಳಗಳಲ್ಲಿಟ್ಟು ಸಮಾನ ನೀರು ಹಾಕಿ 2 ವಾರ ಮೊಳಕೆಯೊಡೆಯುವ ದರ ಹೋಲಿಸಿ ತೀರ್ಮಾನಿಸಿ.",lo:8,marks:4},
+    {q:"ಕಪ್ಪೆಯ ಜೀವನ ಚಕ್ರವು ನೀರು ಮತ್ತು ನೆಲದ ಪರಿಸರಕ್ಕೆ ಹೊಂದಿಕೊಳ್ಳಲು ಹೇಗೆ ನೆರವಾಗುತ್ತದೆ?",a:"ಆರಂಭಿಕ ಜಲಚರ ಗೊದಮೊಟ್ಟೆ ನೀರಲ್ಲಿ ಬದುಕಿ, ವಯಸ್ಕ ಕಪ್ಪೆಯಾಗಿ ನೆಲ-ನೀರು ಎರಡರಲ್ಲೂ ಸಂಪನ್ಮೂಲ ಬಳಸಿ ಬದುಕಲು ರೂಪಾಂತರಗೊಳ್ಳುತ್ತದೆ.",lo:8,marks:4}
+  ],
+  HOTS:[
+    {q:"ಸಸ್ಯಗಳು ಮತ್ತು ಪ್ರಾಣಿಗಳ ಬೆಳವಣಿಗೆ, ಚಲನೆ, ಪೋಷಣೆ ಮತ್ತು ಉಸಿರಾಟದ ವಿಧಾನಗಳನ್ನು ತುಲನಾತ್ಮಕವಾಗಿ ವಿಶ್ಲೇಷಿಸಿ.",a:"ಸಸ್ಯಗಳು ಸ್ವಂತ ಆಹಾರ ತಯಾರಿಸಿ ಪತ್ರರಂಧ್ರದಿಂದ ಉಸಿರಾಡಿ ಸ್ಥಿರವಾಗಿದ್ದು ಬೆಳಕು/ಗುರುತ್ವಕ್ಕೆ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತವೆ; ಪ್ರಾಣಿಗಳು ಇತರ ಆಹಾರ ಅವಲಂಬಿಸಿ ಶ್ವಾಸಕೋಶ/ಕಿವಿರು/ಚರ್ಮದಿಂದ ಉಸಿರಾಡಿ ಚಲಿಸುತ್ತವೆ.",lo:8,marks:5},
+    {q:"ಒಂದು ಪರಿಸರದಲ್ಲಿ ನೀರು ನಿಂತು ಸೊಳ್ಳೆಗಳು ಹೆಚ್ಚಾದರೆ ಅವುಗಳ ಜೀವನ ಚಕ್ರದ ಯಾವ ಹಂತವನ್ನು ನಿಯಂತ್ರಿಸುವುದರಿಂದ ಸೊಳ್ಳೆ ಸಂಖ್ಯೆ ಕಡಿಮೆ ಮಾಡಬಹುದು?",a:"ಮೊಟ್ಟೆ, ಲಾರ್ವಾ ಮತ್ತು ಪ್ಯೂಪಾ ಹಂತಗಳು ನೀರಿನಲ್ಲಿರುವುದರಿಂದ ನಿಂತ ನೀರನ್ನು ತೆರವುಗೊಳಿಸುವುದರಿಂದ ಲಾರ್ವಾಗಳು ವಯಸ್ಕ ಸೊಳ್ಳೆಯಾಗುವುದನ್ನು ತಡೆಯಬಹುದು.",lo:8,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 11 ---------- */
+ch11: {
+  code:"ಅಧ್ಯಾಯ 11",
+  name:"ನಿಸರ್ಗದ ಸಂಪತ್ತು (Nature's Treasures)",
+  los:[13],
+  MCQ:[
+    {q:"ಗಾಳಿಯಲ್ಲಿರುವ ಅತಿ ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದ ಅನಿಲದ ಹೆಸರು:",options:["ಆಕ್ಸಿಜನ್","ನೈಟ್ರೋಜನ್","ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್","ಆರ್ಗಾನ್"],a:"ನೈಟ್ರೋಜನ್",lo:13},
+    {q:"ಜೀವಿಗಳು ಉಸಿರಾಡುವಾಗ ಒಳತೆಗೆದುಕೊಳ್ಳುವ ಅನಿಲ ಯಾವುದು?",options:["ಆಕ್ಸಿಜನ್","ಆರ್ಗನ್","ನೈಟ್ರೋಜನ್","ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್"],a:"ಆಕ್ಸಿಜನ್",lo:13},
+    {q:"ಗಾಳಿಯಂತ್ರದ (Windmill) ಉಪಯೋಗ/ಗಳು ಯಾವುವು?",options:["ಹಿಟ್ಟಿನ ಗಿರಣಿ ನಡೆಸಲು","ಬಾವಿಯಿಂದ ನೀರು ಮೇಲೆತ್ತಲು","ವಿದ್ಯುತ್ ಉತ್ಪಾದಿಸಲು","ಮೇಲಿನ ಎಲ್ಲವೂ"],a:"ಮೇಲಿನ ಎಲ್ಲವೂ",lo:13},
+    {q:"ಕಟ್ಟಡಗಳ ಮೇಲೆ ಬೀಳುವ ಮಳೆ ನೀರನ್ನು ಭವಿಷ್ಯದ ಬಳಕೆಗಾಗಿ ಸಂಗ್ರಹಿಸುವುದನ್ನು ಹೀಗೆನ್ನುವರು:",options:["ಮಳೆ ನೀರು ಕೊಯ್ಲು","ನೀರು ಶುದ್ಧೀಕರಣ","ನೀರಾವರಿ","ಆವೀಕರಣ"],a:"ಮಳೆ ನೀರು ಕೊಯ್ಲು",lo:13},
+    {q:"ಭೂಮಿಯ ಮೇಲೆ ಬೆಳಕು ಮತ್ತು ಶಾಖ ನೀಡುವ ಪ್ರಮುಖ ಮೂಲ:",options:["ವಿದ್ಯುತ್ ಬಲ್ಬ್","ಸೂರ್ಯ","ಚಂದ್ರ","ನಕ್ಷತ್ರ"],a:"ಸೂರ್ಯ",lo:13},
+    {q:"ನವೀಕರಿಸಬಹುದಾದ ಸಂಪನ್ಮೂಲಗಳಿಗೆ ಉದಾಹರಣೆ:",options:["ಅಡುಗೆ ಅನಿಲ (LPG)","ಪೆಟ್ರೋಲ್","ಅರಣ್ಯಗಳು / ಸೌರಶಕ್ತಿ","ಕಲ್ಲಿದ್ದಲು"],a:"ಅರಣ್ಯಗಳು / ಸೌರಶಕ್ತಿ",lo:13},
+    {q:"ಸೂರ್ಯ, ನೀರು ಮತ್ತು ಜೀವಿಗಳ ಕ್ರಿಯೆಯಿಂದ ದೀರ್ಘಾವಧಿಯಲ್ಲಿ ಬಂಡೆಗಳು ವಿಘಟನೆ ಹೊಂದಿ ಉಂಟಾಗುವ ಸಂಪನ್ಮೂಲ:",options:["ಪಳೆಯುಳಿಕೆ ಇಂಧನ","ಸಿಹಿ ನೀರು","ಖನಿಜ","ಮಣ್ಣು"],a:"ಮಣ್ಣು",lo:13},
+    {q:"ಮಳೆ ಪ್ರಮಾಣ ಕಡಿಮೆಯಾಗಲು ಪ್ರಮುಖ ಕಾರಣ:",options:["ಸೂರ್ಯನ ಶಾಖ","ಅರಣ್ಯ ನಾಶ","ಅಂತರ್ಜಲ ಹೆಚ್ಚಳ","ಜಲಮಾಲಿನ್ಯ"],a:"ಅರಣ್ಯ ನಾಶ",lo:13},
+    {q:"ಸೋಲಾರ್ ದೀಪಗಳು ಕಾರ್ಯನಿರ್ವಹಿಸಲು ಬಳಸುವ ಶಕ್ತಿ:",options:["ಸೌರಶಕ್ತಿ","ಗಾಳಿ ಶಕ್ತಿ","ಪರಮಾಣು ಶಕ್ತಿ","ಶಾಖ ಶಕ್ತಿ"],a:"ಸೌರಶಕ್ತಿ",lo:13},
+    {q:"ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸಿಹಿ ನೀರಿನ ಆಕರವಾಗಿಲ್ಲ?",options:["ನದಿ","ಸರೋವರ","ಸಮುದ್ರ","ಬಾವಿ"],a:"ಸಮುದ್ರ",lo:13},
+    {q:"ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲವಲ್ಲ?",options:["ಮನೆ","ಮಣ್ಣು","ಸಸ್ಯಗಳು","ಕಾಡುಗಳು"],a:"ಮನೆ",lo:13},
+    {q:"'ಕಪ್ಪು ಚಿನ್ನ' ಎಂದು ಕರೆಯಲ್ಪಡುವ ಸಂಪನ್ಮೂಲ ಯಾವುದು?",options:["ಕಪ್ಪು ಮಣ್ಣು","ಕಬ್ಬಿಣ","ಪೆಟ್ರೋಲಿಯಂ","ಕಲ್ಲಿದ್ದಲು"],a:"ಪೆಟ್ರೋಲಿಯಂ",lo:13}
+  ],
+  FILL:[
+    {q:"ಸಮಂಜಸ ಅವಧಿಯಲ್ಲಿ ಮರುಪೂರಣಗೊಳ್ಳುವ ಸಂಪನ್ಮೂಲಗಳನ್ನು ______ ಸಂಪನ್ಮೂಲಗಳು ಎನ್ನುವರು.",a:"ನವೀಕರಿಸಬಹುದಾದ",lo:13},
+    {q:"ಹಿಂದಿನ ಕಾಲದಲ್ಲಿ ದೇವಸ್ಥಾನ/ಆವರಣಗಳಲ್ಲಿ ಮೆಟ್ಟಿಲು ಬಾವಿ ನಿರ್ಮಿಸುವ ಉದ್ದೇಶ ______ ಸಂಗ್ರಹಿಸುವುದಾಗಿತ್ತು.",a:"ಮಳೆ ನೀರನ್ನು",lo:13},
+    {q:"ವಿಷಕಾರಕ ಅನಿಲಗಳು ಗಾಳಿಯಲ್ಲಿ ಸೇರುವುದನ್ನು ______ ಎನ್ನುತ್ತೇವೆ.",a:"ವಾಯುಮಾಲಿನ್ಯ",lo:13},
+    {q:"ಸಸ್ಯಗಳು ______ ಶಕ್ತಿಯನ್ನು ಬಳಸಿ ಆಹಾರ ತಯಾರಿಸಿಕೊಳ್ಳುತ್ತವೆ.",a:"ಸೂರ್ಯನ",lo:13},
+    {q:"ವೈವಿಧ್ಯಮಯ ಸಸ್ಯಗಳು ದಟ್ಟವಾಗಿ ಬೆಳೆದಿರುವ ವಿಶಾಲ ಪ್ರದೇಶವನ್ನು ______ ಎನ್ನುವರು.",a:"ಅರಣ್ಯ",lo:13},
+    {q:"ಗಾಳಿಯ ವೇಗದಿಂದ ವಿದ್ಯುತ್ ಉತ್ಪಾದಿಸುವ ಯಂತ್ರ ______.",a:"ಪವನಯಂತ್ರ (Wind Turbine)",lo:13},
+    {q:"ಭೂಮಿಯ ಅತ್ಯಂತ ಅಮೂಲ್ಯ ದ್ರವ ಸಂಪನ್ಮೂಲ ______.",a:"ನೀರು",lo:13},
+    {q:"ಮಣ್ಣಿನ ಸವೆತ ತಡೆಯಲು ಅತ್ಯಂತ ಸೂಕ್ತ ಮಾರ್ಗ ______.",a:"ಹೆಚ್ಚು ಮರಗಳನ್ನು ನೆಡುವುದು",lo:13},
+    {q:"ನದಿ, ಸರೋವರ, ಬಾವಿ ಮತ್ತು ಹಿಮ ______ ನೀರಿನ ಮೂಲಗಳಾಗಿವೆ.",a:"ಸಿಹಿ",lo:13},
+    {q:"ಕಲ್ಲಿದ್ದಲು ಮತ್ತು ಪೆಟ್ರೋಲಿಯಂ ______ ಸಂಪನ್ಮೂಲಗಳಾಗಿವೆ.",a:"ನವೀಕರಿಸಲಾಗದ",lo:13}
+  ],
+  SHORT:[
+    {q:"ಪಳೆಯುಳಿಕೆ ಇಂಧನವನ್ನು ಸಂರಕ್ಷಿಸುವ ಎರಡು ವಿಧಾನಗಳನ್ನು ತಿಳಿಸಿ.",a:"1. ಸಾರ್ವಜನಿಕ ವಾಹನಗಳ ಬಳಕೆ ಹೆಚ್ಚಿಸುವುದು; 2. ಕಡಿಮೆ ದೂರಕ್ಕೆ ನಡೆದುಕೊಂಡು/ಸೈಕಲ್‌ನಲ್ಲಿ ಹೋಗುವುದು.",lo:13,marks:2},
+    {q:"ನವೀಕರಿಸಬಹುದಾದ ಸಂಪನ್ಮೂಲಗಳಿಗೆ ಎರಡು ಉದಾಹರಣೆ ಕೊಡಿ.",a:"ಸೌರಶಕ್ತಿ, ಗಾಳಿ, ನೀರು ಮತ್ತು ಅರಣ್ಯಗಳು.",lo:13,marks:2},
+    {q:"ವಾಯುಮಾಲಿನ್ಯವನ್ನು ಕಡಿಮೆ ಮಾಡುವ ಒಂದು ಕ್ರಮ ತಿಳಿಸಿ.",a:"ವಾಹನಗಳಲ್ಲಿ ಪೆಟ್ರೋಲ್/ಡೀಸೆಲ್ ಬದಲು CNG ಅಥವಾ ವಿದ್ಯುತ್ ಬಳಕೆ (ಅಥವಾ LPG/ಸೌರಶಕ್ತಿ ಬಳಕೆ).",lo:13,marks:2},
+    {q:"ಸಿಹಿ ನೀರಿನ ಮೂಲಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡಿ.",a:"ನದಿ, ಸರೋವರ, ಬಾವಿ, ಹಿಮ ಮತ್ತು ಮಂಜುಗಡ್ಡೆ.",lo:13,marks:2},
+    {q:"ಸೌರಶಕ್ತಿಯನ್ನು ಬಳಸಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಎರಡು ಉಪಕರಣ ತಿಳಿಸಿ.",a:"ಸೋಲಾರ್ ದೀಪಗಳು, ಸೋಲಾರ್ ವಾಟರ್ ಹೀಟರ್ ಮತ್ತು ಸೋಲಾರ್ ಕುಕ್ಕರ್.",lo:13,marks:2},
+    {q:"ಪಳೆಯುಳಿಕೆ ಇಂಧನಗಳೆಂದರೇನು? ಉದಾಹರಣೆ ಕೊಡಿ.",a:"ಲಕ್ಷಾಂತರ ವರ್ಷಗಳ ಹಿಂದೆ ಭೂಮಿಯೊಳಗೆ ಹುದುಗಿದ ಜೀವಿಗಳ ಅವಶೇಷಗಳಿಂದ ರೂಪುಗೊಂಡ ಇಂಧನಗಳು; ಉದಾ: ಕಲ್ಲಿದ್ದಲು, ಪೆಟ್ರೋಲಿಯಂ, ನೈಸರ್ಗಿಕ ಅನಿಲ.",lo:13,marks:2}
+  ],
+  SOLVE:[
+    {q:"ಅರಣ್ಯಗಳಿಂದ ಆಗುವ ಮೂರು ಉಪಯೋಗಗಳು ಮತ್ತು ಅರಣ್ಯನಾಶದ ಪರಿಣಾಮಗಳನ್ನು ಬರೆಯಿರಿ.",a:"ಅರಣ್ಯದಿಂದ ಆಹಾರ, ಆಶ್ರಯ, ಆಕ್ಸಿಜನ್, ಮಳೆ, ಮರಮುಟ್ಟು ಸಿಗುತ್ತದೆ. ಅರಣ್ಯನಾಶದಿಂದ ಜೀವವೈವಿಧ್ಯ ನಾಶ, ಮಳೆ ಕೊರತೆ ಮತ್ತು ಜಾಗತಿಕ ತಾಪಮಾನ ಏರಿಕೆಯಾಗುತ್ತದೆ.",lo:13,marks:3},
+    {q:"ನವೀಕರಿಸಬಹುದಾದ ಮತ್ತು ನವೀಕರಿಸಲಾಗದ ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲಗಳ ವ್ಯತ್ಯಾಸ ತಿಳಿಸಿ.",a:"ನವೀಕರಿಸಬಹುದಾದವು ಶೀಘ್ರ ಮರುಪೂರಣವಾಗುತ್ತವೆ/ಖಾಲಿಯಾಗುವುದಿಲ್ಲ (ಗಾಳಿ, ಸೂರ್ಯ, ನೀರು); ನವೀಕರಿಸಲಾಗದವು ಮಿತವಾಗಿದ್ದು ಬಳಸಿದಂತೆ ಖಾಲಿಯಾಗುತ್ತವೆ (ಕಲ್ಲಿದ್ದಲು, ಪೆಟ್ರೋಲಿಯಂ).",lo:13,marks:3},
+    {q:"ಮಣ್ಣಿನ ಫಲವತ್ತತೆ ಹೆಚ್ಚಾಗಲು ಅನುಸರಿಸಬಹುದಾದ ಮೂರು ಕ್ರಮಗಳನ್ನು ಬರೆಯಿರಿ.",a:"1. ಸಾವಯವ ಗೊಬ್ಬರ ಬಳಕೆ; 2. ರಾಸಾಯನಿಕ ಗೊಬ್ಬರ/ಕೀಟನಾಶಕ ಮಿತ ಬಳಕೆ; 3. ವೈಜ್ಞಾನಿಕ ಉಳುಮೆ ಮತ್ತು ಮಣ್ಣಿನ ಸವೆತ ತಡೆ.",lo:13,marks:3},
+    {q:"ಪರ್ಯಾಯ ಇಂಧನ ಮೂಲಗಳೆಂದರೇನು? ಉದಾಹರಣೆ ಸಹಿತ ವಿವರಿಸಿ.",a:"ಕಲ್ಲಿದ್ದಲು/ಪೆಟ್ರೋಲಿಯಂ ಬದಲಾಗಿ ಮಾಲಿನ್ಯ ಕಡಿಮೆ ಇರುವ ಮತ್ತು ಮುಗಿಯದ ಶಕ್ತಿ ಮೂಲಗಳು; ಉದಾ: ಸೌರಶಕ್ತಿ, ಪವನಶಕ್ತಿ, ಜೈವಿಕ ಅನಿಲ.",lo:13,marks:3}
+  ],
+  APPLY:[
+    {q:"ಮಳೆ ನೀರು ಕೊಯ್ಲು (Rainwater Harvesting) ಎಂದರೇನು? ಅದರ ಉಪಯೋಗವೇನು?",a:"ಛಾವಣಿ ಅಥವಾ ತೆರೆದ ಜಾಗದಲ್ಲಿ ಬೀಳುವ ಮಳೆ ನೀರನ್ನು ವ್ಯರ್ಥವಾಗದಂತೆ ತೊಟ್ಟಿಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸುವುದು. ಇದು ಅಂತರ್ಜಲ ಮಟ್ಟ ಹೆಚ್ಚಿಸಿ ಬೇಸಿಗೆಯ ನೀರಿನ ಕೊರತೆ ನೀಗಿಸುತ್ತದೆ.",lo:13,marks:4},
+    {q:"ಭೂಮಿಯ ಮೇಲಿನ ನೀರು ಕಲುಷಿತಗೊಳ್ಳಲು ಪ್ರಮುಖ ಕಾರಣಗಳು ಮತ್ತು ನೀರು ಸಂರಕ್ಷಣೆಯ ಕ್ರಮಗಳನ್ನು ಬರೆಯಿರಿ.",a:"ಒಳಚರಂಡಿ ನೀರು, ಕೈಗಾರಿಕಾ ತ್ಯಾಜ್ಯ ಮತ್ತು ಜಾನುವಾರು/ವಾಹನ ತೊಳೆಯುವುದರಿಂದ ನೀರು ಕಲುಷಿತವಾಗುತ್ತದೆ; ತ್ಯಾಜ್ಯ ಸಂಸ್ಕರಣೆ ಮತ್ತು ಮಿತ ಬಳಕೆಯಿಂದ ಸಂರಕ್ಷಿಸಬಹುದು.",lo:13,marks:4},
+    {q:"ವನ್ಯಜೀವಿಗಳ ಸಂರಕ್ಷಣೆ ಅತ್ಯಗತ್ಯ ಏಕೆ? ಅವುಗಳನ್ನು ರಕ್ಷಿಸಲು ಸ್ಥಾಪಿಸಲಾದ ಪ್ರದೇಶಗಳನ್ನು ಏನೆನ್ನುತ್ತಾರೆ?",a:"ಪರಿಸರದ ಜೀವವೈವಿಧ್ಯ ಮತ್ತು ಆಹಾರ ಸರಪಳಿಯ ಸಮತೋಲನ ಕಾಪಾಡಲು ವನ್ಯಜೀವಿ ರಕ್ಷಣೆ ಅಗತ್ಯ; ಇವುಗಳನ್ನು ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನಗಳು ಮತ್ತು ವನ್ಯಜೀವಿ ಧಾಮಗಳಲ್ಲಿ ಸಂರಕ್ಷಿಸಲಾಗುತ್ತದೆ.",lo:13,marks:4},
+    {q:"ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲಗಳು ಮಾನವ ಮತ್ತು ಇತರ ಜೀವಿಗಳಿಗೆ ಏಕೆ ಅವಶ್ಯಕ? ವಿವರಿಸಿ.",a:"ಸಸ್ಯಗಳು ಆಹಾರ ತಯಾರಿಸಲು ಗಾಳಿ, ನೀರು, ಸೂರ್ಯ, ಮಣ್ಣು ಬೇಕು; ಜೀವಿಗಳ ಉಸಿರಾಟ, ಕುಡಿಯುವ ನೀರು, ಕೃಷಿ, ವಸತಿ ಮತ್ತು ಇಂಧನಕ್ಕೆ ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲಗಳು ಆಧಾರ.",lo:13,marks:4}
+  ],
+  HOTS:[
+    {q:"ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲಗಳ ಅತಿಯಾದ ಬಳಕೆ ಮತ್ತು ಅರಣ್ಯನಾಶವು ಜಲಚಕ್ರ, ಮಣ್ಣು ಮತ್ತು ಹವಾಮಾನದ ಮೇಲೆ ಹೇಗೆ ಸರಣಿ ಪರಿಣಾಮ ಬೀರುತ್ತದೆ?",a:"ಮರ ಕಡಿದರೆ ಮಳೆ ಕಡಿಮೆಯಾಗಿ ಅಂತರ್ಜಲ ಇಳಿಯುತ್ತದೆ, ಮಣ್ಣಿನ ಸವೆತ ಹೆಚ್ಚಾಗಿ ಫಲವತ್ತತೆ ಕಡಿಮೆಯಾಗುತ್ತದೆ ಮತ್ತು ವಾತಾವರಣದಲ್ಲಿ CO₂ ಹೆಚ್ಚಿ ತಾಪಮಾನ ಏರಿಕೆಯಾಗುತ್ತದೆ.",lo:13,marks:5},
+    {q:"ಸೌರಶಕ್ತಿ ಮತ್ತು ಪವನಶಕ್ತಿಯಂತಹ ನವೀಕರಿಸಬಹುದಾದ ಶಕ್ತಿಗಳನ್ನು ನಮ್ಮ ಶಾಲೆ ಮತ್ತು ಮನೆಯಲ್ಲಿ ಹೆಚ್ಚೆಚ್ಚು ಅಳವಡಿಸಿಕೊಳ್ಳುವ ಯೋಜನೆ ರೂಪಿಸಿ.",a:"ಸೋಲಾರ್ ದೀಪ/ವಾಟರ್ ಹೀಟರ್ ಬಳಕೆ, ಮಳೆ ನೀರು ಕೊಯ್ಲು ತೊಟ್ಟಿ ನಿರ್ಮಾಣ, ಗಿಡ ನೆಡುವುದು ಮತ್ತು ಪಳೆಯುಳಿಕೆ ಇಂಧನದ ಮಿತ ಬಳಕೆಯ ಮೂಲಕ ಸುಸ್ಥಿರ ಅಭಿವೃದ್ಧಿ ಸಾಧಿಸಬಹುದು.",lo:13,marks:5}
+  ]
+},
+
+/* ---------- CHAPTER 12 ---------- */
+ch12: {
+  code:"ಅಧ್ಯಾಯ 12",
+  name:"ಭೂಮಿಯಿಂದ ಆಚೆ (Beyond Earth)",
+  los:[6],
+  MCQ:[
+    {q:"ಧ್ರುವ ನಕ್ಷತ್ರ (ಪೊಲಾರಿಸ್) ಗೆ ಸಂಬಂಧಿಸಿದ ಸರಿಯಾದ ಹೇಳಿಕೆ ಯಾವುದು?",options:["ಉತ್ತರ ದಿಕ್ಕಿನಲ್ಲಿ ಸ್ಥಿರವಾಗಿರುವಂತೆ ಕಾಣುತ್ತದೆ","ಉತ್ತರಾರ್ಧಗೋಳದಲ್ಲಿ ಉತ್ತರ ದಿಕ್ಕು ಗುರುತಿಸಲು ಸಹಾಯಕ","ಲಿಟಲ್ ಡಿಪ್ಪರ್ ನಕ್ಷತ್ರಪುಂಜದಲ್ಲಿದೆ","ಮೇಲಿನ ಎಲ್ಲವು"],a:"ಮೇಲಿನ ಎಲ್ಲವು",lo:6},
+    {q:"ರಾತ್ರಿ ಆಕಾಶ ವೀಕ್ಷಣೆಗೆ ಅನಪೇಕ್ಷಣೀಯ ಅಂಶಗಳು ಯಾವುವು?",options:["ಬೆಳಕಿನ ಮಾಲಿನ್ಯ","ಹೊಗೆ ಮತ್ತು ಧೂಳು","ಎತ್ತರದ ಕಟ್ಟಡ/ಮರಗಳು","ಮೇಲಿನ ಎಲ್ಲವು"],a:"ಮೇಲಿನ ಎಲ್ಲವು",lo:6},
+    {q:"ಬರಿಗಣ್ಣಿಗೆ ಗೋಚರಿಸುವ ಗ್ರಹಗಳ ಗುಂಪು ಯಾವುದು?",options:["ಬುಧ, ಶುಕ್ರ, ಮಂಗಳ, ಗುರು, ಶನಿ","ಗುರು, ಶನಿ, ಯುರೇನಸ್, ಭೂಮಿ, ನೆಪ್ಯೂನ್","ಬುಧ, ಶುಕ್ರ, ಭೂಮಿ, ಮಂಗಳ, ಗುರು","ಯುರೇನಸ್, ನೆಪ್ಯೂನ್, ಸೂರ್ಯ, ಚಂದ್ರ"],a:"ಬುಧ, ಶುಕ್ರ, ಭೂಮಿ, ಮಂಗಳ, ಗುರು",lo:6},
+    {q:"ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ನಮ್ಮ ಸೌರವ್ಯೂಹದ ಸದಸ್ಯ ಅಲ್ಲ?",options:["ಸಿರಿಯಸ್ (ನಕ್ಷತ್ರ)","ಧೂಮಕೇತುಗಳು","ಕ್ಷುದ್ರಗ್ರಹಗಳು","ನೆಪ್ಯೂನ್"],a:"ಸಿರಿಯಸ್ (ನಕ್ಷತ್ರ)",lo:6},
+    {q:"ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಸೂರ್ಯನ ಗ್ರಹವಲ್ಲ?",options:["ಗುರು","ಪ್ಲುಟೋ (ಕುಬ್ಬ ಗ್ರಹ)","ನೆಪ್ಯೂನ್","ಮಂಗಳ"],a:"ಪ್ಲುಟೋ (ಕುಬ್ಬ ಗ್ರಹ)",lo:6},
+    {q:"ಸೌರವ್ಯೂಹದ ಕೇಂದ್ರದಲ್ಲಿರುವ ನಕ್ಷತ್ರ ಯಾವುದು?",options:["ಭೂಮಿ","ಚಂದ್ರ","ಸೂರ್ಯ","ಮಂಗಳ"],a:"ಸೂರ್ಯ",lo:6},
+    {q:"ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು 'ಕೆಂಪು ಗ್ರಹ' ಎಂದು ಕರೆಯಲ್ಪಡುತ್ತದೆ?",options:["ಬುಧ","ಶುಕ್ರ","ಮಂಗಳ","ಗುರು"],a:"ಮಂಗಳ",lo:6},
+    {q:"ಸೌರವ್ಯೂಹದ ಅತಿ ದೊಡ್ಡ ಗ್ರಹ ಯಾವುದು?",options:["ಭೂಮಿ","ಗುರು","ಶನಿ","ನೆಪ್ಯೂನ್"],a:"ಗುರು",lo:6},
+    {q:"ಭಾರತದ ಮೊದಲ ಕೃತಕ ಉಪಗ್ರಹ ಯಾವುದು?",options:["ಆರ್ಯಭಟ","ಭಾಸ್ಕರ","INSAT","ಚಂದ್ರಯಾನ-1"],a:"ಆರ್ಯಭಟ",lo:6},
+    {q:"ಬಾಹ್ಯಾಕಾಶಕ್ಕೆ ಪ್ರಯಾಣಿಸಿದ ಮೊದಲ ಮಾನವ ಯಾರು?",options:["ನೀಲ್ ಆರ್ಮ್‌ಸ್ಟ್ರಾಂಗ್","ಯೂರಿ ಗಗಾರಿನ್","ರಾಕೇಶ್ ಶರ್ಮಾ","ಕಲ್ಪನಾ ಚಾವ್ಲಾ"],a:"ಯೂರಿ ಗಗಾರಿನ್",lo:6},
+    {q:"ಚಂದ್ರನ ಮೇಲೆ ಕಾಲಿಟ್ಟ ಮೊದಲ ಮಾನವ ಯಾರು?",options:["ನೀಲ್ ಆರ್ಮ್‌ಸ್ಟ್ರಾಂಗ್","ಯೂರಿ ಗಗಾರಿನ್","ಬಜ್ ಆಲ್ಡ್ರಿನ್","ರಾಕೇಶ್ ಶರ್ಮಾ"],a:"ನೀಲ್ ಆರ್ಮ್‌ಸ್ಟ್ರಾಂಗ್",lo:6},
+    {q:"ರಾತ್ರಿ ಆಕಾಶದಲ್ಲಿ ಅತ್ಯಂತ ಪ್ರಕಾಶಮಾನವಾದ ನಕ್ಷತ್ರ ಯಾವುದು?",options:["ಸಿರಿಯಸ್ (ಲುಬ್ಧಕ)","ಧ್ರುವ ನಕ್ಷತ್ರ","ಸೂರ್ಯ","ಆಲ್ಡೆಬರನ್"],a:"ಸಿರಿಯಸ್ (ಲುಬ್ಧಕ)",lo:6}
+  ],
+  FILL:[
+    {q:"ಕೃತಿಕ (ಪ್ಲಿಯಡೇಸ್) ಒಂದು ನಕ್ಷತ್ರ ______ ಆಗಿದ್ದು, ಇದು ______ ನಕ್ಷತ್ರಪುಂಜದಲ್ಲಿ ಕಂಡುಬರುತ್ತದೆ.",a:"ಗುಚ್ಛ, ವೃಷಭ",lo:6},
+    {q:"ಆಕಾಶದಲ್ಲಿ ನಕ್ಷತ್ರ/ಗ್ರಹ ಗುರುತಿಸುವ ಮೊಬೈಲ್ ಆಪ್‌ಗಳಿಗೆ ಉದಾಹರಣೆ ______ ಮತ್ತು ______.",a:"ಸ್ಕೈ ಮ್ಯಾಪ್, ಸ್ಟೆಲ್ಲಾರಿಯಮ್",lo:6},
+    {q:"ಸೂರ್ಯನ ನಂತರ ಭೂಮಿಗೆ ಅತ್ಯಂತ ಸಮೀಪದಲ್ಲಿರುವ ನಕ್ಷತ್ರ ______.",a:"ಪ್ರಾಕ್ಸಿಮಾ ಸೆಂಟಾರಿ",lo:6},
+    {q:"ಸೂರ್ಯನ ಸುತ್ತ ಸುತ್ತುವ ಭೂಮಿಯ ಪರಿಭ್ರಮಣಾವಧಿ ಸುಮಾರು ______ ದಿನಗಳು.",a:"365 (365¼)",lo:6},
+    {q:"ಭೂಮಿಯ ಭ್ರಮಣಾವಧಿ ______ ಗಂಟೆಗಳು.",a:"24",lo:6},
+    {q:"ಬೆಳಗಿನ ನಕ್ಷತ್ರ ಅಥವಾ ಸಂಜೆಯ ನಕ್ಷತ್ರ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಗ್ರಹ ______.",a:"ಶುಕ್ರ",lo:6},
+    {q:"ನೆಪ್ಯೂನ್‌ಗಿಂತ ದೂರದಲ್ಲಿರುವ ಕುಬ್ಬ ಗ್ರಹದ ಹೆಸರು ______.",a:"ಪ್ಲುಟೋ",lo:6},
+    {q:"ಮಸುಕಾದ ಆಕಾಶಕಾಯಗಳನ್ನು ವೀಕ್ಷಿಸಲು ಸಹಾಯ ಮಾಡುವ ಸಾಧನ ______ ಅಥವಾ ಬೈನಾಕ್ಯುಲರ್.",a:"ದೂರದರ್ಶಕ (Telescope)",lo:6},
+    {q:"ಪ್ರತಿ 76 ವರ್ಷಗಳಿಗೊಮ್ಮೆ ಕಾಣಿಸಿಕೊಳ್ಳುವ ಧೂಮಕೇತು ______ ಧೂಮಕೇತು (ಮುಂದೆ 2061/2062 ರಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ).",a:"ಹ್ಯಾಲಿ",lo:6},
+    {q:"ನಮ್ಮ ಸೌರವ್ಯೂಹವು ______ ಗ್ಯಾಲಕ್ಸಿಯ ಭಾಗವಾಗಿದೆ.",a:"ಹಾಲುಹದ್ದ (ಆಕಾಶಗಂಗೆ)",lo:6}
+  ],
+  SHORT:[
+    {q:"ನಕ್ಷತ್ರಗಳೆಂದರೇನು? ಭೂಮಿಗೆ ಅತ್ಯಂತ ಸಮೀಪದಲ್ಲಿರುವ ನಕ್ಷತ್ರ ಯಾವುದು?",a:"ಹೈಡ್ರೋಜನ್ ಅನಿಲದಿಂದ ಕೂಡಿ ಶಾಖ ಮತ್ತು ಬೆಳಕನ್ನು ಹೊರಸೂಸುವ ಸ್ವಯಂಪ್ರಕಾಶ ಕಾಯಗಳೇ ನಕ್ಷತ್ರಗಳು; ಹತ್ತಿರದ ನಕ್ಷತ್ರ ಸೂರ್ಯ (ನಂತರ ಪ್ರಾಕ್ಸಿಮಾ ಸೆಂಟಾರಿ).",lo:6,marks:2},
+    {q:"ನಕ್ಷತ್ರಪುಂಜಗಳೆಂದರೇನು? ಎರಡು ಉದಾಹರಣೆ ನೀಡಿ.",a:"ನಿರ್ದಿಷ್ಟ ಆಕೃತಿಯಲ್ಲಿ ಕಾಣುವ ನಕ್ಷತ್ರಗಳ ಗುಂಪು; ಉದಾ: ಓರಿಯನ್ (ಮಹಾವ್ಯಾಧ), ಉರ್ಸಾ ಮೇಜರ್ (ಸಪ್ತರ್ಷಿ ಮಂಡಲ).",lo:6,marks:2},
+    {q:"ಬೆಳಕಿನ ಮಾಲಿನ್ಯ ಎಂದರೇನು? ಇದರಿಂದಾಗುವ ಒಂದು ತೊಂದರೆ ತಿಳಿಸಿ.",a:"ರಾತ್ರಿ ವೇಳೆ ಅತಿಯಾದ ಕೃತಕ ಬೆಳಕಿನ ಬಳಕೆಯೇ ಬೆಳಕಿನ ಮಾಲಿನ್ಯ; ಇದು ರಾತ್ರಿ ಆಕಾಶ ವೀಕ್ಷಣೆಗೆ ಅಡ್ಡಿಯಾಗುತ್ತದೆ.",lo:6,marks:2},
+    {q:"ಯಾವ ಗ್ರಹವನ್ನು ಕೆಂಪು ಗ್ರಹ ಮತ್ತು ನೀಲಿ ಗ್ರಹ ಎನ್ನುತ್ತಾರೆ ಮತ್ತು ಏಕೆ?",a:"ಮಂಗಳ ಗ್ರಹದ ಮಣ್ಣು ಕಬ್ಬಿಣದ ಆಕ್ಸೈಡ್‌ನಿಂದ ಕೆಂಪಾಗಿರುವುದರಿಂದ 'ಕೆಂಪು ಗ್ರಹ'; ಭೂಮಿಯ ಮೇಲ್ಮೈ ನೀರಿನಿಂದ ಆವೃತವಾಗಿರುವುದರಿಂದ 'ನೀಲಿ ಗ್ರಹ'.",lo:6,marks:2},
+    {q:"ಶುಕ್ರ ಗ್ರಹವು ಬುಧಕ್ಕಿಂತ ದೂರವಿದ್ದರೂ ಏಕೆ ಹೆಚ್ಚು ಬಿಸಿಯಾಗಿದೆ?",a:"ಶುಕ್ರ ಗ್ರಹದ ದಟ್ಟ ವಾತಾವರಣವು ಸೂರ್ಯನ ಶಾಖವನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುವುದರಿಂದ (ಹಸಿರುಮನೆ ಪರಿಣಾಮ) ಅದು ಬುಧಕ್ಕಿಂತ ಬಿಸಿಯಾಗಿದೆ.",lo:6,marks:2},
+    {q:"ಧೂಮಕೇತುಗಳೆಂದರೇನು? ಒಂದು ಉದಾಹರಣೆ ಕೊಡಿ.",a:"ಕಲ್ಲು, ಧೂಳು, ಅನಿಲ ಮತ್ತು ಮಂಜುಗಡ್ಡೆಯಿಂದಾದ ಕಾಯಗಳು; ಸೂರ್ಯನ ಬಳಿ ಬಂದಾಗ ಶಾಖದಿಂದ ಹೊಳೆಯುವ ತಲೆ ಮತ್ತು ಬಾಲ ಪಡೆಯುತ್ತವೆ. ಉದಾ: ಹ್ಯಾಲಿ ಧೂಮಕೇತು.",lo:6,marks:2}
+  ],
+  SOLVE:[
+    {q:"ಸೂರ್ಯನಿಂದ ಇರುವ ಅಂತರದ ಆಧಾರದ ಮೇಲೆ 8 ಗ್ರಹಗಳನ್ನು ಕ್ರಮವಾಗಿ ಬರೆಯಿರಿ.",a:"ಬುಧ → ಶುಕ್ರ → ಭೂಮಿ → ಮಂಗಳ → ಗುರು → ಶನಿ → ಯುರೇನಸ್ → ನೆಪ್ಯೂನ್.",lo:6,marks:3},
+    {q:"ಧ್ರುವ ನಕ್ಷತ್ರ (ಪೊಲಾರಿಸ್) ಮತ್ತು ಸಿರಿಯಸ್ ನಕ್ಷತ್ರಗಳನ್ನು ಗುರುತಿಸುವ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ.",a:"ಬಿಗ್ ಡಿಪ್ಪರ್‌ನ ತುದಿಯ ಎರಡು ನಕ್ಷತ್ರಗಳ ಮೂಲಕ ಉತ್ತರಕ್ಕೆ 5 ಪಟ್ಟು ದೂರದಲ್ಲಿ ಧ್ರುವ ನಕ್ಷತ್ರ ಕಾಣುತ್ತದೆ; ಓರಿಯನ್ ಬೆಲ್ಟ್‌ನ ಮೂರು ನಕ್ಷತ್ರಗಳ ಮೂಲಕ ಪೂರ್ವಕ್ಕೆ ರೇಖೆ ಎಳೆದರೆ ಸಿರಿಯಸ್ ಸಿಗುತ್ತದೆ.",lo:6,marks:3},
+    {q:"ಒಳಗಿನ ಗ್ರಹಗಳು ಮತ್ತು ಹೊರಗಿನ ಗ್ರಹಗಳ ನಡುವಿನ ಎರಡು ವ್ಯತ್ಯಾಸಗಳನ್ನು ಬರೆಯಿರಿ.",a:"ಒಳಗಿನ ಗ್ರಹಗಳು (ಬುಧ-ಮಂಗಳ) ಸೂರ್ಯನಿಗೆ ಹತ್ತಿರವಿದ್ದು ಚಿಕ್ಕವು ಮತ್ತು ಕಲ್ಲಿನ ಮೇಲ್ಮೈ ಹೊಂದಿವೆ; ಹೊರಗಿನ ಗ್ರಹಗಳು (ಗುರು-ನೆಪ್ಯೂನ್) ದೊಡ್ಡವು, ಅನಿಲಗಳಿಂದ ಕೂಡಿವೆ ಮತ್ತು ಉಂಗುರ ಹೊಂದಿವೆ.",lo:6,marks:3},
+    {q:"ಚಂದ್ರನ ಮೇಲಿನ ಕುಳಿಗಳು ಹೇಗೆ ರೂಪಗೊಂಡಿವೆ ಮತ್ತು ಅವುಗಳ ರಚನೆ ದೀರ್ಘಕಾಲ ಏಕೆ ಬದಲಾಗುವುದಿಲ್ಲ?",a:"ಕ್ಷುದ್ರಗ್ರಹಗಳು/ಬಂಡೆಗಳು ಅಪ್ಪಳಿಸಿದಾಗ ಕುಳಿಗಳು ರೂಪಗೊಂಡಿವೆ; ಚಂದ್ರನಲ್ಲಿ ವಾತಾವರಣ ಮತ್ತು ನೀರು ಇಲ್ಲದಿರುವುದರಿಂದ ಸವೆತ/ಹವಾಮಾನ ಬದಲಾವಣೆಯಿಲ್ಲದೆ ರಚನೆ ಹಾಗೆಯೇ ಇರುತ್ತದೆ.",lo:6,marks:3}
+  ],
+  APPLY:[
+    {q:"ರಾತ್ರಿ ಆಕಾಶ ವೀಕ್ಷಣೆಗೆ ನೀವು ಯಾವ ಪೂರ್ವ ಸಿದ್ಧತೆಗಳನ್ನು ಮಾಡಿಕೊಳ್ಳುವಿರಿ?",a:"ನಗರದ ಕೃತಕ ಬೆಳಕು, ಕಟ್ಟಡ/ಮರಗಳಿಂದ ದೂರದ ಕತ್ತಲು ಪ್ರದೇಶ ಆಯ್ಕೆ ಮಾಡಿ, ಮೋಡರಹಿತ/ಚಂದ್ರರಹಿತ ರಾತ್ರಿ ಆರಿಸಿ, ಸ್ಕೈ ಮ್ಯಾಪ್/ನಕ್ಷತ್ರ ನಕ್ಷೆ, ದಿಕ್ಕೂಚಿ, ನೋಟ್‌ಬುಕ್ ತೆಗೆದುಕೊಂಡು ಕತ್ತಲಿಗೆ ಕಣ್ಣು ಹೊಂದಿಕೊಳ್ಳಲು ಸಮಯ ನೀಡಿ ವೀಕ್ಷಿಸಬೇಕು.",lo:6,marks:4},
+    {q:"ಗಗನಯಾತ್ರಿಗಳು ವಿಶೇಷ ಸ್ಪೇಸ್ ಸೂಟ್ ಏಕೆ ಧರಿಸುತ್ತಾರೆ ಮತ್ತು ಬಾಹ್ಯಾಕಾಶದಲ್ಲಿ ಅವರ ಜೀವನ ಹೇಗಿರುತ್ತದೆ?",a:"ಬಾಹ್ಯಾಕಾಶದಲ್ಲಿ ಗಾಳಿಯ ಒತ್ತಡ ಮತ್ತು ಆಮ್ಲಜನಕ ಇಲ್ಲದ ಕಾರಣ ಜೀವ/ದೇಹದ ಒತ್ತಡ ರಕ್ಷಿಸಲು ಸ್ಪೇಸ್ ಸೂಟ್ ಬೇಕು; ಗುರುತ್ವಾಕರ್ಷಣೆ ಕಡಿಮೆ ಇರುವುದರಿಂದ ತೇಲುತ್ತಾ ಪ್ಯಾಕ್ ಮಾಡಿದ ಆಹಾರ ಬಳಸಿ ಬೆಲ್ಟ್ ಕಟ್ಟಿ ಮಲಗುತ್ತಾರೆ.",lo:6,marks:4},
+    {q:"ಕೃತಕ ಉಪಗ್ರಹಗಳು ಮತ್ತು ರಾಕೆಟ್‌ಗಳು ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ ಹಾಗೂ ಮಾನವನಿಗೆ ಹೇಗೆ ಉಪಯುಕ್ತವಾಗಿವೆ?",a:"ರಾಕೆಟ್ ನ್ಯೂಟನ್‌ನ ಮೂರನೇ ನಿಯಮದಂತೆ ಅನಿಲ ಹೊರಹಾಕಿ ಮುಂದೆ ಸಾಗುತ್ತದೆ; ಉಪಗ್ರಹಗಳು ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ, ಸಂವಹನ, ಟಿವಿ, ಇಂಟರ್ನೆಟ್ ಮತ್ತು GPS ಗೆ ನೆರವಾಗುತ್ತವೆ.",lo:6,marks:4},
+    {q:"ಹಗಲಿನಲ್ಲಿ ನಕ್ಷತ್ರಗಳು ಏಕೆ ಕಾಣಿಸುವುದಿಲ್ಲ? ಮತ್ತು ಇತರೆ ನಕ್ಷತ್ರಗಳು ಸೂರ್ಯನಿಗಿಂತ ದೊಡ್ಡದಾಗಿದ್ದರೂ ಚುಕ್ಕೆಗಳಂತೆ ಏಕೆ ಕಾಣುತ್ತವೆ?",a:"ಹಗಲಿನಲ್ಲಿ ಸೂರ್ಯನ ಪ್ರಖರ ಬೆಳಕಿನಿಂದ ನಕ್ಷತ್ರಗಳ ಬೆಳಕು ಮಸುಕಾಗುತ್ತದೆ; ಇತರ ನಕ್ಷತ್ರಗಳು ಭೂಮಿಯಿಂದ ಅತ್ಯಂತ ದೂರದಲ್ಲಿರುವುದರಿಂದ ಚುಕ್ಕೆಗಳಂತೆ ಕಾಣುತ್ತವೆ.",lo:6,marks:4}
+  ],
+  HOTS:[
+    {q:"ಭಾರತದ ಚಂದ್ರಯಾನ ಯೋಜನೆಗಳ (ಚಂದ್ರಯಾನ-1, 2, 3, 4) ಪ್ರಗತಿ ಮತ್ತು ಚಂದ್ರನ ದಕ್ಷಿಣ ಧ್ರುವದ ಯಶಸ್ಸಿನ ಮಹತ್ವವನ್ನು ವಿವರಿಸಿ.",a:"ಚಂದ್ರಯಾನ-1 (2008), ಚಂದ್ರಯಾನ-2 (2019) ಬಳಿಕ ಜುಲೈ 2023 ರಲ್ಲಿ ಚಂದ್ರಯಾನ-3 ಮೂಲಕ ವಿಕ್ರಮ್ ಲ್ಯಾಂಡರ್ ಮತ್ತು ಪ್ರಜ್ಞಾನ್ ರೋವರ್ ದಕ್ಷಿಣ ಧ್ರುವದ ಬಳಿ ಇಳಿದು ಭಾರತ ಮೊದಲ ದೇಶವಾಯಿತು; ಆಗಸ್ಟ್ 23 ರಾಷ್ಟ್ರೀಯ ಬಾಹ್ಯಾಕಾಶ ದಿನವಾಗಿದೆ.",lo:6,marks:5},
+    {q:"ಸೂರ್ಯ, ಸೌರವ್ಯೂಹ ಮತ್ತು ಹಾಲುಹದ್ದ ಗ್ಯಾಲಕ್ಸಿಯ ನಡುವಿನ ಸಂಬಂಧ ಹಾಗೂ ಭೂಮಿಯ ಮೇಲಿನ ಜೀವನಕ್ಕೆ ಸೂರ್ಯನ ಪಾತ್ರವನ್ನು ವಿವರಿಸಿ.",a:"ಸೂರ್ಯನು ಸೌರವ್ಯೂಹದ ಕೇಂದ್ರ ನಕ್ಷತ್ರವಾಗಿದ್ದು, ಕೋಟ್ಯಂತರ ನಕ್ಷತ್ರಗಳಿರುವ ಹಾಲುಹದ್ದ ಗ್ಯಾಲಕ್ಸಿಯ ಭಾಗವಾಗಿದೆ. ಸೂರ್ಯನ ಶಾಖ-ಬೆಳಕು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ, ಜಲಚಕ್ರ ಮತ್ತು ಋತುಮಾನಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ ಜೀವಸಂಕುಲವನ್ನು ಪೋಷಿಸುತ್ತದೆ.",lo:6,marks:5}
+  ]
+}
+
+};
+
+/* ============================================================
+   2. EXACT BLUEPRINT DEFINITIONS (10, 20, 30, 40, 50 Marks)
+   ============================================================ */
+const BLUEPRINT = {
+  // 3×1 + 2×1 + 1×2 + 1×3 = 3 + 2 + 2 + 3 = 10 Marks
+  10: { MCQ:3, FILL:2, SHORT:1, SOLVE:1, APPLY:0, HOTS:0, time:30 },
+  // 4×1 + 2×1 + 2×2 + 2×3 + 1×4 = 4 + 2 + 4 + 6 + 4 = 20 Marks
+  20: { MCQ:4, FILL:2, SHORT:2, SOLVE:2, APPLY:1, HOTS:0, time:45 },
+  // 5×1 + 4×1 + 3×2 + 2×3 + 1×4 + 1×5 = 5 + 4 + 6 + 6 + 4 + 5 = 30 Marks
+  30: { MCQ:5, FILL:4, SHORT:3, SOLVE:2, APPLY:1, HOTS:1, time:60 },
+  // 9×1 + 4×1 + 4×2 + 2×3 + 2×4 + 1×5 = 9 + 4 + 8 + 6 + 8 + 5 = 40 Marks
+  40: { MCQ:9, FILL:4, SHORT:4, SOLVE:2, APPLY:2, HOTS:1, time:75 },
+  // 10×1 + 6×1 + 4×2 + 3×3 + 3×4 + 1×5 = 10 + 6 + 8 + 9 + 12 + 5 = 50 Marks
+  50: { MCQ:10, FILL:6, SHORT:4, SOLVE:3, APPLY:3, HOTS:1, time:90 }
+};
+
+const MARKS_PER_TYPE = {
+  MCQ: 1,
+  FILL: 1,
+  SHORT: 2,
+  SOLVE: 3,
+  APPLY: 4,
+  HOTS: 5
+};
+
+const SECTION_LABELS = {
+  MCQ:   "ಭಾಗ – A : ಬಹು ಆಯ್ಕೆ ಪ್ರಶ್ನೆಗಳು (MCQ) – 1 ಅಂಕ",
+  FILL:  "ಭಾಗ – B : ಬಿಟ್ಟ ಸ್ಥಳಗಳನ್ನು ತುಂಬಿರಿ (Fill in the Blanks) – 1 ಅಂಕ",
+  SHORT: "ಭಾಗ – C : ಸಣ್ಣ ಉತ್ತರ ಪ್ರಶ್ನೆಗಳು (Short Answer) – 2 ಅಂಕ",
+  SOLVE: "ಭಾಗ – D : ವಿವರಿಸಿ / ಬಿಡಿಸಿ (Medium Answer) – 3 ಅಂಕ",
+  APPLY: "ಭಾಗ – E : ಅನ್ವಯಿಕ ಪ್ರಶ್ನೆಗಳು (Application) – 4 ಅಂಕ",
+  HOTS:  "ಭಾಗ – F : ಉನ್ನತ ಚಿಂತನಾ ಪ್ರಶ್ನೆಗಳು (HOTS) – 5 ಅಂಕ"
+};
+
+const TYPE_NAMES_KN = {
+  MCQ: "ಬಹು ಆಯ್ಕೆ (MCQ)",
+  FILL: "ಖಾಲಿ ತುಂಬಿರಿ (Fill)",
+  SHORT: "ಸಣ್ಣ ಉತ್ತರ (Short)",
+  SOLVE: "ಮಧ್ಯಮ ಉತ್ತರ / ಬಿಡಿಸಿ (Solve)",
+  APPLY: "ಅನ್ವಯ (Application)",
+  HOTS: "ಉನ್ನತ ಚಿಂತನಾ (HOTS)"
+};
+
+/* ============================================================
+   3. LOCALSTORAGE CUSTOM QUESTION MERGE & MANAGEMENT
+   ============================================================ */
+const STORAGE_KEY = "ghps_bugaditanda_6th_science_kutoohala_custom_v1";
+
+function getCustomQuestions() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    return raw ? JSON.parse(raw) : [];
+  } catch (err) {
+    console.error("Failed to read custom questions:", err);
+    return [];
+  }
+}
+
+function getMergedChapters() {
+  const merged = JSON.parse(JSON.stringify(BASE_CHAPTERS));
+  const customList = getCustomQuestions();
+  customList.forEach(item => {
+    if (merged[item.chapKey] && merged[item.chapKey][item.type]) {
+      merged[item.chapKey][item.type].push({
+        q: item.q,
+        options: item.options || undefined,
+        a: item.a,
+        lo: item.lo || 1,
+        marks: MARKS_PER_TYPE[item.type],
+        isCustom: true,
+        customId: item.id
+      });
+    }
+  });
+  updateCustomBadgeCount(customList.length);
+  return merged;
+}
+
+function updateCustomBadgeCount(count) {
+  const badge = document.getElementById("customCountBadge");
+  if (!badge) return;
+  if (count > 0) {
+    badge.textContent = `+${count}`;
+    badge.classList.remove("hidden");
+  } else {
+    badge.classList.add("hidden");
+  }
+}
+
+/* ============================================================
+   4. SEEDED RNG & UTILITY FUNCTIONS
+   ============================================================ */
+function mulberry32(a) {
+  return function() {
+    a |= 0;
+    a = a + 0x6D2B79F5 | 0;
+    let t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+
+function pickN(arr, n, rng) {
+  const copy = [...arr];
+  const out = [];
+  while (out.length < n && copy.length > 0) {
+    const idx = Math.floor(rng() * copy.length);
+    out.push(copy.splice(idx, 1)[0]);
+  }
+  return out;
+}
+
+function showToast(msg, icon = "✅") {
+  const box = document.getElementById("toastBox");
+  document.getElementById("toastMsg").textContent = msg;
+  document.getElementById("toastIcon").textContent = icon;
+  box.classList.remove("hidden");
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(() => {
+    box.classList.add("hidden");
+  }, 3000);
+}
+
+function shuffleSeed() {
+  const newSeed = Math.floor(Math.random() * 9999) + 1;
+  document.getElementById("seedInput").value = newSeed;
+  generatePaper();
+  showToast(`ಹೊಸ ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ರಚಿಸಲಾಗಿದೆ (Seed #${newSeed})`, "🔀");
+}
+
+/* ============================================================
+   5. UI INITIALIZATION (Dropdown, Checkboxes, Presets, Marks)
+   ============================================================ */
+function initUI() {
+  document.getElementById("examDate").valueAsDate = new Date();
+  const chapters = getMergedChapters();
+  const dd = document.getElementById("chapterDropdown");
+  const container = document.getElementById("chapterCheckboxes");
+  const bankSel = document.getElementById("bankChapterSelect");
+  const addSel = document.getElementById("addChapSelect");
+
+  dd.innerHTML = "";
+  container.innerHTML = "";
+  bankSel.innerHTML = "";
+  addSel.innerHTML = "";
+
+  Object.keys(chapters).forEach((key, idx) => {
+    const ch = chapters[key];
+
+    const ddOpt = document.createElement("option");
+    ddOpt.value = key;
+    ddOpt.textContent = `${ch.code} – ${ch.name}`;
+    dd.appendChild(ddOpt);
+
+    const label = document.createElement("label");
+    label.className = "flex items-start gap-2 p-2 rounded-lg border bg-white hover:bg-emerald-50/70 cursor-pointer transition select-none " +
+      (idx === 0 ? "border-[#047857] bg-emerald-50/50" : "border-slate-200");
+    label.innerHTML = `
+      <input type="checkbox" name="chapCheck" value="${key}" ${idx === 0 ? "checked" : ""}
+        onchange="onChapterCheckChange(); generatePaper();"
+        class="mt-0.5 w-4 h-4 text-[#047857] rounded border-slate-300 focus:ring-[#10b981]">
+      <div class="text-xs leading-snug">
+        <span class="font-bold text-[#047857]">${ch.code}:</span>
+        <span class="text-slate-700 font-medium">${ch.name}</span>
+      </div>
+    `;
+    container.appendChild(label);
+
+    const opt1 = document.createElement("option");
+    opt1.value = key;
+    opt1.textContent = `${ch.code} – ${ch.name}`;
+    bankSel.appendChild(opt1);
+
+    const opt2 = document.createElement("option");
+    opt2.value = key;
+    opt2.textContent = `${ch.code} – ${ch.name}`;
+    addSel.appendChild(opt2);
+  });
+
+  updateSelectedCountBadge();
+  updateBlueprintPreview();
+}
+
+function onDropdownChapterChange(chapKey) {
+  const boxes = Array.from(document.querySelectorAll('input[name="chapCheck"]'));
+  boxes.forEach(cb => {
+    cb.checked = (cb.value === chapKey);
+  });
+  onChapterCheckChange();
+  generatePaper();
+}
+
+function onChapterCheckChange() {
+  const boxes = document.querySelectorAll('input[name="chapCheck"]');
+  const checkedKeys = [];
+  boxes.forEach(cb => {
+    const parent = cb.closest("label");
+    if (cb.checked) {
+      checkedKeys.push(cb.value);
+      parent.classList.add("border-[#047857]", "bg-emerald-50/50");
+      parent.classList.remove("border-slate-200");
+    } else {
+      parent.classList.remove("border-[#047857]", "bg-emerald-50/50");
+      parent.classList.add("border-slate-200");
+    }
+  });
+  if (checkedKeys.length === 1) {
+    document.getElementById("chapterDropdown").value = checkedKeys[0];
+  }
+  updateSelectedCountBadge();
+}
+
+function updateSelectedCountBadge() {
+  const checked = document.querySelectorAll('input[name="chapCheck"]:checked');
+  const badge = document.getElementById("selectedChaptersCount");
+  badge.textContent = `${checked.length} ಅಧ್ಯಾಯಗಳು ಆಯ್ಕೆಯಾಗಿವೆ`;
+}
+
+function selectChapterPreset(mode) {
+  const boxes = Array.from(document.querySelectorAll('input[name="chapCheck"]'));
+  boxes.forEach((cb, idx) => {
+    if (mode === "single") cb.checked = (idx === 0);
+    else if (mode === "first6") cb.checked = (idx < 6);
+    else if (mode === "last6") cb.checked = (idx >= 6);
+    else if (mode === "all") cb.checked = true;
+  });
+  onChapterCheckChange();
+  generatePaper();
+  showToast(
+    mode === "single" ? "ಮೊದಲ ಅಧ್ಯಾಯ ಆಯ್ಕೆಯಾಗಿದೆ" :
+    mode === "first6" ? "ಮೊದಲ 6 ಅಧ್ಯಾಯಗಳು ಆಯ್ಕೆಯಾಗಿವೆ" :
+    mode === "last6" ? "ಕೊನೆಯ 6 ಅಧ್ಯಾಯಗಳು ಆಯ್ಕೆಯಾಗಿವೆ" :
+    "ಎಲ್ಲಾ 12 ಅಧ್ಯಾಯಗಳು ಆಯ್ಕೆಯಾಗಿವೆ",
+    "📚"
+  );
+}
+
+function updateBlueprintPreview() {
+  const marks = parseInt(document.getElementById("marksSelect").value, 10);
+  const bp = BLUEPRINT[marks];
+  const parts = [];
+  let sum = 0;
+  ["MCQ", "FILL", "SHORT", "SOLVE", "APPLY", "HOTS"].forEach(t => {
+    if (bp[t] > 0) {
+      const m = bp[t] * MARKS_PER_TYPE[t];
+      sum += m;
+      parts.push(`${t}:${bp[t]}(${m})`);
+    }
+  });
+  document.getElementById("bpSummaryText").textContent = `${parts.join(" + ")} = ${sum}M`;
+}
+
+/* ============================================================
+   6. QUESTION PAPER GENERATION (Combined & Batch All 12)
+   ============================================================ */
+function getSelectedChapterKeys() {
+  return Array.from(document.querySelectorAll('input[name="chapCheck"]:checked')).map(c => c.value);
+}
+
+function buildCombinedPool(chaptersObj, keys) {
+  const pool = { MCQ:[], FILL:[], SHORT:[], SOLVE:[], APPLY:[], HOTS:[] };
+  keys.forEach(k => {
+    const ch = chaptersObj[k];
+    if (!ch) return;
+    ["MCQ", "FILL", "SHORT", "SOLVE", "APPLY", "HOTS"].forEach(type => {
+      (ch[type] || []).forEach(q => {
+        pool[type].push({ ...q, chapterCode: ch.code, chapterName: ch.name });
+      });
+    });
+  });
+  return pool;
+}
+
+function calculateSectionsMarks(sections) {
+  let total = 0;
+  ["MCQ", "FILL", "SHORT", "SOLVE", "APPLY", "HOTS"].forEach(type => {
+    const qs = sections[type] || [];
+    qs.forEach(q => {
+      total += (q.marks || MARKS_PER_TYPE[type]);
+    });
+  });
+  return total;
+}
+
+function updateMarksStatusBadge(generatedMarks, targetMarks) {
+  const badge = document.getElementById("liveMarksIndicator");
+  if (!badge) return;
+  badge.textContent = `Generated: ${generatedMarks} / Target: ${targetMarks} Marks`;
+  if (generatedMarks === targetMarks) {
+    badge.className = "inline-block bg-emerald-100 text-[#047857] border border-emerald-300 text-[11px] font-bold px-2 py-0.5 rounded-full";
+  } else {
+    badge.className = "inline-block bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-bold px-2 py-0.5 rounded-full";
+  }
+}
+
+function generatePaper() {
+  const selectedKeys = getSelectedChapterKeys();
+  if (selectedKeys.length === 0) {
+    showToast("ದಯವಿಟ್ಟು ಕನಿಷ್ಠ ಒಂದು ಅಧ್ಯಾಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ!", "⚠️");
+    return;
+  }
+
+  const chaptersObj = getMergedChapters();
+  const school = document.getElementById("schoolName").value.trim() || "ಸರಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ, ಬುಗಡಿತಾಂಡಾ";
+  const teacher = document.getElementById("teacherName").value.trim() || "ವಿಜಯಕುಮಾರ ವಿ. ಉಡಬಾಳ";
+  const examTitle = document.getElementById("examTitle").value.trim() || "ಕಲಿಕಾಫಲ ಆಧಾರಿತ ಮೌಲ್ಯಾಂಕನ (LBA) – ಕುತೂಹಲ";
+  const academicYear = document.getElementById("academicYear").value.trim() || "2026-27";
+  const targetMarks = parseInt(document.getElementById("marksSelect").value, 10);
+  const dateStr = formatDateKannada(document.getElementById("examDate").value);
+  const seed = parseInt(document.getElementById("seedInput").value, 10) || 42;
+  const showLO = document.getElementById("toggleLOBadge").checked;
+
+  const bp = BLUEPRINT[targetMarks];
+  const keyHash = selectedKeys.join("").split("").reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+  const rng = mulberry32(seed + keyHash + targetMarks * 29);
+
+  const combinedPool = buildCombinedPool(chaptersObj, selectedKeys);
+  const sections = {};
+  ["MCQ", "FILL", "SHORT", "SOLVE", "APPLY", "HOTS"].forEach(type => {
+    const count = bp[type] || 0;
+    if (count > 0) {
+      sections[type] = pickN(combinedPool[type], Math.min(count, combinedPool[type].length), rng);
+    }
+  });
+
+  const generatedMarks = calculateSectionsMarks(sections);
+  updateMarksStatusBadge(generatedMarks, targetMarks);
+
+  const chapterLabel = selectedKeys.length === 1
+    ? `${chaptersObj[selectedKeys[0]].code}: ${chaptersObj[selectedKeys[0]].name}`
+    : selectedKeys.length === Object.keys(chaptersObj).length
+      ? `ಎಲ್ಲಾ ${selectedKeys.length} ಅಧ್ಯಾಯಗಳು (All 12 Chapters – ಕುತೂಹಲ)`
+      : selectedKeys.map(k => `${chaptersObj[k].code} (${chaptersObj[k].name.split("(")[0].trim()})`).join(", ");
+
+  const meta = {
+    school, teacher, examTitle, academicYear,
+    marks: generatedMarks,
+    time: bp.time,
+    dateStr,
+    chapterLabel,
+    showLO,
+    isMulti: selectedKeys.length > 1
+  };
+
+  const html =
+    renderQuestionPaperSheet(meta, sections) +
+    renderAnswerKeySheet(meta, sections) +
+    renderBlueprintSheet(meta, sections);
+
+  const view = document.getElementById("paperView");
+  view.innerHTML = html;
+  view.style.display = "block";
+  applyVisibilityToggles();
+}
+
+function generateAllChaptersBatch() {
+  const chaptersObj = getMergedChapters();
+  const school = document.getElementById("schoolName").value.trim() || "ಸರಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ, ಬುಗಡಿತಾಂಡಾ";
+  const teacher = document.getElementById("teacherName").value.trim() || "ವಿಜಯಕುಮಾರ ವಿ. ಉಡಬಾಳ";
+  const examTitle = document.getElementById("examTitle").value.trim() || "ಕಲಿಕಾಫಲ ಆಧಾರಿತ ಮೌಲ್ಯಾಂಕನ (LBA) – ಕುತೂಹಲ";
+  const academicYear = document.getElementById("academicYear").value.trim() || "2026-27";
+  const targetMarks = parseInt(document.getElementById("marksSelect").value, 10);
+  const dateStr = formatDateKannada(document.getElementById("examDate").value);
+  const seed = parseInt(document.getElementById("seedInput").value, 10) || 42;
+  const showLO = document.getElementById("toggleLOBadge").checked;
+  const bp = BLUEPRINT[targetMarks];
+
+  let fullHtml = "";
+  const keys = Object.keys(chaptersObj);
+  keys.forEach((chapKey, idx) => {
+    const ch = chaptersObj[chapKey];
+    const rng = mulberry32(seed + idx * 43 + targetMarks);
+    const sections = {};
+    ["MCQ", "FILL", "SHORT", "SOLVE", "APPLY", "HOTS"].forEach(type => {
+      const count = bp[type] || 0;
+      if (count > 0) {
+        sections[type] = pickN(ch[type] || [], Math.min(count, (ch[type] || []).length), rng);
+      }
+    });
+
+    const generatedMarks = calculateSectionsMarks(sections);
+    const meta = {
+      school, teacher, examTitle, academicYear,
+      marks: generatedMarks,
+      time: bp.time,
+      dateStr,
+      chapterLabel: `${ch.code}: ${ch.name}`,
+      showLO,
+      isMulti: false
+    };
+
+    fullHtml += renderQuestionPaperSheet(meta, sections);
+    fullHtml += renderAnswerKeySheet(meta, sections);
+  });
+
+  const view = document.getElementById("paperView");
+  view.innerHTML = fullHtml;
+  view.style.display = "block";
+  applyVisibilityToggles();
+  view.scrollIntoView({ behavior: "smooth" });
+  showToast(`ಎಲ್ಲಾ ${keys.length} ಅಧ್ಯಾಯಗಳ ಪ್ರತ್ಯೇಕ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ರಚಿಸಲಾಗಿದೆ!`, "📚");
+}
+
+function formatDateKannada(isoDate) {
+  if (!isoDate) return "____ / ____ / 202__";
+  const parts = isoDate.split("-");
+  if (parts.length !== 3) return isoDate;
+  return `${parts[2]}-${parts[1]}-${parts[0]}`;
+}
+
+/* ============================================================
+   7. RENDERERS: A4 QUESTION PAPER, ANSWER KEY & BLUEPRINT
+   ============================================================ */
+function renderQuestionPaperSheet(meta, sections) {
+  let qNo = 1;
+  let sectionsHtml = "";
+
+  for (const [type, qs] of Object.entries(sections)) {
+    if (!qs || qs.length === 0) continue;
+    const perMark = MARKS_PER_TYPE[type];
+    const secTotal = qs.reduce((acc, item) => acc + (item.marks || perMark), 0);
+
+    sectionsHtml += `
+      <div class="mt-4 mb-2 bg-[#047857] text-white px-3 py-1.5 rounded flex items-center justify-between">
+        <span contenteditable="true" class="font-bold text-sm">${SECTION_LABELS[type]}</span>
+        <span contenteditable="true" class="font-bold text-xs bg-white/15 px-2 py-0.5 rounded whitespace-nowrap ml-2">${qs.length} × ${perMark} = ${secTotal} M</span>
+      </div>
+      <div class="space-y-2.5 pl-1">
+    `;
+
+    qs.forEach(item => {
+      const mk = item.marks || perMark;
+      const loBadge = meta.showLO
+        ? `<span class="inline-block bg-emerald-100 text-[#047857] text-[10px] font-bold px-1.5 py-0.5 rounded ml-1.5">LO-${item.lo}</span>`
+        : "";
+      const chapHint = (meta.isMulti && meta.showLO)
+        ? `<span class="inline-block bg-slate-100 text-slate-600 text-[10px] font-medium px-1.5 py-0.5 rounded ml-1">${item.chapterCode}</span>`
+        : "";
+
+      sectionsHtml += `
+        <div class="question-item text-sm leading-relaxed text-slate-900 py-1 px-2.5 border-l-[3px] border-[#10b981] bg-slate-50/70 rounded-r">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex-1">
+              <span class="font-bold text-[#047857] mr-1.5">${qNo}.</span>
+              <span contenteditable="true">${item.q}</span>${loBadge}${chapHint}
+            </div>
+            <span contenteditable="true" class="text-xs font-bold text-[#047857] shrink-0">[${mk} M]</span>
+          </div>
+      `;
+
+      if (item.options && item.options.length === 4) {
+        const letters = ["a", "b", "c", "d"];
+        sectionsHtml += `<div class="mcq-grid text-xs sm:text-[13px] text-slate-800">`;
+        item.options.forEach((opt, i) => {
+          sectionsHtml += `<div><span class="font-semibold text-[#047857] mr-1">${letters[i]})</span><span contenteditable="true">${opt}</span></div>`;
+        });
+        sectionsHtml += `</div>`;
+      }
+
+      sectionsHtml += `</div>`;
+      qNo++;
+    });
+
+    sectionsHtml += `</div>`;
+  }
+
+  return `
+    <section class="a4-sheet" style="border-color: #047857;">
+      <!-- Top School & Exam Header -->
+      <div class="text-center border-b-2 border-dashed border-[#047857] pb-2.5 mb-3">
+        <div class="text-[11px] font-semibold text-[#10b981] tracking-wide uppercase">DSERT Karnataka • ಶೈಕ್ಷಣಿಕ ವರ್ಷ: <span contenteditable="true">${meta.academicYear}</span></div>
+        <h2 contenteditable="true" class="text-lg sm:text-xl font-bold text-[#047857] mt-0.5">${meta.school}</h2>
+        <h3 contenteditable="true" class="text-sm sm:text-base font-bold text-slate-900 mt-0.5">6ನೇ ತರಗತಿ ವಿಜ್ಞಾನ – ${meta.examTitle}</h3>
+        <div class="text-xs sm:text-sm font-semibold text-slate-700 mt-1">
+          ಅಧ್ಯಾಯ: <span contenteditable="true" class="font-bold text-slate-950">${meta.chapterLabel}</span>
+        </div>
+      </div>
+
+      <!-- Student Details & Marks Summary Box -->
+      <div class="grid grid-cols-12 border border-[#047857]/40 rounded text-xs mb-3 overflow-hidden">
+        <div class="col-span-8 p-2.5 bg-emerald-50/40 border-r border-[#047857]/30 space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span><b>ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು:</b> __________________________________</span>
+            <span><b>ರೋಲ್ ನಂ:</b> _______</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <span><b>ಶಿಕ್ಷಕರು:</b> <span contenteditable="true">${meta.teacher}</span></span>
+            <span><b>ದಿನಾಂಕ:</b> <span contenteditable="true">${meta.dateStr}</span></span>
+          </div>
+        </div>
+        <div class="col-span-4 p-2.5 bg-slate-50 flex flex-col justify-between">
+          <div class="flex justify-between font-bold text-[#047857]">
+            <span>ಗರಿಷ್ಠ ಅಂಕಗಳು:</span>
+            <span contenteditable="true">${meta.marks}</span>
+          </div>
+          <div class="flex justify-between font-semibold text-slate-700">
+            <span>ಸಮಯ:</span>
+            <span contenteditable="true">${meta.time} ನಿಮಿಷ</span>
+          </div>
+          <div class="flex justify-between font-bold text-[#1e3a8a] border-t border-slate-300 pt-1 mt-1">
+            <span>ಪಡೆದ ಅಂಕಗಳು:</span>
+            <span>_____ / ${meta.marks}</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- General Instructions -->
+      <div class="text-xs italic text-slate-600 mb-2">
+        <span contenteditable="true">ಸೂಚನೆ: ಎಲ್ಲಾ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ. ಅಗತ್ಯವಿರುವೆಡೆ ವೈಜ್ಞಾನಿಕ ಕಾರಣಗಳು ಮತ್ತು ಚಿತ್ರಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಬರೆಯಿರಿ.</span>
+      </div>
+
+      <!-- Question Sections -->
+      ${sectionsHtml}
+
+      <!-- Footer Signature Row -->
+      <div class="mt-8 pt-4 border-t border-slate-300 flex items-center justify-between text-xs font-semibold text-slate-700">
+        <div>ವಿದ್ಯಾರ್ಥಿಯ ಸಹಿ: __________________</div>
+        <div>ಪೋಷಕರ ಸಹಿ: __________________</div>
+        <div>ಶಿಕ್ಷಕರ ಸಹಿ (<span contenteditable="true">${meta.teacher}</span>): __________________</div>
+      </div>
+    </section>
+  `;
+}
+
+function renderAnswerKeySheet(meta, sections) {
+  let qNo = 1;
+  let rowsHtml = "";
+
+  for (const [type, qs] of Object.entries(sections)) {
+    if (!qs || qs.length === 0) continue;
+    const perMark = MARKS_PER_TYPE[type];
+    qs.forEach((item, idx) => {
+      const mk = item.marks || perMark;
+      const bgClass = idx % 2 === 1 ? "bg-slate-50/80" : "bg-white";
+      rowsHtml += `
+        <tr class="${bgClass} border-b border-slate-300">
+          <td class="py-1.5 px-2.5 font-bold text-center border-r border-slate-300">${qNo}</td>
+          <td class="py-1.5 px-2.5 text-xs font-semibold text-[#1e3a8a] border-r border-slate-300">${type}</td>
+          <td contenteditable="true" class="py-1.5 px-2.5 text-sm text-slate-900 border-r border-slate-300">${item.a}</td>
+          <td class="py-1.5 px-2.5 text-xs text-center font-semibold text-[#047857] border-r border-slate-300">LO-${item.lo}</td>
+          <td class="py-1.5 px-2.5 text-xs text-center font-bold">${mk}</td>
+        </tr>
+      `;
+      qNo++;
+    });
+  }
+
+  return `
+    <section class="a4-sheet answer-key-sheet" style="border-color: #1e3a8a;">
+      <div class="text-center border-b-2 border-dashed border-[#1e3a8a] pb-2.5 mb-4">
+        <span class="inline-block bg-blue-100 text-[#1e3a8a] text-xs font-bold px-3 py-0.5 rounded-full mb-1">ಮಾದರಿ ಉತ್ತರಗಳು / Answer Key</span>
+        <h2 contenteditable="true" class="text-lg font-bold text-[#1e3a8a]">ಉತ್ತರ ಕೀಲಿ / Answer Key – ${meta.school}</h2>
+        <p contenteditable="true" class="text-xs font-semibold text-slate-700 mt-0.5">
+          6ನೇ ತರಗತಿ ವಿಜ್ಞಾನ (ಕುತೂಹಲ) • ${meta.chapterLabel} • ಒಟ್ಟು ಅಂಕಗಳು: ${meta.marks} • ದಿನಾಂಕ: ${meta.dateStr}
+        </p>
+      </div>
+
+      <table class="w-full border-collapse border border-slate-300 text-left text-sm">
+        <thead>
+          <tr class="bg-blue-50 text-[#1e3a8a] border-b-2 border-[#1e3a8a] text-xs uppercase">
+            <th class="py-2 px-2.5 w-14 text-center border-r border-slate-300">Q.No</th>
+            <th class="py-2 px-2.5 w-20 border-r border-slate-300">Type</th>
+            <th class="py-2 px-2.5 border-r border-slate-300">Answer</th>
+            <th class="py-2 px-2.5 w-16 text-center border-r border-slate-300">LO</th>
+            <th class="py-2 px-2.5 w-16 text-center">Marks</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${rowsHtml}
+        </tbody>
+      </table>
+    </section>
+  `;
+}
+
+function renderBlueprintSheet(meta, sections) {
+  let rowsHtml = "";
+  let totalQ = 0;
+  let totalM = 0;
+  const loSet = new Set();
+
+  ["MCQ", "FILL", "SHORT", "SOLVE", "APPLY", "HOTS"].forEach((type, idx) => {
+    const qs = sections[type] || [];
+    if (qs.length === 0) return;
+    const perMark = MARKS_PER_TYPE[type];
+    const secMarks = qs.reduce((acc, q) => acc + (q.marks || perMark), 0);
+    totalQ += qs.length;
+    totalM += secMarks;
+    qs.forEach(q => loSet.add(q.lo));
+
+    const bgClass = idx % 2 === 1 ? "bg-slate-50/80" : "bg-white";
+    rowsHtml += `
+      <tr class="${bgClass} border-b border-slate-300">
+        <td class="py-2 px-3 font-bold text-[#1e3a8a] border-r border-slate-300">${type}</td>
+        <td class="py-2 px-3 text-sm border-r border-slate-300">${TYPE_NAMES_KN[type]}</td>
+        <td class="py-2 px-3 text-center font-semibold border-r border-slate-300">${qs.length}</td>
+        <td class="py-2 px-3 text-center border-r border-slate-300">${perMark}</td>
+        <td class="py-2 px-3 text-center font-bold text-slate-900">${secMarks}</td>
+      </tr>
+    `;
+  });
+
+  const sortedLOs = Array.from(loSet).sort((a, b) => a - b).map(l => `LO-${l}`).join(", ");
+
+  return `
+    <section class="a4-sheet blueprint-sheet" style="border-color: #1e3a8a;">
+      <div class="text-center border-b-2 border-dashed border-[#1e3a8a] pb-2.5 mb-4">
+        <span class="inline-block bg-blue-100 text-[#1e3a8a] text-xs font-bold px-3 py-0.5 rounded-full mb-1">DSERT LBA Blueprint</span>
+        <h2 contenteditable="true" class="text-lg font-bold text-[#1e3a8a]">ಪ್ರಶ್ನೆಪತ್ರಿಕಾ ರೂಪರೇಖೆ / Blueprint</h2>
+        <p class="text-xs font-semibold text-slate-700 mt-0.5">${meta.school} • 6ನೇ ತರಗತಿ ವಿಜ್ಞಾನ • ${meta.chapterLabel}</p>
+      </div>
+
+      <table class="w-full border-collapse border border-slate-300 text-sm mb-5">
+        <thead>
+          <tr class="bg-blue-50 text-[#1e3a8a] border-b-2 border-[#1e3a8a] text-xs uppercase">
+            <th class="py-2 px-3 text-left border-r border-slate-300">Section</th>
+            <th class="py-2 px-3 text-left border-r border-slate-300">Type</th>
+            <th class="py-2 px-3 text-center border-r border-slate-300">Questions</th>
+            <th class="py-2 px-3 text-center border-r border-slate-300">Marks/Each</th>
+            <th class="py-2 px-3 text-center">Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${rowsHtml}
+          <tr class="bg-blue-50/70 font-bold text-slate-950 border-t-2 border-[#1e3a8a]">
+            <td colspan="2" class="py-2.5 px-3 text-right border-r border-slate-300">Total:</td>
+            <td class="py-2.5 px-3 text-center border-r border-slate-300">${totalQ}</td>
+            <td class="py-2.5 px-3 text-center border-r border-slate-300">—</td>
+            <td class="py-2.5 px-3 text-center text-[#1e3a8a] text-base">${totalM}</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs bg-emerald-50/50 p-4 rounded-lg border border-emerald-200">
+        <div>
+          <h4 class="font-bold text-[#047857] uppercase mb-1">🎯 Learning Outcomes:</h4>
+          <p class="text-slate-800 font-semibold leading-relaxed">${sortedLOs || "DSERT Class 6 Science LOs"}</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-[#1e3a8a] uppercase mb-1">🧠 Cognitive distribution:</h4>
+          <p class="text-slate-700 leading-relaxed">Knowledge 25% · Understanding 30% · Application 25% · Skill/HOTS 20%</p>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
+function applyVisibilityToggles() {
+  const showAns = document.getElementById("toggleAnswerKey").checked;
+  const showBp = document.getElementById("toggleBlueprint").checked;
+
+  document.querySelectorAll(".answer-key-sheet").forEach(el => {
+    el.style.display = showAns ? "block" : "none";
+    el.classList.toggle("hide-on-print", !showAns);
+  });
+  document.querySelectorAll(".blueprint-sheet").forEach(el => {
+    el.style.display = showBp ? "block" : "none";
+    el.classList.toggle("hide-on-print", !showBp);
+  });
+}
+
+/* ============================================================
+   8. QUESTION BANK VIEWER, SEARCH, JSON EXPORT/IMPORT & ADDER
+   ============================================================ */
+function openBankModal() {
+  document.getElementById("bankModal").classList.remove("hidden");
+  renderBankList();
+}
+
+function closeBankModal() {
+  document.getElementById("bankModal").classList.add("hidden");
+}
+
+function switchBankTab(tab) {
+  const isView = (tab === "view");
+  document.getElementById("paneViewBank").classList.toggle("hidden", !isView);
+  document.getElementById("paneAddQuestion").classList.toggle("hidden", isView);
+
+  const btnView = document.getElementById("tabViewBank");
+  const btnAdd = document.getElementById("tabAddQuestion");
+
+  if (isView) {
+    btnView.className = "px-4 py-2 text-sm font-bold rounded-t-lg bg-white text-[#047857] border-t border-x border-slate-200 -mb-px";
+    btnAdd.className = "px-4 py-2 text-sm font-semibold rounded-t-lg text-slate-600 hover:text-slate-900";
+    renderBankList();
+  } else {
+    btnAdd.className = "px-4 py-2 text-sm font-bold rounded-t-lg bg-white text-[#047857] border-t border-x border-slate-200 -mb-px";
+    btnView.className = "px-4 py-2 text-sm font-semibold rounded-t-lg text-slate-600 hover:text-slate-900";
+    toggleMcqInputs();
+  }
+}
+
+function toggleMcqInputs() {
+  const type = document.getElementById("addTypeSelect").value;
+  const box = document.getElementById("mcqOptionsBox");
+  const isMcq = (type === "MCQ");
+  box.classList.toggle("hidden", !isMcq);
+  ["optA", "optB", "optC", "optD"].forEach(id => {
+    document.getElementById(id).required = isMcq;
+  });
+}
+
+function renderBankList() {
+  const chaptersObj = getMergedChapters();
+  const chapKey = document.getElementById("bankChapterSelect").value;
+  const typeFilter = document.getElementById("bankTypeSelect").value;
+  const searchQuery = (document.getElementById("bankSearchInput").value || "").trim().toLowerCase();
+  const ch = chaptersObj[chapKey];
+  const container = document.getElementById("bankQuestionsList");
+
+  if (!ch) return;
+
+  const types = typeFilter === "ALL" ? ["MCQ", "FILL", "SHORT", "SOLVE", "APPLY", "HOTS"] : [typeFilter];
+  let html = "";
+  let totalCount = 0;
+
+  types.forEach(t => {
+    const list = ch[t] || [];
+    list.forEach(item => {
+      if (searchQuery) {
+        const hay = `${item.q} ${item.a} ${(item.options || []).join(" ")}`.toLowerCase();
+        if (!hay.includes(searchQuery)) return;
+      }
+
+      totalCount++;
+      const mk = item.marks || MARKS_PER_TYPE[t];
+      const customBadge = item.isCustom
+        ? `<span class="bg-amber-100 text-amber-800 border border-amber-300 text-[10px] font-bold px-2 py-0.5 rounded-full ml-1.5">Custom</span>
+           <button onclick="deleteSingleCustomQuestion('${item.customId}')" class="text-rose-600 hover:text-rose-800 text-xs font-bold ml-2 underline">ಅಳಿಸಿ</button>`
+        : "";
+
+      html += `
+        <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-white transition">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <div>
+              <span class="bg-[#047857] text-white text-[11px] font-bold px-2 py-0.5 rounded">${t} (${mk}M)</span>
+              <span class="bg-blue-100 text-[#1e3a8a] text-[11px] font-bold px-2 py-0.5 rounded ml-1">LO-${item.lo}</span>
+              ${customBadge}
+            </div>
+            <span class="text-xs text-slate-400 font-mono">#${totalCount}</span>
+          </div>
+          <p class="text-sm font-semibold text-slate-900 mt-1">${item.q}</p>
+          ${item.options ? `<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs text-slate-600 mt-1.5 pl-2">
+            <span>a) ${item.options[0]}</span>
+            <span>b) ${item.options[1]}</span>
+            <span>c) ${item.options[2]}</span>
+            <span>d) ${item.options[3]}</span>
+          </div>` : ""}
+          <p class="text-xs font-semibold text-[#1e3a8a] mt-2 bg-blue-50 inline-block px-2.5 py-1 rounded border border-blue-200">
+            ಉತ್ತರ: ${item.a}
+          </p>
+        </div>
+      `;
+    });
+  });
+
+  document.getElementById("bankStatsPill").textContent = `ಒಟ್ಟು ಪ್ರಶ್ನೆಗಳು: ${totalCount}`;
+  container.innerHTML = html || `<p class="text-sm text-slate-500 text-center py-8">ಹೊಂದಾಣಿಕೆಯಾಗುವ ಪ್ರಶ್ನೆಗಳು ಲಭ್ಯವಿಲ್ಲ.</p>`;
+}
+
+function saveCustomQuestion(e) {
+  e.preventDefault();
+  const chapKey = document.getElementById("addChapSelect").value;
+  const type = document.getElementById("addTypeSelect").value;
+  const lo = parseInt(document.getElementById("addLoInput").value, 10) || 1;
+  const q = document.getElementById("addQText").value.trim();
+  const a = document.getElementById("addAnsText").value.trim();
+
+  if (!q || !a) return;
+
+  const newEntry = {
+    id: "cqs6_" + Date.now(),
+    chapKey,
+    type,
+    lo,
+    q,
+    a
+  };
+
+  if (type === "MCQ") {
+    newEntry.options = [
+      document.getElementById("optA").value.trim(),
+      document.getElementById("optB").value.trim(),
+      document.getElementById("optC").value.trim(),
+      document.getElementById("optD").value.trim()
+    ];
+  }
+
+  const list = getCustomQuestions();
+  list.push(newEntry);
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+
+  document.getElementById("customQuestionForm").reset();
+  toggleMcqInputs();
+  getMergedChapters();
+  generatePaper();
+  showToast("ಹೊಸ ಪ್ರಶ್ನೆಯನ್ನು ಪ್ರಶ್ನೆಕೋಠಿಗೆ ಸೇರಿಸಲಾಗಿದೆ!", "✅");
+  switchBankTab("view");
+  document.getElementById("bankChapterSelect").value = chapKey;
+  renderBankList();
+}
+
+function deleteSingleCustomQuestion(id) {
+  const list = getCustomQuestions().filter(item => item.id !== id);
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+  getMergedChapters();
+  renderBankList();
+  generatePaper();
+  showToast("ಕಸ್ಟಮ್ ಪ್ರಶ್ನೆಯನ್ನು ಅಳಿಸಲಾಗಿದೆ", "🗑️");
+}
+
+function clearAllCustomQuestions() {
+  localStorage.removeItem(STORAGE_KEY);
+  getMergedChapters();
+  renderBankList();
+  generatePaper();
+  showToast("ಎಲ್ಲಾ ಕಸ್ಟಮ್ ಪ್ರಶ್ನೆಗಳನ್ನು ತೆರವುಗೊಳಿಸಲಾಗಿದೆ", "🗑️");
+}
+
+function exportCustomJSON() {
+  const list = getCustomQuestions();
+  if (list.length === 0) {
+    showToast("ರಫ್ತು ಮಾಡಲು ಯಾವುದೇ ಕಸ್ಟಮ್ ಪ್ರಶ್ನೆಗಳಿಲ್ಲ", "ℹ️");
+    return;
+  }
+  const blob = new Blob([JSON.stringify(list, null, 2)], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "6th_science_kutoohala_custom_questions.json";
+  a.click();
+  URL.revokeObjectURL(url);
+  showToast("JSON ಫೈಲ್ ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ!", "⬇️");
+}
+
+function importCustomJSON(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      const imported = JSON.parse(e.target.result);
+      if (!Array.isArray(imported)) throw new Error("Invalid JSON");
+      const current = getCustomQuestions();
+      const existingIds = new Set(current.map(x => x.id));
+      let added = 0;
+      imported.forEach(item => {
+        if (item.chapKey && item.type && item.q && item.a && !existingIds.has(item.id)) {
+          current.push(item);
+          added++;
+        }
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(current));
+      getMergedChapters();
+      renderBankList();
+      generatePaper();
+      showToast(`${added} ಹೊಸ ಪ್ರಶ್ನೆಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ!`, "⬆️");
+    } catch (err) {
+      showToast("ಅಮಾನ್ಯ JSON ಫೈಲ್!", "⚠️");
+    }
+    event.target.value = "";
+  };
+  reader.readAsText(file);
+}
+
+/* ============================================================
+   9. BOOTSTRAP ON WINDOW LOAD
+   ============================================================ */
+window.addEventListener("DOMContentLoaded", () => {
+  initUI();
+  generatePaper();
+});
+</script>
+</body>
+</html>
